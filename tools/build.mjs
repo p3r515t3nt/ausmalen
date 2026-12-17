@@ -81,9 +81,9 @@ fs.writeFileSync(path.join(APP, 'icons', 'icon.svg'), iconSvg(0.98, 120));
 
 // ---- Manifest -----------------------------------------------------------------
 const manifest = {
-  name: 'Ausmalen für Kinder 2+',
+  name: 'Ausmalen für David',
   short_name: 'Ausmalen',
-  description: 'Ausmalbilder für kleine Kinder: antippen und ausmalen.',
+  description: 'Davids Ausmalbilder: antippen und ausmalen.',
   lang: 'de',
   start_url: './index.html',
   scope: './',

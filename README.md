@@ -1,6 +1,6 @@
-# Ausmalen für Kinder 2+
+# Ausmalen für David
 
-Ausmal-App für kleine Kinder (ab ca. 2 Jahren): Bild aussuchen, Farbe antippen, Fläche antippen, fertig.
+Ausmal-App für David (und andere kleine Kinder ab ca. 2 Jahren): Bild aussuchen, Farbe antippen, Fläche antippen, fertig.
 Läuft auf jedem Handy und Tablet im Browser und lässt sich wie eine normale App auf den Startbildschirm legen.
 Nach dem ersten Öffnen funktioniert sie auch ohne Internet.
 
@@ -50,6 +50,17 @@ Einmalig: `cd tools && npm install`
   (alles in einer Datei)
 - Lokal ansehen: `python -m http.server 5173 --directory app` → http://localhost:5173
   (der Offline-Cache ist auf localhost aus; mit `?sw=1` einschalten)
+
+### Veröffentlichen
+
+Die App liegt auf GitHub Pages: https://p3r515t3nt.github.io/ausmalen/ (Zweig `gh-pages` = Inhalt von `app/`).
+Nach Änderungen: bauen, committen, dann
+
+```
+git subtree split --prefix app -b gh-pages && git push origin gh-pages
+```
+
+Installierte Apps holen sich die neue Version beim nächsten Öffnen mit Internet automatisch.
 
 ### Bildformat
 
