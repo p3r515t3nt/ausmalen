@@ -1,4 +1,4 @@
-/* Ausmalen für Kinder 2+ — App-Logik (ohne Abhängigkeiten) */
+/* Ausmalen für David — App-Logik (ohne Abhängigkeiten) */
 (() => {
   'use strict';
 

@@ -1,5 +1,5 @@
 /* automatisch erzeugt von tools/build.mjs */
-const CACHE = 'ausmalen-cd0fbbb6';
+const CACHE = 'ausmalen-d5ce180d';
 const ASSETS = ["./","index.html","style.css","app.js","pictures.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","icons/apple-touch-icon.png"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
