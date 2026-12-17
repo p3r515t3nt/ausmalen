@@ -13,8 +13,9 @@
   <circle cx="615" cy="625" r="118" fill="#fff" data-c="#ef5350"/>
   <path d="M520 558 Q615 612 710 558" stroke-width="7"/>
   <path d="M520 692 Q615 638 710 692" stroke-width="7"/>
-  <!-- rechtes Ohr (steht hoch) -->
-  <path d="M410 160 C425 85 480 38 540 52 C578 64 584 108 562 150 C550 196 532 232 512 256 Z" fill="#fff" data-c="#f57f17"/>
+  <!-- rechtes Ohr (steht hoch, Spitze umgeklappt) -->
+  <path d="M386 170 C394 104 428 52 482 38 L552 62 C562 120 552 184 532 244 Z" fill="#fff" data-c="#f57f17"/>
+  <path d="M474 40 C522 22 572 38 596 80 C612 110 616 146 606 176 C578 168 546 138 528 110 C512 86 494 62 474 40 Z" fill="#fff" data-c="#e65100"/>
   <!-- Kopf -->
   <ellipse cx="330" cy="300" rx="215" ry="185" fill="#fff" data-c="#ffd54f"/>
   <!-- linkes Ohr (hängt) -->

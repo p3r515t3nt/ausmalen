@@ -11,26 +11,24 @@
   <path d="M400 592 V770" stroke-width="7"/>
   <path d="M550 598 L592 762" stroke-width="7"/>
   <path d="M42 688 Q400 640 758 688" stroke-width="7"/>
-  <!-- Brot im Korb -->
-  <path d="M633 580 L717 460 A35 35 0 0 0 659 420 L575 540 A35 35 0 0 0 633 580 Z" fill="#fff" data-c="#f6b26b"/>
-  <path d="M640 478 L668 496" stroke-width="7"/>
-  <path d="M618 510 L646 528" stroke-width="7"/>
   <!-- Korbhenkel (fest) -->
-  <path d="M530 580 Q540 420 636 420 Q732 420 742 580"/>
+  <path d="M552 600 Q558 468 646 468 Q734 468 740 600"/>
   <!-- Korb -->
-  <path d="M506 560 H766 L738 716 Q636 736 534 716 Z" fill="#fff" data-c="#d7a86e"/>
-  <path d="M514 610 Q636 628 758 610" stroke-width="7"/>
-  <path d="M524 664 Q636 684 748 664" stroke-width="7"/>
+  <path d="M532 604 Q542 506 602 540 Q646 470 692 538 Q752 504 760 604 Z" fill="#fff" data-c="#81d4fa"/>
+  <path d="M524 588 H768 L742 726 Q646 746 550 726 Z" fill="#fff" data-c="#d7a86e"/>
+  <path d="M532 636 Q646 654 760 636" stroke-width="7"/>
+  <path d="M541 684 Q646 702 751 684" stroke-width="7"/>
   <!-- Apfel -->
-  <path d="M94 416 Q96 388 114 372" stroke-width="7"/>
-  <circle cx="92" cy="470" r="60" fill="#fff" data-c="#e53935"/>
-  <!-- Arm mit Apfel (links im Bild) -->
-  <path d="M179 559 Q134 584 131 543 A35 35 0 0 0 61 549 Q74 696 213 621 A35 35 0 0 0 179 559 Z" fill="#fff" data-c="#ffc2d1"/>
+  <circle cx="526" cy="382" r="60" fill="#fff" data-c="#e53935"/>
+  <path d="M528 322 Q530 298 548 284" stroke-width="7"/>
+  <path d="M532 306 Q552 288 576 300 Q556 320 532 306 Z" stroke-width="6"/>
+  <circle cx="506" cy="362" r="10" fill="#fff" stroke="none"/>
+  <!-- Arm hält den Apfel hoch (hinter dem Körper) -->
+  <path d="M366 520 Q446 520 474 444 A34 34 0 0 1 538 468 Q500 584 376 588 Z" fill="#fff" data-c="#ffc2d1"/>
   <!-- Körper -->
   <ellipse cx="290" cy="566" rx="150" ry="140" fill="#fff" data-c="#9575cd"/>
-  <path d="M250 590 H330 V630 Q290 656 250 630 Z" stroke-width="7"/>
-  <!-- Arm rechts (vor dem Körper) -->
-  <path d="M389 518 Q423 565 401 630 A31 31 0 0 0 459 650 Q493 555 439 482 A31 31 0 0 0 389 518 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Hand reibt den Bauch (lecker!) -->
+  <path d="M152 500 Q116 588 158 634 Q196 670 266 652 A34 34 0 0 0 254 586 Q218 594 212 566 Q206 536 218 504 A33 33 0 0 0 152 500 Z" fill="#fff" data-c="#ffc2d1"/>
   <!-- Füße (Sohlen nach vorn) -->
   <ellipse cx="204" cy="708" rx="70" ry="46" fill="#fff" data-c="#f7a1bc"/>
   <ellipse cx="376" cy="708" rx="70" ry="46" fill="#fff" data-c="#f7a1bc"/>

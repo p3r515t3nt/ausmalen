@@ -8,11 +8,11 @@
   <path d="M62 170 L78 222"/>
   <!-- Wiese -->
   <ellipse cx="400" cy="815" rx="580" ry="130" fill="#fff" data-c="#8bd94a"/>
-  <!-- Körper: Schwanzspitze links, weicher Hals rechts, runde Kriechsohle -->
-  <path d="M28 726 C70 690 150 662 240 652 L470 640 C545 628 566 560 565 430 L690 420 C696 500 708 610 744 676 Q774 742 708 750 C600 764 470 746 340 754 C240 760 150 762 96 754 Q48 748 28 726 Z" fill="#fff" data-c="#ffcc80"/>
-  <!-- Schneckenhaus mit Spirale -->
-  <circle cx="320" cy="460" r="240" fill="#fff" data-c="#f57c5b"/>
-  <path d="M102.5 358.6 A192 192 0 0 0 450.5 520.9 A144 144 0 0 0 189.5 399.1 A96 96 0 0 0 363.5 480.3"/>
+  <!-- Körper: Schwanzspitze links, Hals kommt hinter dem Haus hervor, runde Kriechsohle -->
+  <path d="M28 726 C80 690 160 668 230 650 L300 480 L470 400 L560 400 L690 420 C696 500 708 610 744 676 Q774 742 708 750 C600 764 470 746 340 754 C240 760 150 762 96 754 Q48 748 28 726 Z" fill="#fff" data-c="#ffcc80"/>
+  <!-- Schneckenhaus: Außenkante ist die äußerste Windung -->
+  <path d="M556.4 418.3 A240 240 0 0 0 83.6 501.7 A192 192 0 0 0 461.8 435 L556.4 418.3 Z" fill="#fff" data-c="#f57c5b"/>
+  <path d="M461.8 435 A144 144 0 0 0 178.2 485 A96 96 0 0 0 367.3 451.7"/>
   <circle cx="320" cy="460" r="48" fill="#fff" data-c="#ffd54f"/>
   <!-- Fühler -->
   <path d="M585 238 Q570 178 548 142"/>

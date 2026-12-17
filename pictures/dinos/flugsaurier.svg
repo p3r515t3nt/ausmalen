@@ -2,35 +2,36 @@
 <title>Flugsaurier</title>
 <g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
   <!-- Sonne -->
-  <circle cx="694" cy="100" r="66" fill="#fff" data-c="#ffd54f"/>
+  <circle cx="700" cy="100" r="62" fill="#fff" data-c="#ffd54f"/>
   <!-- Wolken -->
-  <path d="M-30 840 Q-50 730 30 716 Q44 656 110 668 Q160 630 210 676 Q272 680 268 740 Q310 780 270 840 Z" fill="#fff" data-c="#f4f7fb"/>
-  <path d="M830 840 Q850 730 770 716 Q756 656 690 668 Q640 630 590 676 Q528 680 532 740 Q490 780 530 840 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M-30 840 Q-50 750 30 736 Q44 676 110 688 Q160 650 210 696 Q272 700 268 760 Q300 800 270 840 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M830 840 Q850 750 770 736 Q756 676 690 688 Q640 650 590 696 Q528 700 532 760 Q500 800 530 840 Z" fill="#fff" data-c="#f4f7fb"/>
   <!-- Kopfkamm -->
-  <path d="M356 130 Q270 82 176 60 Q226 164 322 240 Z" fill="#fff" data-c="#ff7043"/>
-  <!-- Flügel -->
-  <path d="M350 360 C290 330 215 300 140 310 C85 318 44 370 26 450 Q100 450 150 525 Q215 505 262 578 Q320 552 365 600 Z" fill="#fff" data-c="#4db6ac"/>
-  <path d="M450 360 C510 330 585 300 660 310 C715 318 756 370 774 450 Q700 450 650 525 Q585 505 538 578 Q480 552 435 600 Z" fill="#fff" data-c="#4db6ac"/>
-  <!-- Beine -->
-  <ellipse cx="358" cy="612" rx="42" ry="74" transform="rotate(10 358 612)" fill="#fff" data-c="#ffb74d"/>
-  <ellipse cx="442" cy="612" rx="42" ry="74" transform="rotate(-10 442 612)" fill="#fff" data-c="#ffb74d"/>
+  <path d="M336 156 Q258 104 160 86 Q208 186 312 254 Z" fill="#fff" data-c="#ff7043" transform="rotate(8 400 430)"/>
+  <!-- Flügel: links hoch, rechts tiefer (im Gleitflug) -->
+  <path d="M350 400 C310 330 250 270 190 256 C140 244 86 248 30 262 C40 330 64 378 98 416 Q150 410 172 466 Q228 456 250 520 Q310 512 340 574 Z" fill="#fff" data-c="#4db6ac"/>
+  <path d="M450 420 C500 370 560 350 620 352 C672 354 722 370 772 398 C746 456 712 492 670 518 Q622 502 594 552 Q542 532 512 588 Q462 570 420 616 Z" fill="#fff" data-c="#4db6ac"/>
+  <!-- Beine mit Füßen -->
+  <path d="M322 560 L322 640 Q280 646 282 684 Q284 706 310 704 L384 704 Q404 704 402 680 L398 560 Z" fill="#fff" data-c="#ffb74d" transform="rotate(8 400 430)"/>
+  <path d="M478 560 L478 640 Q520 646 518 684 Q516 706 490 704 L416 704 Q396 704 398 680 L402 560 Z" fill="#fff" data-c="#ffb74d" transform="rotate(8 400 430)"/>
   <!-- Körper -->
-  <ellipse cx="400" cy="440" rx="84" ry="146" fill="#fff" data-c="#80cbc4"/>
-  <ellipse cx="400" cy="470" rx="50" ry="92" fill="#fff" data-c="#fff59d"/>
-  <!-- Kopf -->
-  <circle cx="400" cy="200" r="96" fill="#fff" data-c="#80cbc4"/>
+  <path d="M400 306 C478 306 504 392 504 470 C504 560 464 626 400 626 C336 626 296 560 296 470 C296 392 322 306 400 306 Z" fill="#fff" data-c="#80cbc4" transform="rotate(8 400 430)"/>
+  <ellipse cx="400" cy="500" rx="64" ry="96" fill="#fff" data-c="#fff59d" transform="rotate(8 400 430)"/>
   <!-- Schnabel -->
-  <path d="M470 158 Q606 176 726 232 Q600 286 470 268 Q450 212 470 158 Z" fill="#fff" data-c="#ffb74d"/>
-  <path d="M486 222 Q600 248 706 234" stroke-width="7"/>
+  <path d="M440 162 Q600 156 738 204 Q600 276 440 276 Z" fill="#fff" data-c="#ffb74d" transform="rotate(8 400 430)"/>
+  <!-- Kopf -->
+  <circle cx="392" cy="214" r="104" fill="#fff" data-c="#80cbc4" transform="rotate(8 400 430)"/>
+  <!-- Schnabel-Linie -->
+  <path d="M494 230 Q610 236 716 210" stroke-width="7" transform="rotate(8 400 430)"/>
   <!-- Auge -->
-  <circle cx="402" cy="178" r="38" fill="#fff"/>
-  <circle cx="413" cy="183" r="20" fill="#2b2b2b"/>
-  <circle cx="422" cy="174" r="8" fill="#fff" stroke="none"/>
-  <path d="M340 236 q20 12 40 0" stroke-width="7"/>
+  <circle cx="404" cy="190" r="42" fill="#fff" transform="rotate(8 400 430)"/>
+  <circle cx="416" cy="196" r="22" fill="#2b2b2b" transform="rotate(8 400 430)"/>
+  <circle cx="425" cy="186" r="8" fill="#fff" stroke="none" transform="rotate(8 400 430)"/>
+  <path d="M322 250 q20 12 40 0" stroke-width="7" transform="rotate(8 400 430)"/>
   <!-- Zehen -->
-  <path d="M336 680 l4 -22" stroke-width="7"/>
-  <path d="M356 684 l3 -22" stroke-width="7"/>
-  <path d="M444 684 l-3 -22" stroke-width="7"/>
-  <path d="M464 680 l-4 -22" stroke-width="7"/>
+  <path d="M312 704 v-20" stroke-width="7" transform="rotate(8 400 430)"/>
+  <path d="M340 704 v-20" stroke-width="7" transform="rotate(8 400 430)"/>
+  <path d="M460 704 v-20" stroke-width="7" transform="rotate(8 400 430)"/>
+  <path d="M488 704 v-20" stroke-width="7" transform="rotate(8 400 430)"/>
 </g>
 </svg>

@@ -22,23 +22,23 @@
   <ellipse cx="440" cy="430" rx="270" ry="210" fill="#fff" data-c="#ffca28"/>
   <path d="M185 500 L695 500 A270 210 0 0 1 185 500 Z" fill="#fff" data-c="#26a69a"/>
   <!-- Fenster -->
-  <ellipse cx="505" cy="372" rx="170" ry="122" fill="#fff" data-c="#b3e5fc"/>
+  <ellipse cx="500" cy="370" rx="182" ry="128" fill="#fff" data-c="#b3e5fc"/>
   <!-- Hund: Kopf -->
-  <ellipse cx="505" cy="386" rx="102" ry="90" fill="#fff" data-c="#bca08a"/>
+  <ellipse cx="500" cy="384" rx="120" ry="104" fill="#fff" data-c="#bca08a"/>
   <!-- Schlappohren -->
-  <ellipse cx="410" cy="398" rx="36" ry="74" transform="rotate(14 410 398)" fill="#fff" data-c="#6d4c41"/>
-  <ellipse cx="600" cy="398" rx="36" ry="74" transform="rotate(-14 600 398)" fill="#fff" data-c="#6d4c41"/>
-  <!-- Kopfhörerbügel (fest) -->
-  <path d="M428 330 Q505 262 582 330" stroke-width="8"/>
+  <ellipse cx="390" cy="404" rx="40" ry="80" transform="rotate(14 390 404)" fill="#fff" data-c="#6d4c41"/>
+  <ellipse cx="610" cy="404" rx="40" ry="80" transform="rotate(-14 610 404)" fill="#fff" data-c="#6d4c41"/>
+  <!-- Schnauze -->
+  <ellipse cx="500" cy="438" rx="64" ry="42" fill="#fff" data-c="#f3e5d8"/>
   <!-- Gesicht (fest) -->
-  <circle cx="470" cy="376" r="28" fill="#fff"/>
-  <circle cx="540" cy="376" r="28" fill="#fff"/>
-  <circle cx="475" cy="379" r="15" fill="#2b2b2b"/>
-  <circle cx="535" cy="379" r="15" fill="#2b2b2b"/>
-  <circle cx="480" cy="373" r="5" fill="#fff" stroke="none"/>
-  <circle cx="540" cy="373" r="5" fill="#fff" stroke="none"/>
-  <ellipse cx="505" cy="428" rx="46" ry="31" fill="#fff" stroke-width="7"/>
-  <ellipse cx="505" cy="414" rx="16" ry="11" fill="#2b2b2b"/>
-  <path d="M490 434 Q497.500 444 505 434 Q512.500 444 520 434" stroke-width="6"/>
+  <circle cx="458" cy="372" r="32" fill="#fff"/>
+  <circle cx="542" cy="372" r="32" fill="#fff"/>
+  <circle cx="464" cy="376" r="17" fill="#2b2b2b"/>
+  <circle cx="536" cy="376" r="17" fill="#2b2b2b"/>
+  <circle cx="470" cy="369" r="6" fill="#fff" stroke="none"/>
+  <circle cx="542" cy="369" r="6" fill="#fff" stroke="none"/>
+  <ellipse cx="500" cy="420" rx="19" ry="13" fill="#2b2b2b"/>
+  <path d="M500 433 L500 444" stroke-width="6"/>
+  <path d="M480 444 Q490 458 500 444 Q510 458 520 444" stroke-width="6"/>
 </g>
 </svg>

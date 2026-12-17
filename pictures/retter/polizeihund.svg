@@ -6,13 +6,18 @@
   <!-- Schwanz -->
   <ellipse cx="170" cy="555" rx="40" ry="88" transform="rotate(-28 170 555)" fill="#fff" data-c="#78909c"/>
   <!-- Körper -->
-  <path d="M330 420 C230 450 165 550 175 650 C182 728 250 748 350 748 L540 748 C556 700 556 600 550 540 C545 480 535 440 520 420 Z" fill="#fff" data-c="#90a4ae"/>
+  <path d="M330 420 C230 450 165 550 175 650 C182 728 250 748 350 748 L580 748 C600 700 600 600 590 540 C580 480 560 440 530 420 Z" fill="#fff" data-c="#90a4ae"/>
   <!-- Hinterbein und Pfote -->
   <ellipse cx="278" cy="658" rx="112" ry="90" fill="#fff" data-c="#78909c"/>
   <ellipse cx="322" cy="737" rx="88" ry="31" fill="#fff" data-c="#eceff1"/>
   <!-- Vorderbeine -->
-  <rect x="505" y="500" width="70" height="250" rx="35" fill="#fff" data-c="#cfd8dc"/>
-  <rect x="424" y="500" width="74" height="250" rx="37" fill="#fff" data-c="#eceff1"/>
+  <path d="M480 460 L560 460 C563 560 561 640 558 684 Q598 690 596 720 Q594 750 558 750 L484 750 Q448 750 446 720 Q444 690 484 684 C480 640 476 560 480 460 Z" fill="#fff" data-c="#cfd8dc"/>
+  <path d="M548 748 L548 724" stroke-width="7"/>
+  <path d="M574 748 L574 724" stroke-width="7"/>
+  <path d="M390 460 L476 460 C479 560 477 640 474 684 Q514 690 512 720 Q510 750 474 750 L394 750 Q358 750 356 720 Q354 690 394 684 C390 640 386 560 390 460 Z" fill="#fff" data-c="#eceff1"/>
+  <path d="M408 748 L408 724" stroke-width="7"/>
+  <path d="M433 748 L433 724" stroke-width="7"/>
+  <path d="M458 748 L458 724" stroke-width="7"/>
   <!-- Kopf -->
   <ellipse cx="430" cy="320" rx="178" ry="150" fill="#fff" data-c="#90a4ae"/>
   <!-- Ohren -->

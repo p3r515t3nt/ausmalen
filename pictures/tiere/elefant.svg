@@ -2,33 +2,41 @@
 <title>Elefant</title>
 <g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
   <!-- Sonne -->
-  <circle cx="664" cy="118" r="76" fill="#fff" data-c="#ffd54f"/>
+  <circle cx="672" cy="122" r="76" fill="#fff" data-c="#ffd54f"/>
   <!-- Wiese -->
   <ellipse cx="400" cy="792" rx="480" ry="92" fill="#fff" data-c="#8bd450"/>
   <!-- Schwanz (fest) -->
-  <path d="M706 392 Q772 426 758 516" stroke-width="10"/>
-  <ellipse cx="756" cy="544" rx="20" ry="32" transform="rotate(-8 756 544)" fill="#2b2b2b"/>
+  <path d="M728 440 Q766 470 760 548" stroke-width="10"/>
+  <path d="M760 536 Q782 560 772 590 Q756 604 744 586 Q738 560 760 536 Z" fill="#2b2b2b" stroke-width="6"/>
   <!-- hintere Beine -->
-  <path d="M346 540 L352 716 Q352 748 384 748 L424 748 Q456 748 456 716 L446 540 Z" fill="#fff" data-c="#8fa3b8"/>
-  <path d="M492 540 L482 716 Q482 748 514 748 L554 748 Q586 748 586 716 L592 540 Z" fill="#fff" data-c="#8fa3b8"/>
-  <!-- Körper -->
-  <ellipse cx="484" cy="446" rx="236" ry="200" fill="#fff" data-c="#a9bfd6"/>
+  <path d="M424 560 L420 716 Q420 744 448 744 L486 744 Q514 744 512 716 L508 560 Z" fill="#fff" data-c="#8fa3b8"/>
+  <path d="M520 560 L516 716 Q516 744 544 744 L582 744 Q610 744 608 716 L604 560 Z" fill="#fff" data-c="#8fa3b8"/>
   <!-- vordere Beine -->
-  <path d="M246 566 Q246 520 296 520 Q346 520 346 566 L354 716 Q356 758 316 758 L270 758 Q230 758 232 716 Z" fill="#fff" data-c="#a9bfd6"/>
-  <path d="M590 566 Q590 520 640 520 Q690 520 690 566 L700 716 Q702 758 662 758 L618 758 Q578 758 578 716 Z" fill="#fff" data-c="#a9bfd6"/>
-  <path d="M252 747 q14 -24 28 0 M280 747 q14 -24 28 0 M308 747 q14 -24 28 0" stroke-width="7"/>
-  <path d="M598 747 q14 -24 28 0 M626 747 q14 -24 28 0 M654 747 q14 -24 28 0" stroke-width="7"/>
-  <!-- Kopf mit Rüssel (eine Fläche) -->
-  <path d="M115 361 A160 160 0 1 1 202 465 C206 520 200 580 176 624 Q134 700 62 678 Q20 664 34 626 Q46 594 78 606 Q96 610 104 584 C124 540 106 440 115 361 Z" fill="#fff" data-c="#b7cbe0"/>
-  <path d="M110 524 q24 12 48 4 M116 472 q26 12 54 4" stroke-width="7"/>
-  <!-- Ohr -->
-  <ellipse cx="352" cy="322" rx="100" ry="138" fill="#fff" data-c="#f4b6c2"/>
-  <!-- Auge -->
-  <circle cx="192" cy="286" r="38" fill="#fff"/>
-  <circle cx="186" cy="290" r="21" fill="#2b2b2b"/>
-  <circle cx="194" cy="282" r="7" fill="#fff" stroke="none"/>
-  <!-- Mund und Wange -->
-  <path d="M206 430 Q236 452 264 430" stroke-width="7"/>
-  <path d="M200 354 q16 10 32 0" stroke-width="7"/>
+  <path d="M326 560 L318 718 Q316 754 352 754 L400 754 Q436 754 432 718 L422 560 Z" fill="#fff" data-c="#a9bfd6"/>
+  <path d="M596 560 L590 718 Q588 754 624 754 L672 754 Q708 754 704 718 L694 560 Z" fill="#fff" data-c="#a9bfd6"/>
+  <path d="M336 754 Q348 728 360 754 M364 754 Q376 728 388 754 M392 754 Q404 728 416 754" fill="#fff" stroke-width="7"/>
+  <path d="M608 754 Q620 728 632 754 M636 754 Q648 728 660 754 M664 754 Q676 728 688 754" fill="#fff" stroke-width="7"/>
+  <!-- Körper -->
+  <ellipse cx="500" cy="462" rx="236" ry="172" fill="#fff" data-c="#a9bfd6"/>
+  <!-- Ohren -->
+  <ellipse cx="128" cy="292" rx="100" ry="128" transform="rotate(-12 128 292)" fill="#fff" data-c="#a9bfd6"/>
+  <ellipse cx="398" cy="292" rx="100" ry="128" transform="rotate(12 398 292)" fill="#fff" data-c="#a9bfd6"/>
+  <ellipse cx="124" cy="300" rx="60" ry="86" transform="rotate(-12 124 300)" fill="#fff" data-c="#f4b6c2"/>
+  <ellipse cx="402" cy="300" rx="60" ry="86" transform="rotate(12 402 300)" fill="#fff" data-c="#f4b6c2"/>
+  <!-- Rüssel -->
+  <path d="M226 320 L300 320 C302 440 294 520 272 570 Q246 628 184 622 Q126 614 124 566 Q126 528 162 532 Q188 536 198 556 Q214 538 222 500 C228 450 226 400 226 320 Z" fill="#fff" data-c="#b7cbe0"/>
+  <path d="M236 450 q24 10 54 0 M228 510 q24 10 50 0" stroke-width="7"/>
+  <!-- Kopf -->
+  <ellipse cx="263" cy="266" rx="136" ry="128" fill="#fff" data-c="#b7cbe0"/>
+  <!-- Augen -->
+  <circle cx="208" cy="236" r="34" fill="#fff"/>
+  <circle cx="318" cy="236" r="34" fill="#fff"/>
+  <circle cx="214" cy="240" r="19" fill="#2b2b2b"/>
+  <circle cx="312" cy="240" r="19" fill="#2b2b2b"/>
+  <circle cx="221" cy="233" r="7" fill="#fff" stroke="none"/>
+  <circle cx="319" cy="233" r="7" fill="#fff" stroke="none"/>
+  <!-- Mund und Wangen -->
+  <path d="M308 350 Q332 370 356 346" stroke-width="7"/>
+  <path d="M158 298 q16 10 32 0 M336 298 q16 10 32 0" stroke-width="7"/>
 </g>
 </svg>

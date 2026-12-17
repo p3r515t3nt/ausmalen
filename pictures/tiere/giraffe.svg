@@ -7,19 +7,19 @@
   <path d="M136 500 Q92 536 90 596" stroke-width="10"/>
   <ellipse cx="86" cy="622" rx="21" ry="33" transform="rotate(10 86 622)" fill="#2b2b2b"/>
   <!-- hintere Beine -->
-  <rect x="238" y="580" width="72" height="188" rx="26" fill="#fff" data-c="#eeb23a"/>
-  <rect x="316" y="580" width="72" height="188" rx="26" fill="#fff" data-c="#eeb23a"/>
-  <rect x="238" y="742" width="72" height="26" rx="12" fill="#2b2b2b"/>
-  <rect x="316" y="742" width="72" height="26" rx="12" fill="#2b2b2b"/>
+  <path d="M238 610 Q238 580 274 580 Q310 580 310 610 L300 754 Q274 764 248 754 Z" fill="#fff" data-c="#eeb23a"/>
+  <path d="M316 610 Q316 580 352 580 Q388 580 388 610 L378 754 Q352 764 326 754 Z" fill="#fff" data-c="#eeb23a"/>
+  <path d="M246 738 Q274 730 302 738 L302 760 Q302 768 290 768 L258 768 Q246 768 246 760 Z" fill="#2b2b2b"/>
+  <path d="M324 738 Q352 730 380 738 L380 760 Q380 768 368 768 L336 768 Q324 768 324 760 Z" fill="#2b2b2b"/>
   <!-- Hals -->
   <path d="M456 200 L594 200 C596 340 572 460 500 588 L352 500 C418 420 454 320 456 200 Z" fill="#fff" data-c="#ffd24d"/>
+  <!-- vordere Beine -->
+  <path d="M158 614 Q158 584 196 584 Q234 584 234 614 L224 762 Q196 772 168 762 Z" fill="#fff" data-c="#ffd24d"/>
+  <path d="M394 614 Q394 584 432 584 Q470 584 470 614 L460 762 Q432 772 404 762 Z" fill="#fff" data-c="#ffd24d"/>
+  <path d="M166 746 Q196 738 226 746 L226 768 Q226 776 214 776 L178 776 Q166 776 166 768 Z" fill="#2b2b2b"/>
+  <path d="M402 746 Q432 738 462 746 L462 768 Q462 776 450 776 L414 776 Q402 776 402 768 Z" fill="#2b2b2b"/>
   <!-- Körper -->
   <ellipse cx="320" cy="540" rx="204" ry="102" fill="#fff" data-c="#ffd24d"/>
-  <!-- vordere Beine -->
-  <rect x="158" y="584" width="76" height="192" rx="28" fill="#fff" data-c="#ffd24d"/>
-  <rect x="394" y="584" width="76" height="192" rx="28" fill="#fff" data-c="#ffd24d"/>
-  <rect x="158" y="748" width="76" height="28" rx="13" fill="#2b2b2b"/>
-  <rect x="394" y="748" width="76" height="28" rx="13" fill="#2b2b2b"/>
   <!-- Flecken auf dem Körper -->
   <ellipse cx="212" cy="512" rx="52" ry="45" transform="rotate(-18 212 512)" fill="#fff" data-c="#c9772c"/>
   <ellipse cx="318" cy="566" rx="52" ry="45" transform="rotate(12 318 566)" fill="#fff" data-c="#c9772c"/>

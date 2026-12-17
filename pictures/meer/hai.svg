@@ -30,8 +30,6 @@
   <circle cx="188" cy="352" r="48" fill="#fff"/>
   <circle cx="180" cy="358" r="24" fill="#2b2b2b"/>
   <circle cx="189" cy="349" r="9" fill="#fff" stroke="none"/>
-  <!-- Wange -->
-  <path d="M262 420 q20 12 40 0" stroke-width="7"/>
   <!-- Luftblasen (fest) -->
   <circle cx="60" cy="270" r="22" stroke-width="7"/>
   <circle cx="100" cy="222" r="14" stroke-width="7"/>

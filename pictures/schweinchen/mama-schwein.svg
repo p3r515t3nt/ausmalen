@@ -8,16 +8,16 @@
   <path d="M414 610 V716 Q414 762 461 762 Q508 762 508 716 V610 Z" fill="#fff" data-c="#ffc2d1"/>
   <path d="M339 762 V736" stroke-width="7"/>
   <path d="M461 762 V736" stroke-width="7"/>
-  <!-- Arm unten (rechts im Bild) -->
-  <path d="M496 460 Q566 492 577 571 A33 33 0 0 0 643 561 Q626 448 524 400 A33 33 0 0 0 496 460 Z" fill="#fff" data-c="#ffc2d1"/>
   <!-- winkender Arm (links im Bild) -->
   <path d="M297 403 Q221 391 192 294 A33 33 0 0 0 128 314 Q171 449 287 469 A33 33 0 0 0 297 403 Z" fill="#fff" data-c="#ffc2d1"/>
   <!-- Kleid -->
-  <path d="M300 372 Q236 500 190 628 Q400 694 610 628 Q564 500 500 372 Z" fill="#fff" data-c="#b39ddb"/>
+  <path d="M300 372 Q258 418 248 500 Q236 580 206 640 Q400 694 594 640 Q564 580 552 500 Q542 418 500 372 Z" fill="#fff" data-c="#b39ddb"/>
   <!-- Schürze -->
-  <path d="M322 446 H478 Q500 550 520 646 Q400 680 280 646 Q300 550 322 446 Z" fill="#fff" data-c="#fff176"/>
+  <path d="M332 446 H468 Q482 546 500 640 Q400 664 300 640 Q318 546 332 446 Z" fill="#fff" data-c="#fff176"/>
   <!-- Schürzentasche (fest) -->
   <path d="M352 540 H448 V586 Q400 620 352 586 Z" stroke-width="7"/>
+  <!-- Arm unten (rechts im Bild, Schulter unter dem Kopf) -->
+  <path d="M522 362 Q578 408 590 500 Q602 556 600 594 A34 34 0 0 1 534 598 Q534 540 522 502 Q506 444 456 392 Z" fill="#fff" data-c="#ffc2d1"/>
   <!-- Ohren -->
   <path d="M230 198 Q166 107 208 53 Q304 56 368 128 Z" fill="#fff" data-c="#f7a1bc"/>
   <path d="M570 198 Q634 107 592 53 Q496 56 432 128 Z" fill="#fff" data-c="#f7a1bc"/>

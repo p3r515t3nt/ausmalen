@@ -3,22 +3,22 @@
 <g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
   <!-- Wiese -->
   <ellipse cx="400" cy="756" rx="390" ry="46" fill="#fff" data-c="#8bd450"/>
-  <!-- Schwanz -->
-  <path d="M214 530 Q112 512 82 584 Q66 644 118 650 Q160 648 166 608 Q180 584 226 608 Z" fill="#fff" data-c="#a0622d"/>
+  <!-- Schwanz (wedelt) -->
+  <path d="M196 600 Q110 606 76 548 Q52 504 66 470 Q80 446 104 456 Q126 468 118 500 Q114 540 190 548 Z" fill="#fff" data-c="#a0622d"/>
   <!-- hintere Beine -->
-  <rect x="270" y="560" width="82" height="186" rx="34" fill="#fff" data-c="#cf9a4f"/>
-  <rect x="370" y="560" width="82" height="186" rx="34" fill="#fff" data-c="#cf9a4f"/>
+  <rect x="276" y="580" width="88" height="166" rx="40" fill="#fff" data-c="#cf9a4f"/>
+  <rect x="378" y="580" width="88" height="166" rx="40" fill="#fff" data-c="#cf9a4f"/>
   <!-- Körper -->
-  <ellipse cx="360" cy="536" rx="192" ry="116" fill="#fff" data-c="#e8b56a"/>
-  <!-- vordere Beine -->
-  <rect x="194" y="580" width="78" height="170" rx="36" fill="#fff" data-c="#e8b56a"/>
-  <rect x="452" y="580" width="78" height="170" rx="36" fill="#fff" data-c="#e8b56a"/>
-  <path d="M220 750 v-18 M246 750 v-18" stroke-width="7"/>
-  <path d="M478 750 v-18 M504 750 v-18" stroke-width="7"/>
-  <!-- Umhang -->
-  <path d="M500 424 Q420 330 300 318 Q170 308 40 248 Q92 338 50 420 Q114 446 92 512 Q200 482 300 502 Q400 520 484 486 Z" fill="#fff" data-c="#29c4c0"/>
+  <ellipse cx="364" cy="540" rx="202" ry="118" fill="#fff" data-c="#e8b56a"/>
+  <!-- Umhang (weht im Wind) -->
+  <path d="M540 430 Q450 312 310 298 Q190 286 66 232 Q36 288 70 334 Q36 392 78 432 Q150 470 240 478 Q370 490 466 484 Q520 470 540 430 Z" fill="#fff" data-c="#29c4c0"/>
   <!-- Stern auf dem Umhang -->
-  <polygon points="236,340 255,379 299,386 267,416 275,459 236,439 197,459 205,416 173,386 217,379" fill="#fff" data-c="#ffd93b"/>
+  <polygon points="236,296 255,335 299,342 267,372 275,415 236,395 197,415 205,372 173,342 217,335" fill="#fff" data-c="#ffd93b"/>
+  <!-- vordere Beine -->
+  <rect x="190" y="592" width="92" height="156" rx="42" fill="#fff" data-c="#f0c584"/>
+  <rect x="460" y="592" width="92" height="156" rx="42" fill="#fff" data-c="#f0c584"/>
+  <path d="M222 748 v-20 M250 748 v-20" stroke-width="7"/>
+  <path d="M492 748 v-20 M520 748 v-20" stroke-width="7"/>
   <!-- Kopf -->
   <circle cx="548" cy="292" r="150" fill="#fff" data-c="#e8b56a"/>
   <!-- Ohren -->

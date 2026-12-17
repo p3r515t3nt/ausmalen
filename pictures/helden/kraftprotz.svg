@@ -4,39 +4,39 @@
   <!-- Boden -->
   <ellipse cx="400" cy="764" rx="384" ry="32" fill="#fff" data-c="#c9a36b"/>
   <!-- Felsen -->
-  <path d="M150 270 Q84 226 126 150 Q150 68 270 52 Q360 18 470 46 Q604 44 654 134 Q722 206 652 270 Q560 298 400 286 Q240 298 150 270 Z" fill="#fff" data-c="#a9b0b8"/>
-  <path d="M250 110 L300 148 L282 196" stroke-width="7"/>
-  <path d="M520 100 L562 140" stroke-width="7"/>
-  <path d="M410 206 q32 -16 64 0" stroke-width="7"/>
+  <path d="M150 240 Q84 200 124 136 Q150 60 270 46 Q360 16 470 40 Q604 38 654 120 Q722 186 652 240 Q560 266 400 256 Q240 266 150 240 Z" fill="#fff" data-c="#a9b0b8"/>
+  <path d="M250 100 L300 136 L282 180" stroke-width="7"/>
+  <path d="M520 92 L562 130" stroke-width="7"/>
+  <path d="M410 188 q32 -16 64 0" stroke-width="7"/>
   <!-- Umhang -->
-  <path d="M300 500 Q176 584 112 734 Q176 752 234 722 Q290 750 340 728 L460 728 Q510 750 566 722 Q624 752 688 734 Q624 584 500 500 Z" fill="#fff" data-c="#e0559b"/>
+  <path d="M300 486 Q176 576 112 730 Q250 754 400 740 Q550 754 688 730 Q624 576 500 486 Z" fill="#fff" data-c="#e0559b"/>
   <!-- Arme -->
-  <path d="M290 564 L178 300 Q168 256 212 250 Q252 250 260 290 L352 520 Z" fill="#fff" data-c="#ffb31a"/>
-  <path d="M510 564 L622 300 Q632 256 588 250 Q548 250 540 290 L448 520 Z" fill="#fff" data-c="#ffb31a"/>
+  <path d="M290 540 L178 290 Q166 238 212 232 Q254 230 262 274 L352 500 Z" fill="#fff" data-c="#ffb31a"/>
+  <path d="M510 540 L622 290 Q634 238 588 232 Q546 230 538 274 L448 500 Z" fill="#fff" data-c="#ffb31a"/>
   <!-- Hose -->
-  <path d="M284 630 L516 630 L528 732 L418 732 L400 688 L382 732 L272 732 Z" fill="#fff" data-c="#4a90e2"/>
+  <path d="M286 600 L514 600 L532 726 L418 726 L400 646 L382 726 L268 726 Z" fill="#fff" data-c="#4a90e2"/>
   <!-- Stiefel -->
-  <ellipse cx="318" cy="738" rx="82" ry="36" fill="#fff" data-c="#e0559b"/>
-  <ellipse cx="482" cy="738" rx="82" ry="36" fill="#fff" data-c="#e0559b"/>
+  <ellipse cx="318" cy="736" rx="86" ry="38" fill="#fff" data-c="#e0559b"/>
+  <ellipse cx="482" cy="736" rx="86" ry="38" fill="#fff" data-c="#e0559b"/>
   <!-- Körper -->
-  <rect x="280" y="474" width="240" height="180" rx="52" fill="#fff" data-c="#ffd84a"/>
+  <rect x="280" y="452" width="240" height="172" rx="52" fill="#fff" data-c="#ffd84a"/>
   <!-- Gürtel -->
-  <rect x="280" y="604" width="240" height="44" rx="12" fill="#fff" data-c="#e0559b"/>
-  <circle cx="400" cy="626" r="14" fill="#fff" stroke-width="7"/>
+  <rect x="280" y="578" width="240" height="44" rx="12" fill="#fff" data-c="#e0559b"/>
+  <circle cx="400" cy="600" r="14" fill="#fff" stroke-width="7"/>
   <!-- Kopf -->
-  <circle cx="400" cy="398" r="114" fill="#fff" data-c="#ffdcb8"/>
+  <circle cx="400" cy="372" r="120" fill="#fff" data-c="#ffdcb8"/>
   <!-- Haare -->
-  <path d="M288 380 Q290 282 400 282 Q510 282 512 380 Q480 332 440 328 L420 348 L400 326 L380 348 L360 328 Q320 332 288 380 Z" fill="#fff" data-c="#3d3d4a"/>
+  <path d="M 282 353 Q 284 250 400 250 Q 516 250 518 353 Q 484 303 442 298 L 421 319 L 400 296 L 379 319 L 358 298 Q 316 303 282 353 Z" fill="#fff" data-c="#3d3d4a"/>
   <!-- Augenmaske -->
-  <path d="M288 404 Q288 368 326 366 L474 366 Q512 368 512 404 Q510 442 462 442 Q428 442 400 424 Q372 442 338 442 Q290 442 288 404 Z" fill="#fff" data-c="#e0559b"/>
+  <path d="M 282 378 Q 282 340 322 338 L 478 338 Q 518 340 518 378 Q 516 418 465 418 Q 429 418 400 399 Q 371 418 335 418 Q 284 418 282 378 Z" fill="#fff" data-c="#e0559b"/>
   <!-- Augen (fest) -->
-  <circle cx="352" cy="404" r="27" fill="#fff"/>
-  <circle cx="448" cy="404" r="27" fill="#fff"/>
-  <circle cx="356" cy="406" r="15" fill="#2b2b2b"/>
-  <circle cx="444" cy="406" r="15" fill="#2b2b2b"/>
-  <circle cx="361" cy="401" r="5" fill="#fff" stroke="none"/>
-  <circle cx="449" cy="401" r="5" fill="#fff" stroke="none"/>
+  <circle cx="349" cy="378" r="28" fill="#fff"/>
+  <circle cx="451" cy="378" r="28" fill="#fff"/>
+  <circle cx="354" cy="380" r="16" fill="#2b2b2b"/>
+  <circle cx="446" cy="380" r="16" fill="#2b2b2b"/>
+  <circle cx="359" cy="375" r="5" fill="#fff" stroke="none"/>
+  <circle cx="452" cy="375" r="5" fill="#fff" stroke="none"/>
   <!-- Mund -->
-  <path d="M362 462 Q400 498 438 462 Z" fill="#fff" stroke-width="7"/>
+  <path d="M 360 439 Q 400 477 440 439 Z" fill="#fff" stroke-width="7"/>
 </g>
 </svg>

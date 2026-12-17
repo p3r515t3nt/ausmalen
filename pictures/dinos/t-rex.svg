@@ -16,11 +16,13 @@
   <!-- Körper -->
   <ellipse cx="365" cy="510" rx="158" ry="192" transform="rotate(12 365 510)" fill="#fff" data-c="#66bb6a"/>
   <!-- Bauch -->
-  <ellipse cx="416" cy="532" rx="60" ry="116" transform="rotate(12 416 532)" fill="#fff" data-c="#fff59d"/>
+  <ellipse cx="398" cy="526" rx="76" ry="132" transform="rotate(12 398 526)" fill="#fff" data-c="#fff59d"/>
   <!-- vorderes Bein -->
   <path d="M230 600 C230 520 390 520 395 610 C398 660 380 690 372 700 Q420 705 428 730 Q432 752 405 752 L270 752 Q245 752 245 725 L248 690 C235 670 230 640 230 600 Z" fill="#fff" data-c="#66bb6a"/>
   <!-- Ärmchen -->
-  <path d="M438 446 Q438 412 480 412 C522 410 570 430 594 456 Q608 478 586 490 Q564 496 550 482 C520 488 492 492 466 490 Q438 486 438 446 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M428 436 C426 400 482 396 490 432 L498 462 L546 456 Q580 454 582 482 Q584 510 552 512 L502 518 Q462 522 452 492 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M580 470 l14 -8" stroke-width="7"/>
+  <path d="M582 496 l14 6" stroke-width="7"/>
   <!-- Kopf -->
   <path d="M340 240 C340 130 430 75 530 80 C600 82 640 110 680 130 C730 150 758 200 755 250 C752 320 700 360 620 362 L470 365 C390 365 340 320 340 240 Z" fill="#fff" data-c="#66bb6a"/>
   <!-- Auge -->

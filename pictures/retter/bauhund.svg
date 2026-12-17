@@ -12,15 +12,15 @@
   <!-- Schwanz -->
   <ellipse cx="566" cy="432" rx="32" ry="80" transform="rotate(30 566 432)" fill="#fff" data-c="#8d4a1c"/>
   <!-- hintere Beine (weiter weg) -->
-  <rect x="318" y="590" width="76" height="140" rx="36" fill="#fff" data-c="#8d4a1c"/>
-  <rect x="508" y="590" width="76" height="140" rx="36" fill="#fff" data-c="#8d4a1c"/>
-  <!-- Körper -->
-  <path d="M210 468 C280 428 470 428 534 456 C598 486 600 618 536 650 C466 682 270 684 206 652 C146 622 146 504 210 468 Z" fill="#fff" data-c="#c77b3b"/>
-  <!-- Rückenfleck -->
-  <path d="M372 446 C430 436 500 440 540 462 C562 496 540 536 488 538 C432 540 386 512 372 446 Z" fill="#fff" data-c="#7b3f17"/>
+  <rect x="318" y="590" width="80" height="148" rx="38" fill="#fff" data-c="#8d4a1c"/>
+  <rect x="512" y="590" width="80" height="148" rx="38" fill="#fff" data-c="#8d4a1c"/>
   <!-- vordere Beine mit Pfoten -->
   <path d="M300 610 L300 708 Q300 742 268 742 L214 742 Q188 742 188 720 Q188 696 224 694 L224 610 Z" fill="#fff" data-c="#b5651d"/>
   <path d="M520 610 L520 708 Q520 742 488 742 L434 742 Q408 742 408 720 Q408 696 444 694 L444 610 Z" fill="#fff" data-c="#b5651d"/>
+  <!-- Körper -->
+  <path d="M210 470 C280 434 470 434 534 458 C596 486 598 604 536 632 C466 660 270 662 206 634 C148 606 148 506 210 470 Z" fill="#fff" data-c="#c77b3b"/>
+  <!-- Rückenfleck -->
+  <path d="M372 446 C430 436 500 440 540 462 C562 496 540 536 488 538 C432 540 386 512 372 446 Z" fill="#fff" data-c="#7b3f17"/>
   <!-- Kopf -->
   <ellipse cx="240" cy="322" rx="165" ry="145" fill="#fff" data-c="#c77b3b"/>
   <!-- Schlappohren -->

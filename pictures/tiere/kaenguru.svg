@@ -2,43 +2,54 @@
 <title>Känguru</title>
 <g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
   <!-- Sonne -->
-  <circle cx="140" cy="140" r="78" fill="#fff" data-c="#ffd54f"/>
+  <circle cx="118" cy="118" r="74" fill="#fff" data-c="#ffd54f"/>
   <!-- Boden -->
   <ellipse cx="400" cy="800" rx="480" ry="84" fill="#fff" data-c="#f2c46d"/>
   <!-- Schwanz -->
-  <path d="M370 570 C300 600 260 690 200 694 C160 696 140 670 134 640 A30 30 0 0 0 74 646 C74 720 130 762 210 764 C320 766 410 740 460 700 Z" fill="#fff" data-c="#b97a3f"/>
+  <path d="M500 640 C590 650 664 664 712 628 Q752 598 772 632 Q786 690 720 724 C640 760 540 752 470 736 Z" fill="#fff" data-c="#b97a3f"/>
   <!-- Körper -->
-  <path d="M500 290 C405 300 330 440 340 590 C345 700 430 745 520 738 C620 730 670 640 655 520 C642 400 595 290 500 290 Z" fill="#fff" data-c="#d99a58"/>
-  <!-- Baby im Beutel -->
-  <path d="M538 525 Q508 486 522 452 Q558 472 562 510 A56 56 0 0 1 594 510 Q598 472 634 452 Q648 486 618 525 A56 56 0 1 1 538 525 Z" fill="#fff" data-c="#f0b878"/>
-  <circle cx="560" cy="558" r="8" fill="#2b2b2b" stroke-width="6"/>
-  <circle cx="596" cy="558" r="8" fill="#2b2b2b" stroke-width="6"/>
-  <ellipse cx="578" cy="577" rx="9" ry="7" fill="#2b2b2b" stroke-width="6"/>
-  <path d="M565 592 Q578 602 591 592" stroke-width="6"/>
-  <!-- Beutel -->
-  <path d="M498 600 Q578 640 658 596 C670 670 642 722 580 724 C525 724 494 668 498 600 Z" fill="#fff" data-c="#f5d6a8"/>
+  <path d="M400 262 C296 272 244 420 246 560 C248 690 318 740 400 740 C482 740 552 690 554 560 C556 420 504 272 400 262 Z" fill="#fff" data-c="#d99a58"/>
   <!-- Oberschenkel -->
-  <ellipse cx="430" cy="650" rx="115" ry="95" fill="#fff" data-c="#c98a4b"/>
-  <!-- Fuß -->
-  <ellipse cx="550" cy="745" rx="150" ry="34" fill="#fff" data-c="#e8b06e"/>
-  <!-- Arm -->
-  <ellipse cx="612" cy="388" rx="34" ry="68" transform="rotate(-65 612 388)" fill="#fff" data-c="#c98a4b"/>
+  <ellipse cx="276" cy="656" rx="74" ry="90" transform="rotate(14 276 656)" fill="#fff" data-c="#c98a4b"/>
+  <ellipse cx="524" cy="656" rx="74" ry="90" transform="rotate(-14 524 656)" fill="#fff" data-c="#c98a4b"/>
+  <!-- Baby im Beutel -->
+  <path d="M330 506 Q312 464 322 430 Q356 438 374 466 Q400 458 426 466 Q444 438 478 430 Q488 464 470 506 A74 74 0 1 1 330 506 Z" fill="#fff" data-c="#f0b878"/>
+  <path d="M336 452 Q348 466 354 482 M464 452 Q452 466 446 482" stroke-width="6"/>
+  <ellipse cx="400" cy="566" rx="48" ry="34" fill="#fff" data-c="#fbe3c0"/>
+  <circle cx="368" cy="516" r="17" fill="#fff" stroke-width="6"/>
+  <circle cx="432" cy="516" r="17" fill="#fff" stroke-width="6"/>
+  <circle cx="371" cy="519" r="10" fill="#2b2b2b" stroke="none"/>
+  <circle cx="429" cy="519" r="10" fill="#2b2b2b" stroke="none"/>
+  <circle cx="374" cy="515" r="3.5" fill="#fff" stroke="none"/>
+  <circle cx="432" cy="515" r="3.5" fill="#fff" stroke="none"/>
+  <ellipse cx="400" cy="556" rx="13" ry="9" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M384 574 Q400 588 416 574" stroke-width="6"/>
+  <!-- Beutel -->
+  <path d="M300 600 Q400 640 500 600 C510 684 470 732 400 734 C330 732 290 684 300 600 Z" fill="#fff" data-c="#f5d6a8"/>
+  <!-- Füße -->
+  <ellipse cx="272" cy="748" rx="120" ry="34" transform="rotate(-4 272 748)" fill="#fff" data-c="#b97a3f"/>
+  <ellipse cx="528" cy="748" rx="120" ry="34" transform="rotate(4 528 748)" fill="#fff" data-c="#b97a3f"/>
+  <!-- Arme -->
+  <ellipse cx="290" cy="488" rx="32" ry="74" transform="rotate(-16 290 488)" fill="#fff" data-c="#c98a4b"/>
+  <ellipse cx="510" cy="488" rx="32" ry="74" transform="rotate(16 510 488)" fill="#fff" data-c="#c98a4b"/>
   <!-- Ohren -->
-  <path d="M390 170 C340 130 340 60 375 28 C425 50 460 100 460 150 Z" fill="#fff" data-c="#c98a4b"/>
-  <path d="M610 170 C660 130 660 60 625 28 C575 50 540 100 540 150 Z" fill="#fff" data-c="#c98a4b"/>
+  <path d="M310 168 C262 128 256 62 282 30 C334 44 366 94 372 142 Z" fill="#fff" data-c="#c98a4b"/>
+  <path d="M490 168 C538 128 544 62 518 30 C466 44 434 94 428 142 Z" fill="#fff" data-c="#c98a4b"/>
+  <path d="M310 132 Q294 92 294 62 Q324 82 340 120" stroke-width="7"/>
+  <path d="M490 132 Q506 92 506 62 Q476 82 460 120" stroke-width="7"/>
   <!-- Kopf -->
-  <ellipse cx="500" cy="202" rx="128" ry="106" fill="#fff" data-c="#e6ad6e"/>
+  <ellipse cx="400" cy="204" rx="126" ry="104" fill="#fff" data-c="#e6ad6e"/>
   <!-- Schnauze -->
-  <ellipse cx="500" cy="278" rx="72" ry="62" fill="#fff" data-c="#f5d6a8"/>
-  <ellipse cx="500" cy="250" rx="20" ry="14" fill="#2b2b2b" stroke-width="6"/>
-  <path d="M500 266 V284" stroke-width="7"/>
-  <path d="M470 292 Q500 320 530 292" stroke-width="7"/>
+  <ellipse cx="400" cy="276" rx="74" ry="60" fill="#fff" data-c="#f5d6a8"/>
+  <ellipse cx="400" cy="250" rx="20" ry="14" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M400 266 V282" stroke-width="7"/>
+  <path d="M370 290 Q400 318 430 290" stroke-width="7"/>
   <!-- Augen -->
-  <circle cx="436" cy="178" r="33" fill="#fff"/>
-  <circle cx="564" cy="178" r="33" fill="#fff"/>
-  <circle cx="442" cy="182" r="18" fill="#2b2b2b"/>
-  <circle cx="558" cy="182" r="18" fill="#2b2b2b"/>
-  <circle cx="448" cy="175" r="6" fill="#fff" stroke="none"/>
-  <circle cx="564" cy="175" r="6" fill="#fff" stroke="none"/>
+  <circle cx="338" cy="182" r="34" fill="#fff"/>
+  <circle cx="462" cy="182" r="34" fill="#fff"/>
+  <circle cx="344" cy="186" r="19" fill="#2b2b2b"/>
+  <circle cx="456" cy="186" r="19" fill="#2b2b2b"/>
+  <circle cx="351" cy="179" r="7" fill="#fff" stroke="none"/>
+  <circle cx="463" cy="179" r="7" fill="#fff" stroke="none"/>
 </g>
 </svg>
