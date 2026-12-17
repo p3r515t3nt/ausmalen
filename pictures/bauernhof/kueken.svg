@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f2ff">
+<title>Küken</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Flügel -->
+  <ellipse cx="150" cy="446" rx="98" ry="62" transform="rotate(-32 150 446)" fill="#fff" data-c="#ffc933"/>
+  <ellipse cx="650" cy="446" rx="98" ry="62" transform="rotate(32 650 446)" fill="#fff" data-c="#ffc933"/>
+  <!-- Körper -->
+  <circle cx="400" cy="380" r="238" fill="#fff" data-c="#ffe14d"/>
+  <!-- Eierschale unten -->
+  <path d="M132 548 L200 612 L266 548 L332 612 L400 548 L468 612 L534 548 L600 612 L668 548 Q690 772 400 772 Q110 772 132 548 Z" fill="#fff" data-c="#fff3e0"/>
+  <!-- Eierschale als Hut -->
+  <path d="M268 196 L312 152 L356 198 L400 152 L444 198 L488 152 L532 196 Q524 52 400 46 Q276 52 268 196 Z" transform="rotate(-10 400 150)" fill="#fff" data-c="#fff3e0"/>
+  <!-- Schnabel -->
+  <path d="M314 386 Q400 316 486 386 Q400 482 314 386 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M322 388 Q400 410 478 388" stroke-width="7"/>
+  <!-- Augen -->
+  <circle cx="290" cy="312" r="44" fill="#fff"/>
+  <circle cx="510" cy="312" r="44" fill="#fff"/>
+  <circle cx="298" cy="318" r="25" fill="#2b2b2b"/>
+  <circle cx="502" cy="318" r="25" fill="#2b2b2b"/>
+  <circle cx="307" cy="309" r="9" fill="#fff" stroke="none"/>
+  <circle cx="511" cy="309" r="9" fill="#fff" stroke="none"/>
+  <!-- Wangen -->
+  <path d="M212 400 q24 14 48 0" stroke-width="7"/>
+  <path d="M540 400 q24 14 48 0" stroke-width="7"/>
+</g>
+</svg>

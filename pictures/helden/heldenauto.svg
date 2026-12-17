@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff0d6">
+<title>Heldenauto</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="660" cy="130" r="80" fill="#fff" data-c="#ffd93b"/>
+  <!-- Straße -->
+  <path d="M-20 694 Q400 664 820 694 L820 820 L-20 820 Z" fill="#fff" data-c="#b8bcc4"/>
+  <path d="M90 752 L230 746 M330 744 L470 742 M570 744 L710 750" stroke-width="8"/>
+  <!-- Feuerstrahl -->
+  <path d="M130 440 Q60 404 14 462 Q62 468 28 512 Q76 508 46 566 Q100 556 134 544 Z" fill="#fff" data-c="#ff7043"/>
+  <!-- Heckflosse -->
+  <path d="M124 440 Q96 320 160 244 Q206 330 326 386 Z" fill="#fff" data-c="#8c6cf0"/>
+  <!-- Glaskuppel -->
+  <path d="M316 384 Q330 238 450 234 Q556 240 590 384 Z" fill="#fff" data-c="#bfe9ff"/>
+  <path d="M452 236 L452 372" stroke-width="7"/>
+  <!-- Karosserie -->
+  <path d="M110 520 Q102 434 196 408 L336 372 L566 372 Q704 392 772 498 Q784 566 742 584 L140 584 Q112 572 110 520 Z" fill="#fff" data-c="#3d8bff"/>
+  <path d="M150 470 L330 470" stroke-width="7"/>
+  <!-- Scheinwerfer (fest) -->
+  <ellipse cx="726" cy="490" rx="22" ry="32" fill="#fff"/>
+  <!-- Stern -->
+  <polygon points="430,406 452,449 500,457 466,492 474,540 430,518 386,540 394,492 360,457 408,449" fill="#fff" data-c="#ffd93b"/>
+  <!-- Räder -->
+  <circle cx="240" cy="600" r="90" fill="#fff" data-c="#4a4a55"/>
+  <circle cx="602" cy="600" r="90" fill="#fff" data-c="#4a4a55"/>
+  <circle cx="240" cy="600" r="50" fill="#fff" data-c="#ff9f1c"/>
+  <circle cx="602" cy="600" r="50" fill="#fff" data-c="#ff9f1c"/>
+</g>
+</svg>

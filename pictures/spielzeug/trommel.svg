@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff1c9">
+<title>Trommel</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Trommelkörper -->
+  <path d="M80 290 L80 640 A320 95 0 0 0 720 640 L720 290 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M80 585 A320 95 0 0 0 720 585 L720 640 A320 95 0 0 1 80 640 Z" fill="#fff" data-c="#1e88e5"/>
+  <!-- Zacken -->
+  <path d="M80 345 A320 95 0 0 0 293.3 434.6 L186.7 655.8 Z" fill="#fff" data-c="#ffd93b"/>
+  <path d="M293.3 434.6 A320 95 0 0 0 506.7 434.6 L400 680 Z" fill="#fff" data-c="#ffd93b"/>
+  <path d="M506.7 434.6 A320 95 0 0 0 720 345 L613.3 655.8 Z" fill="#fff" data-c="#ffd93b"/>
+  <!-- oberer Rand und Fell -->
+  <path d="M80 290 L80 345 A320 95 0 0 0 720 345 L720 290 Z" fill="#fff" data-c="#1e88e5"/>
+  <ellipse cx="400" cy="290" rx="320" ry="95" fill="#fff" data-c="#fff3d6"/>
+  <!-- Schlägel -->
+  <path transform="translate(300 300) rotate(-38.3)" d="M0 -26 L376 -26 A26 26 0 0 1 376 26 L0 26 Z" fill="#fff" data-c="#c98a4b"/>
+  <path transform="translate(500 300) rotate(-141.7)" d="M0 -26 L376 -26 A26 26 0 0 1 376 26 L0 26 Z" fill="#fff" data-c="#c98a4b"/>
+  <circle cx="300" cy="300" r="52" fill="#fff" data-c="#ff9f43"/>
+  <circle cx="500" cy="300" r="52" fill="#fff" data-c="#ff9f43"/>
+</g>
+</svg>

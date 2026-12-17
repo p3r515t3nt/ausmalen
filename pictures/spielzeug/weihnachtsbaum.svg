@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6ecff">
+<title>Weihnachtsbaum</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Schnee -->
+  <path d="M-20 740 Q400 700 820 740 L820 820 L-20 820 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Stamm -->
+  <rect x="340" y="640" width="120" height="110" fill="#fff" data-c="#8d5a2b"/>
+  <!-- Baum, drei Etagen -->
+  <path d="M400 360 Q540 530 712 640 Q632 692 556 652 Q478 696 400 656 Q322 696 244 652 Q168 692 88 640 Q260 530 400 360 Z" fill="#fff" data-c="#2e9e4f"/>
+  <path d="M400 220 Q520 390 632 490 Q574 536 516 498 Q458 540 400 502 Q342 540 284 498 Q226 536 168 490 Q280 390 400 220 Z" fill="#fff" data-c="#3fb55e"/>
+  <path d="M400 110 Q480 240 555 320 Q503 366 452 330 Q400 368 348 330 Q297 366 245 320 Q320 240 400 110 Z" fill="#fff" data-c="#5ccb78"/>
+  <!-- Kugeln -->
+  <circle cx="400" cy="254" r="50" fill="#fff" data-c="#ef5350"/>
+  <circle cx="318" cy="430" r="50" fill="#fff" data-c="#42a5f5"/>
+  <circle cx="488" cy="425" r="50" fill="#fff" data-c="#ff9f43"/>
+  <circle cx="290" cy="588" r="50" fill="#fff" data-c="#ab47bc"/>
+  <circle cx="480" cy="583" r="50" fill="#fff" data-c="#ef5350"/>
+  <!-- Stern -->
+  <polygon points="400,22 423.5,79.6 485.6,84.2 438,124.4 452.9,184.8 400,152 347.1,184.8 362,124.4 314.4,84.2 376.5,79.6" fill="#fff" data-c="#ffd93b"/>
+  <!-- Geschenke -->
+  <path d="M90 760 L90 645 L160 645 C118 615 120 585 148 585 C172 585 177 625 177 645 C177 625 182 585 206 585 C234 585 236 615 194 645 L262 645 L262 760 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M177 645 L177 760"/>
+  <path d="M545 760 L545 660 L610 660 C572 632 574 606 598 606 C620 606 625 642 625 660 C625 642 630 606 652 606 C676 606 678 632 640 660 L705 660 L705 760 Z" fill="#fff" data-c="#42a5f5"/>
+  <path d="M625 660 L625 760"/>
+</g>
+</svg>

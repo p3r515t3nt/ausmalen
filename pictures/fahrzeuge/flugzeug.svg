@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#bfe6fb">
+<title>Flugzeug</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="112" cy="108" r="60" fill="#fff" data-c="#ffd54f"/>
+  <line x1="112" y1="30" x2="112" y2="8" transform="rotate(45 112 108)"/>
+  <line x1="112" y1="30" x2="112" y2="8" transform="rotate(90 112 108)"/>
+  <line x1="112" y1="30" x2="112" y2="8" transform="rotate(135 112 108)"/>
+  <line x1="112" y1="30" x2="112" y2="8" transform="rotate(180 112 108)"/>
+  <!-- Wolken -->
+  <path d="M570 180 Q530 180 530 145 Q530 110 570 110 Q575 60 630 65 Q670 50 690 95 Q750 90 750 140 Q750 180 710 180 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M510 740 Q470 740 470 705 Q470 670 510 670 Q515 620 570 625 Q610 610 630 655 Q690 650 690 700 Q690 740 650 740 Z" fill="#fff" data-c="#f4f7fb"/>
+  <g transform="rotate(-8 400 420)">
+    <!-- hinterer Flügel -->
+    <path d="M360 330 L300 195 Q292 170 320 170 L390 170 Q410 170 420 186 L505 320 Z" fill="#fff" data-c="#ef5350"/>
+    <!-- Seitenleitwerk -->
+    <path d="M105 400 L70 218 Q65 190 95 190 L150 190 Q175 190 186 210 L275 340 Z" fill="#fff" data-c="#ef5350"/>
+    <!-- Rumpf -->
+    <path d="M90 410 Q90 340 200 315 Q400 270 600 300 Q730 325 730 420 Q730 520 600 535 Q380 560 200 500 Q90 470 90 410 Z" fill="#fff" data-c="#f4f7fb"/>
+    <!-- Fenster -->
+    <circle cx="240" cy="402" r="48" fill="#fff" data-c="#81d4fa"/>
+    <circle cx="362" cy="396" r="48" fill="#fff" data-c="#81d4fa"/>
+    <circle cx="484" cy="392" r="48" fill="#fff" data-c="#81d4fa"/>
+    <!-- vorderer Flügel -->
+    <path d="M330 462 L240 640 Q230 665 260 665 L340 665 Q365 665 380 645 L525 470 Z" fill="#fff" data-c="#ef5350"/>
+    <!-- Gesicht -->
+    <circle cx="600" cy="382" r="28" fill="#fff" stroke-width="7"/>
+    <circle cx="676" cy="390" r="28" fill="#fff" stroke-width="7"/>
+    <circle cx="605" cy="385" r="15" fill="#2b2b2b" stroke="none"/>
+    <circle cx="681" cy="393" r="15" fill="#2b2b2b" stroke="none"/>
+    <circle cx="610" cy="379" r="5" fill="#fff" stroke="none"/>
+    <circle cx="686" cy="387" r="5" fill="#fff" stroke="none"/>
+    <path d="M610 446 Q640 474 676 452" stroke-width="8"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f2ff">
+<title>Vulkan</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="704" cy="104" r="68" fill="#fff" data-c="#ffd54f"/>
+  <!-- Feuerwolke -->
+  <path d="M410 320 C360 250 380 180 430 170 C430 110 500 80 540 120 C600 100 640 160 610 210 C650 250 630 300 590 320 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Vulkan -->
+  <path d="M230 800 C310 640 380 470 410 300 L590 300 C620 470 700 640 810 800 Z" fill="#fff" data-c="#a1887f"/>
+  <!-- Lava -->
+  <path d="M408 300 Q500 262 592 300 L602 380 Q602 420 574 420 Q546 420 546 385 L542 360 Q528 345 516 362 L516 480 Q516 520 485 520 Q454 520 454 480 L454 370 Q442 352 430 370 L428 400 Q424 432 404 430 Q382 428 390 395 Z" fill="#fff" data-c="#ff7043"/>
+  <!-- Palme -->
+  <path d="M120 760 C130 640 120 520 150 400 L206 410 C186 520 196 640 190 760 Z" fill="#fff" data-c="#b98a5a"/>
+  <path d="M180 400 C120 330 40 340 10 420 C60 440 140 440 180 400 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M180 400 C230 340 310 340 350 410 C300 440 220 440 180 400 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M180 400 C118 340 94 250 130 178 C198 238 220 330 180 400 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M180 400 C162 320 208 242 292 212 C306 296 258 374 180 400 Z" fill="#fff" data-c="#66bb6a"/>
+  <!-- Blattrippen -->
+  <path d="M180 400 Q100 372 40 412" stroke-width="7"/>
+  <path d="M180 400 Q260 372 320 404" stroke-width="7"/>
+  <path d="M180 400 Q150 310 140 214" stroke-width="7"/>
+  <path d="M180 400 Q214 310 274 240" stroke-width="7"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="815" rx="480" ry="92" fill="#fff" data-c="#aed581"/>
+  <!-- Vulkangesicht -->
+  <circle cx="450" cy="600" r="30" fill="#fff"/>
+  <circle cx="570" cy="600" r="30" fill="#fff"/>
+  <circle cx="455" cy="604" r="15" fill="#2b2b2b"/>
+  <circle cx="565" cy="604" r="15" fill="#2b2b2b"/>
+  <path d="M472 660 Q510 694 548 660"/>
+</g>
+</svg>

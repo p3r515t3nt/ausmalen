@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Traktor</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Acker -->
+  <path d="M-20 706 Q400 670 820 706 L820 820 L-20 820 Z" fill="#fff" data-c="#8bc34a"/>
+  <!-- Wolke -->
+  <path d="M600 170 Q560 170 560 135 Q560 100 600 100 Q605 50 660 55 Q700 40 720 85 Q780 80 780 130 Q780 170 740 170 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Auspuff -->
+  <rect x="560" y="215" width="58" height="190" rx="12" fill="#fff" data-c="#90a4ae"/>
+  <!-- Kabine -->
+  <rect x="165" y="140" width="260" height="320" rx="20" fill="#fff" data-c="#66bb6a"/>
+  <rect x="205" y="185" width="180" height="170" rx="18" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Dach -->
+  <rect x="130" y="100" width="330" height="62" rx="26" fill="#fff" data-c="#ffca28"/>
+  <!-- Motorhaube -->
+  <path d="M330 450 L425 450 L425 385 L690 385 Q745 385 745 440 L745 570 Q745 605 710 605 L330 605 Z" fill="#fff" data-c="#43a047"/>
+  <!-- Hinterrad -->
+  <circle cx="245" cy="560" r="165" fill="#fff" data-c="#455a64"/>
+  <line x1="245" y1="404" x2="245" y2="430"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(30 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(60 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(90 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(120 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(150 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(180 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(210 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(240 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(270 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(300 245 560)"/>
+  <line x1="245" y1="404" x2="245" y2="430" transform="rotate(330 245 560)"/>
+  <circle cx="245" cy="560" r="86" fill="#fff" data-c="#ffca28"/>
+  <circle cx="245" cy="560" r="14" fill="#2b2b2b"/>
+  <!-- Vorderrad -->
+  <circle cx="630" cy="640" r="88" fill="#fff" data-c="#455a64"/>
+  <circle cx="630" cy="640" r="50" fill="#fff" data-c="#ffca28"/>
+  <circle cx="630" cy="640" r="8" fill="#2b2b2b"/>
+  <!-- Gesicht -->
+  <circle cx="538" cy="458" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="648" cy="458" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="542" cy="461" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="652" cy="461" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="548" cy="454" r="6" fill="#fff" stroke="none"/>
+  <circle cx="658" cy="454" r="6" fill="#fff" stroke="none"/>
+  <path d="M566 508 Q593 536 620 508"/>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f1ff">
+<title>Rettungsschwimmer</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="682" cy="132" r="68" fill="#fff" data-c="#ffd54f"/>
+  <path d="M682 44 L682 22"/>
+  <path d="M592 132 L568 132"/>
+  <path d="M772 132 L794 132"/>
+  <path d="M618 68 L601 51"/>
+  <path d="M746 68 L763 51"/>
+  <path d="M618 196 L601 213"/>
+  <path d="M746 196 L763 213"/>
+  <path d="M682 222 L682 246"/>
+  <!-- Meer -->
+  <path d="M-10 470 Q60 440 130 470 T270 470 T410 470 T550 470 T690 470 T830 470 L830 720 L-10 720 Z" fill="#fff" data-c="#4fc3f7"/>
+  <!-- Sand -->
+  <path d="M-10 640 Q400 590 810 640 L810 810 L-10 810 Z" fill="#fff" data-c="#ffe082"/>
+  <!-- Füße -->
+  <ellipse cx="326" cy="742" rx="68" ry="38" fill="#fff" data-c="#f4b266"/>
+  <ellipse cx="474" cy="742" rx="68" ry="38" fill="#fff" data-c="#f4b266"/>
+  <!-- Rettungsring hinten -->
+  <ellipse cx="400" cy="592" rx="252" ry="120" fill="#fff" data-c="#e53935"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="540" rx="150" ry="135" fill="#fff" data-c="#ffd9a0"/>
+  <!-- Rettungsring vorne -->
+  <path d="M150 600 A250 105 0 0 0 650 600 L550 590 A150 55 0 0 1 250 590 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M320 637 Q400 653 480 637 L480 700 Q400 710 320 700 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Arme -->
+  <ellipse cx="258" cy="548" rx="38" ry="78" transform="rotate(28 258 548)" fill="#fff" data-c="#f4b266"/>
+  <ellipse cx="542" cy="548" rx="38" ry="78" transform="rotate(-28 542 548)" fill="#fff" data-c="#f4b266"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="300" rx="190" ry="165" fill="#fff" data-c="#ffd9a0"/>
+  <!-- Ohren -->
+  <ellipse cx="212" cy="335" rx="62" ry="105" transform="rotate(10 212 335)" fill="#fff" data-c="#f4b266"/>
+  <ellipse cx="588" cy="335" rx="62" ry="105" transform="rotate(-10 588 335)" fill="#fff" data-c="#f4b266"/>
+  <!-- Haarschopf -->
+  <path d="M330 200 Q285 172 318 130 Q318 78 375 86 Q400 50 438 86 Q492 78 486 134 Q514 174 470 200 Q400 226 330 200 Z" fill="#fff" data-c="#f4b266"/>
+  <!-- Schnauze -->
+  <ellipse cx="400" cy="380" rx="88" ry="58" fill="#fff" data-c="#fff3e0"/>
+  <!-- Augen (fest) -->
+  <circle cx="328" cy="298" r="40" fill="#fff"/>
+  <circle cx="472" cy="298" r="40" fill="#fff"/>
+  <circle cx="336" cy="303" r="21" fill="#2b2b2b"/>
+  <circle cx="464" cy="303" r="21" fill="#2b2b2b"/>
+  <circle cx="343" cy="295" r="8" fill="#fff" stroke="none"/>
+  <circle cx="471" cy="295" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="400" cy="352" rx="26" ry="18" fill="#2b2b2b"/>
+  <path d="M400 370 L400 386" stroke-width="7"/>
+  <path d="M370 386 Q385 406 400 386 Q415 406 430 386" stroke-width="7"/>
+</g>
+</svg>

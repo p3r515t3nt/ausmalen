@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff0f6">
+<title>Geburtstagstorte</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Teller -->
+  <ellipse cx="400" cy="728" rx="368" ry="48" fill="#fff" data-c="#b3e5fc"/>
+  <!-- untere Etage -->
+  <rect x="112" y="490" width="576" height="240" rx="28" fill="#fff" data-c="#ffd54f"/>
+  <path d="M108 480 Q108 445 150 445 L650 445 Q692 445 692 480 L692 540 Q670 585 640 545 Q615 515 590 550 Q560 610 525 550 Q500 515 470 550 Q445 595 415 550 Q390 515 360 550 Q330 615 295 550 Q270 515 240 550 Q210 590 180 548 Q150 520 108 545 Z" fill="#fff" data-c="#f06292"/>
+  <!-- Kerzen -->
+  <rect x="246" y="154" width="68" height="160" rx="10" fill="#fff" data-c="#4fc3f7"/>
+  <rect x="366" y="154" width="68" height="160" rx="10" fill="#fff" data-c="#81c784"/>
+  <rect x="486" y="154" width="68" height="160" rx="10" fill="#fff" data-c="#ba68c8"/>
+  <path d="M249 240 L311 214" stroke-width="7"/>
+  <path d="M369 240 L431 214" stroke-width="7"/>
+  <path d="M489 240 L551 214" stroke-width="7"/>
+  <!-- Flammen -->
+  <path d="M280 22 C318 66 328 94 328 106 A48 48 0 0 1 232 106 C232 94 242 66 280 22 Z" fill="#fff" data-c="#ffb300"/>
+  <path d="M400 22 C438 66 448 94 448 106 A48 48 0 0 1 352 106 C352 94 362 66 400 22 Z" fill="#fff" data-c="#ffb300"/>
+  <path d="M520 22 C558 66 568 94 568 106 A48 48 0 0 1 472 106 C472 94 482 66 520 22 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- obere Etage -->
+  <rect x="222" y="310" width="356" height="165" rx="24" fill="#fff" data-c="#fff3c4"/>
+  <path d="M218 300 Q218 268 255 268 L545 268 Q582 268 582 300 L582 345 Q560 385 535 350 Q512 325 488 352 Q462 400 432 352 Q410 325 386 352 Q360 392 332 352 Q310 325 285 352 Q258 392 218 350 Z" fill="#fff" data-c="#8d5a3b"/>
+  <circle cx="290" cy="432" r="15" stroke-width="7"/>
+  <circle cx="400" cy="432" r="15" stroke-width="7"/>
+  <circle cx="510" cy="432" r="15" stroke-width="7"/>
+  <!-- Gesicht -->
+  <circle cx="335" cy="640" r="34" fill="#fff"/>
+  <circle cx="465" cy="640" r="34" fill="#fff"/>
+  <circle cx="341" cy="645" r="18" fill="#2b2b2b"/>
+  <circle cx="459" cy="645" r="18" fill="#2b2b2b"/>
+  <circle cx="348" cy="638" r="7" fill="#fff" stroke="none"/>
+  <circle cx="466" cy="638" r="7" fill="#fff" stroke="none"/>
+  <path d="M372 688 Q400 714 428 688"/>
+  <path d="M256 678 q18 12 36 0" stroke-width="7"/>
+  <path d="M508 678 q18 12 36 0" stroke-width="7"/>
+</g>
+</svg>

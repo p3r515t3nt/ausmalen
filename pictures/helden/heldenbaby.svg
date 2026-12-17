@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6d8">
+<title>Heldenbaby</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Umhang -->
+  <path d="M270 450 Q120 520 56 728 Q230 772 400 752 Q570 772 744 728 Q680 520 530 450 Z" fill="#fff" data-c="#ff7a59"/>
+  <!-- Körper mit Armen und Beinen -->
+  <path d="M330 420 L215 372 Q180 330 140 356 Q105 390 140 425 L262 520 Q240 600 250 640 Q150 640 110 690 Q90 750 170 760 Q270 765 340 720 L460 720 Q530 765 630 760 Q710 750 690 690 Q650 640 550 640 Q560 600 538 520 L660 425 Q695 390 660 356 Q620 330 585 372 L470 420 Z" fill="#fff" data-c="#ffdcb8"/>
+  <path d="M132 730 v-22 M160 742 v-22" stroke-width="7"/>
+  <path d="M640 742 v-22 M668 730 v-22" stroke-width="7"/>
+  <!-- Windel -->
+  <path d="M258 606 Q400 650 542 606 Q560 700 470 732 Q400 746 330 732 Q240 700 258 606 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M300 642 q22 14 20 40" stroke-width="7"/>
+  <path d="M500 642 q-22 14 -20 40" stroke-width="7"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="262" r="182" fill="#fff" data-c="#ffdcb8"/>
+  <path d="M400 82 Q372 34 412 30 Q446 34 430 66" stroke-width="8"/>
+  <!-- Augenmaske -->
+  <path d="M226 252 Q228 204 280 202 L520 202 Q572 204 574 252 Q568 300 510 300 Q452 300 400 274 Q348 300 290 300 Q232 300 226 252 Z" fill="#fff" data-c="#4aa8ff"/>
+  <!-- Augen (fest) -->
+  <circle cx="322" cy="250" r="38" fill="#fff"/>
+  <circle cx="478" cy="250" r="38" fill="#fff"/>
+  <circle cx="328" cy="254" r="21" fill="#2b2b2b"/>
+  <circle cx="472" cy="254" r="21" fill="#2b2b2b"/>
+  <circle cx="336" cy="246" r="7" fill="#fff" stroke="none"/>
+  <circle cx="480" cy="246" r="7" fill="#fff" stroke="none"/>
+  <!-- Wangen -->
+  <path d="M258 336 q18 12 36 0" stroke-width="6"/>
+  <path d="M506 336 q18 12 36 0" stroke-width="6"/>
+  <!-- Schnuller -->
+  <circle cx="400" cy="398" r="30" stroke-width="8"/>
+  <ellipse cx="400" cy="352" rx="66" ry="46" fill="#fff" data-c="#ffd23f"/>
+  <circle cx="400" cy="352" r="20" stroke-width="7"/>
+</g>
+</svg>

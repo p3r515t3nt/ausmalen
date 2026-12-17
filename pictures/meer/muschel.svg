@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#c7ecfa">
+<title>Muschel</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sandboden -->
+  <ellipse cx="400" cy="832" rx="600" ry="122" fill="#fff" data-c="#ffe0a3"/>
+  <!-- obere Schale: fünf Fächer -->
+  <path d="M400 520 L95 380 Q55 275 150 205 Z" fill="#fff" data-c="#f48fb1"/>
+  <path d="M400 520 L150 205 Q175 95 290 105 Z" fill="#fff" data-c="#f8bbd0"/>
+  <path d="M400 520 L290 105 Q400 25 510 105 Z" fill="#fff" data-c="#f48fb1"/>
+  <path d="M400 520 L510 105 Q625 95 650 205 Z" fill="#fff" data-c="#f8bbd0"/>
+  <path d="M400 520 L650 205 Q745 275 705 380 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- Innenseite -->
+  <ellipse cx="400" cy="540" rx="310" ry="105" fill="#fff" data-c="#ce93d8"/>
+  <!-- Perle -->
+  <circle cx="400" cy="498" r="90" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M348 470 Q358 438 392 432" stroke-width="7"/>
+  <!-- untere Schale -->
+  <path d="M90 540 A310 105 0 0 0 710 540 C710 700 570 772 400 772 C230 772 90 700 90 540 Z" fill="#fff" data-c="#f06292"/>
+  <path d="M196 628 Q212 694 252 738" stroke-width="7"/>
+  <path d="M604 628 Q588 694 548 738" stroke-width="7"/>
+  <!-- Augen (fest) -->
+  <circle cx="338" cy="692" r="32" fill="#fff"/>
+  <circle cx="462" cy="692" r="32" fill="#fff"/>
+  <circle cx="342" cy="696" r="16" fill="#2b2b2b"/>
+  <circle cx="458" cy="696" r="16" fill="#2b2b2b"/>
+  <circle cx="348" cy="690" r="6" fill="#fff" stroke="none"/>
+  <circle cx="464" cy="690" r="6" fill="#fff" stroke="none"/>
+  <!-- Mund -->
+  <path d="M374 734 Q400 754 426 734" stroke-width="7"/>
+</g>
+</svg>

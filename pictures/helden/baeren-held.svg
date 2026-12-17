@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f1ff">
+<title>Bärenheld</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="760" rx="392" ry="40" fill="#fff" data-c="#8bd450"/>
+  <!-- Umhang -->
+  <path d="M290 400 Q150 480 86 718 Q160 748 230 722 Q300 750 400 728 Q500 750 570 722 Q640 748 714 718 Q650 480 510 400 Z" fill="#fff" data-c="#8e6be8"/>
+  <!-- Ohren -->
+  <circle cx="246" cy="112" r="66" fill="#fff" data-c="#a86b32"/>
+  <circle cx="554" cy="112" r="66" fill="#fff" data-c="#a86b32"/>
+  <circle cx="246" cy="112" r="30" stroke-width="7"/>
+  <circle cx="554" cy="112" r="30" stroke-width="7"/>
+  <!-- winkender Arm -->
+  <ellipse cx="206" cy="424" rx="52" ry="108" transform="rotate(-45 206 424)" fill="#fff" data-c="#a86b32"/>
+  <!-- Füße -->
+  <ellipse cx="298" cy="736" rx="94" ry="40" fill="#fff" data-c="#a86b32"/>
+  <ellipse cx="502" cy="736" rx="94" ry="40" fill="#fff" data-c="#a86b32"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="566" rx="178" ry="178" fill="#fff" data-c="#c98a4b"/>
+  <!-- Sonne auf der Brust -->
+  <path d="M470 580 L496 580 M449.500 629.500 L468 648 M400 650 L400 676 M350.500 629.500 L332 648 M330 580 L304 580 M350.500 530.500 L332 512 M400 510 L400 484 M449.500 530.500 L468 512" stroke-width="8"/>
+  <circle cx="400" cy="580" r="54" fill="#fff" data-c="#ffd23f"/>
+  <!-- Arm in der Hüfte -->
+  <ellipse cx="578" cy="566" rx="50" ry="104" transform="rotate(18 578 566)" fill="#fff" data-c="#a86b32"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="240" rx="198" ry="170" fill="#fff" data-c="#c98a4b"/>
+  <!-- Augenmaske -->
+  <path d="M222 226 Q224 180 276 178 L524 178 Q576 180 578 226 Q572 274 514 274 Q456 274 400 250 Q344 274 286 274 Q228 274 222 226 Z" fill="#fff" data-c="#3fbf8f"/>
+  <!-- Schnauze -->
+  <ellipse cx="400" cy="316" rx="94" ry="68" fill="#fff" data-c="#f7dcb0"/>
+  <!-- Augen (fest) -->
+  <circle cx="312" cy="226" r="36" fill="#fff"/>
+  <circle cx="488" cy="226" r="36" fill="#fff"/>
+  <circle cx="318" cy="230" r="20" fill="#2b2b2b"/>
+  <circle cx="482" cy="230" r="20" fill="#2b2b2b"/>
+  <circle cx="326" cy="222" r="7" fill="#fff" stroke="none"/>
+  <circle cx="490" cy="222" r="7" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund -->
+  <ellipse cx="400" cy="286" rx="32" ry="22" fill="#2b2b2b"/>
+  <path d="M400 308 L400 326" stroke-width="7"/>
+  <path d="M362 328 Q382 352 400 326 Q418 352 438 328" stroke-width="7"/>
+</g>
+</svg>

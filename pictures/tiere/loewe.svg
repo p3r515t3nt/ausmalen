@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3c4">
+<title>Löwe</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="780" rx="470" ry="86" fill="#fff" data-c="#8bd450"/>
+  <!-- Schwanz mit Quaste -->
+  <path d="M520 722 C650 744 728 690 708 590 L654 598 C664 652 612 682 528 666 Z" fill="#fff" data-c="#f9c74f"/>
+  <ellipse cx="686" cy="556" rx="50" ry="66" transform="rotate(-14 686 556)" fill="#fff" data-c="#a85a1c"/>
+  <!-- Körper und Bauch -->
+  <ellipse cx="400" cy="640" rx="158" ry="132" fill="#fff" data-c="#f9c74f"/>
+  <ellipse cx="400" cy="668" rx="88" ry="92" fill="#fff" data-c="#ffe9a8"/>
+  <!-- Pfoten -->
+  <ellipse cx="306" cy="748" rx="70" ry="40" fill="#fff" data-c="#f6b23b"/>
+  <ellipse cx="494" cy="748" rx="70" ry="40" fill="#fff" data-c="#f6b23b"/>
+  <path d="M286 738 v22 M316 738 v22" stroke-width="7"/>
+  <path d="M484 738 v22 M514 738 v22" stroke-width="7"/>
+  <!-- Mähne -->
+  <path d="M400 85 A63 63 0 0 1 513 115 A63 63 0 0 1 595 198 A63 63 0 0 1 625 310 A63 63 0 0 1 595 423 A63 63 0 0 1 513 505 A63 63 0 0 1 400 535 A63 63 0 0 1 288 505 A63 63 0 0 1 205 423 A63 63 0 0 1 175 310 A63 63 0 0 1 205 198 A63 63 0 0 1 287 115 A63 63 0 0 1 400 85 Z" fill="#fff" data-c="#e0832a"/>
+  <!-- Ohren -->
+  <circle cx="254" cy="176" r="60" fill="#fff" data-c="#f9c74f"/>
+  <circle cx="546" cy="176" r="60" fill="#fff" data-c="#f9c74f"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="318" r="168" fill="#fff" data-c="#fbd465"/>
+  <!-- Schnauze -->
+  <ellipse cx="400" cy="392" rx="92" ry="64" fill="#fff" data-c="#fff3d6"/>
+  <!-- Augen -->
+  <circle cx="330" cy="288" r="35" fill="#fff"/>
+  <circle cx="470" cy="288" r="35" fill="#fff"/>
+  <circle cx="336" cy="292" r="19" fill="#2b2b2b"/>
+  <circle cx="464" cy="292" r="19" fill="#2b2b2b"/>
+  <circle cx="343" cy="285" r="7" fill="#fff" stroke="none"/>
+  <circle cx="471" cy="285" r="7" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund -->
+  <path d="M376 352 Q400 342 424 352 Q420 378 400 384 Q380 378 376 352 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M400 386 V404" stroke-width="7"/>
+  <path d="M352 408 Q378 432 400 404 Q422 432 448 408" stroke-width="7"/>
+  <path d="M258 356 q20 12 40 0" stroke-width="7"/>
+  <path d="M502 356 q20 12 40 0" stroke-width="7"/>
+</g>
+</svg>

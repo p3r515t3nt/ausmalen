@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff1dc">
+<title>Schweinchen mit Kuchen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Teppich -->
+  <ellipse cx="400" cy="760" rx="330" ry="36" fill="#fff" data-c="#ffe082"/>
+  <!-- Füße -->
+  <ellipse cx="318" cy="740" rx="76" ry="38" fill="#fff" data-c="#f7a1bc"/>
+  <ellipse cx="482" cy="740" rx="76" ry="38" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Körper mit Kochjacke -->
+  <path d="M300 396 Q226 560 258 702 Q400 730 542 702 Q574 560 500 396 Z" fill="#fff" data-c="#81d4fa"/>
+  <!-- Teller -->
+  <ellipse cx="400" cy="672" rx="200" ry="34" fill="#fff" data-c="#b39ddb"/>
+  <!-- Kuchen -->
+  <path d="M288 584 V654 Q400 690 512 654 V584 Z" fill="#fff" data-c="#f6b26b"/>
+  <!-- Sahne -->
+  <path d="M288 592 Q288 540 400 540 Q512 540 512 592 V608 Q498 634 482 608 Q464 586 446 612 Q430 644 412 612 Q396 590 378 614 Q360 644 344 612 Q328 588 310 610 Q298 628 288 608 Z" fill="#fff" data-c="#fff8e1"/>
+  <!-- Kirsche -->
+  <path d="M400 462 Q408 436 436 428" stroke-width="7"/>
+  <circle cx="400" cy="510" r="50" fill="#fff" data-c="#e53935"/>
+  <!-- Arme (Hände am Tellerrand) -->
+  <path d="M290 476 Q202 533 207 661 A29 29 0 0 0 265 659 Q262 563 322 524 A29 29 0 0 0 290 476 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M478 524 Q538 563 535 659 A29 29 0 0 0 593 661 Q598 533 510 476 A29 29 0 0 0 478 524 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Ohren -->
+  <path d="M243 236 Q184 152 222 101 Q311 104 370 171 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M557 236 Q616 152 578 101 Q489 104 430 171 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="282" rx="175" ry="145" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Kochmütze -->
+  <path d="M308 176 V122 Q256 108 270 64 Q280 22 334 34 Q366 6 400 30 Q434 6 466 34 Q520 22 530 64 Q544 108 492 122 V176 Q400 150 308 176 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M308 126 Q400 144 492 126" stroke-width="7"/>
+  <!-- Gesicht -->
+  <ellipse cx="400" cy="318" rx="75" ry="53" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="373" cy="318" rx="11" ry="18" fill="#2b2b2b"/>
+  <ellipse cx="427" cy="318" rx="11" ry="18" fill="#2b2b2b"/>
+  <circle cx="313" cy="244" r="31" fill="#fff"/>
+  <circle cx="316" cy="248" r="17" fill="#2b2b2b"/>
+  <circle cx="322" cy="242" r="6" fill="#fff" stroke="none"/>
+  <circle cx="487" cy="244" r="31" fill="#fff"/>
+  <circle cx="484" cy="248" r="17" fill="#2b2b2b"/>
+  <circle cx="490" cy="242" r="6" fill="#fff" stroke="none"/>
+  <path d="M363 383 Q400 409 437 383"/>
+  <path d="M248 315 Q264 326 280 315" stroke-width="6"/>
+  <path d="M520 315 Q536 326 552 315" stroke-width="6"/>
+</g>
+</svg>

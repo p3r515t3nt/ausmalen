@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3ebf5">
+<title>Schweinchen mit Regenschirm</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Pfütze -->
+  <ellipse cx="380" cy="752" rx="330" ry="40" fill="#fff" data-c="#81d4fa"/>
+  <!-- Gummistiefel -->
+  <path d="M352 640 H262 V708 Q214 708 214 738 Q214 764 252 764 H352 Z" fill="#fff" data-c="#ffa726"/>
+  <path d="M362 640 H452 V708 Q500 708 500 738 Q500 764 462 764 H362 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- Arm unten -->
+  <path d="M249 550 Q157 588 157 684 A33 33 0 0 0 223 684 Q223 632 275 610 A33 33 0 0 0 249 550 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Regenjacke -->
+  <path d="M256 540 Q214 620 236 690 Q356 714 476 690 Q498 620 456 540 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M356 580 V702" stroke-width="7"/>
+  <circle cx="330" cy="620" r="11" fill="#fff" stroke-width="6"/>
+  <circle cx="330" cy="664" r="11" fill="#fff" stroke-width="6"/>
+  <!-- Ohren -->
+  <path d="M202 409 Q146 329 182 281 Q266 284 322 347 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M498 409 Q554 329 518 281 Q434 284 378 347 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="350" cy="452" rx="165" ry="137" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Gesicht -->
+  <ellipse cx="350" cy="486" rx="71" ry="50" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="325" cy="486" rx="11" ry="17" fill="#2b2b2b"/>
+  <ellipse cx="375" cy="486" rx="11" ry="17" fill="#2b2b2b"/>
+  <circle cx="267" cy="416" r="29" fill="#fff"/>
+  <circle cx="271" cy="420" r="16" fill="#2b2b2b"/>
+  <circle cx="277" cy="414" r="6" fill="#fff" stroke="none"/>
+  <circle cx="433" cy="416" r="29" fill="#fff"/>
+  <circle cx="429" cy="420" r="16" fill="#2b2b2b"/>
+  <circle cx="435" cy="414" r="6" fill="#fff" stroke="none"/>
+  <path d="M315 547 Q350 572 385 547"/>
+  <path d="M206 483 Q221 494 237 483" stroke-width="6"/>
+  <path d="M463 483 Q479 494 494 483" stroke-width="6"/>
+  <!-- Schirmstock (fest) -->
+  <path d="M470 180 L566 560"/>
+  <path d="M566 560 Q576 600 546 604 Q524 602 526 582"/>
+  <!-- Arm am Schirm -->
+  <path d="M442 620 Q536 632 586 545 A30 30 0 0 0 534 515 Q504 568 450 560 A30 30 0 0 0 442 620 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Schirm (drei Felder) -->
+  <g transform="rotate(-14 470 180)">
+  <path d="M470 30 Q176 30 170 180 Q220 150 270 180 Q320 150 370 180 Q376 70 470 30 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M470 30 Q764 30 770 180 Q720 150 670 180 Q620 150 570 180 Q564 70 470 30 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M470 30 Q376 70 370 180 Q420 150 470 180 Q520 150 570 180 Q564 70 470 30 Z" fill="#fff" data-c="#ffca28"/>
+  <circle cx="470" cy="24" r="13" fill="#2b2b2b"/>
+  </g>
+  <!-- Regentropfen -->
+  <path d="M84 330 Q134 396 124 426 A40 40 0 0 1 44 426 Q34 396 84 330 Z" fill="#fff" data-c="#64b5f6"/>
+  <path d="M96 540 Q146 606 136 636 A40 40 0 0 1 56 636 Q46 606 96 540 Z" fill="#fff" data-c="#64b5f6"/>
+  <path d="M700 300 Q750 366 740 396 A40 40 0 0 1 660 396 Q650 366 700 300 Z" fill="#fff" data-c="#64b5f6"/>
+  <path d="M690 520 Q740 586 730 616 A40 40 0 0 1 650 616 Q640 586 690 520 Z" fill="#fff" data-c="#64b5f6"/>
+</g>
+</svg>

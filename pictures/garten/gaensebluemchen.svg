@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#bfe8c9">
+<title>Gänseblümchen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Blätter -->
+  <path d="M362 758 C300 655 180 630 60 678 C120 780 260 800 362 758 Z" fill="#fff" data-c="#4caf50"/>
+  <path d="M410 740 C480 645 610 630 735 668 C670 772 530 792 410 740 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M340 750 Q220 703 110 692"/>
+  <path d="M432 732 Q560 690 685 683"/>
+  <!-- Stiel -->
+  <path d="M370 560 C370 660 352 720 340 815 L404 815 C412 720 430 660 430 560 Z" fill="#fff" data-c="#2e9e58"/>
+  <!-- Blütenblätter hinten (schräg) -->
+  <ellipse cx="400" cy="166" rx="80" ry="132" transform="rotate(45 400 338)" fill="#fff" data-c="#ffd0e0"/>
+  <ellipse cx="400" cy="166" rx="80" ry="132" transform="rotate(135 400 338)" fill="#fff" data-c="#ffd0e0"/>
+  <ellipse cx="400" cy="166" rx="80" ry="132" transform="rotate(225 400 338)" fill="#fff" data-c="#ffd0e0"/>
+  <ellipse cx="400" cy="166" rx="80" ry="132" transform="rotate(315 400 338)" fill="#fff" data-c="#ffd0e0"/>
+  <!-- Blütenblätter vorne -->
+  <ellipse cx="400" cy="166" rx="80" ry="132" transform="rotate(0 400 338)" fill="#fff" data-c="#fffaf0"/>
+  <ellipse cx="400" cy="166" rx="80" ry="132" transform="rotate(90 400 338)" fill="#fff" data-c="#fffaf0"/>
+  <ellipse cx="400" cy="166" rx="80" ry="132" transform="rotate(180 400 338)" fill="#fff" data-c="#fffaf0"/>
+  <ellipse cx="400" cy="166" rx="80" ry="132" transform="rotate(270 400 338)" fill="#fff" data-c="#fffaf0"/>
+  <!-- Mitte mit Gesicht -->
+  <circle cx="400" cy="338" r="108" fill="#fff" data-c="#ffd23f"/>
+  <circle cx="360" cy="322" r="28" fill="#fff"/>
+  <circle cx="364" cy="325" r="15" fill="#2b2b2b"/>
+  <circle cx="370" cy="319" r="5" fill="#fff" stroke="none"/>
+  <circle cx="440" cy="322" r="28" fill="#fff"/>
+  <circle cx="436" cy="325" r="15" fill="#2b2b2b"/>
+  <circle cx="442" cy="319" r="5" fill="#fff" stroke="none"/>
+  <path d="M356 368 Q400 412 444 368"/>
+  <path d="M312 362 q14 10 28 0" stroke-width="7"/>
+  <path d="M460 362 q14 10 28 0" stroke-width="7"/>
+</g>
+</svg>

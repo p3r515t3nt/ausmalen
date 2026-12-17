@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff4ff">
+<title>Känguru</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="140" cy="140" r="78" fill="#fff" data-c="#ffd54f"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="800" rx="480" ry="84" fill="#fff" data-c="#f2c46d"/>
+  <!-- Schwanz -->
+  <path d="M370 570 C300 600 260 690 200 694 C160 696 140 670 134 640 A30 30 0 0 0 74 646 C74 720 130 762 210 764 C320 766 410 740 460 700 Z" fill="#fff" data-c="#b97a3f"/>
+  <!-- Körper -->
+  <path d="M500 290 C405 300 330 440 340 590 C345 700 430 745 520 738 C620 730 670 640 655 520 C642 400 595 290 500 290 Z" fill="#fff" data-c="#d99a58"/>
+  <!-- Baby im Beutel -->
+  <path d="M538 525 Q508 486 522 452 Q558 472 562 510 A56 56 0 0 1 594 510 Q598 472 634 452 Q648 486 618 525 A56 56 0 1 1 538 525 Z" fill="#fff" data-c="#f0b878"/>
+  <circle cx="560" cy="558" r="8" fill="#2b2b2b" stroke-width="6"/>
+  <circle cx="596" cy="558" r="8" fill="#2b2b2b" stroke-width="6"/>
+  <ellipse cx="578" cy="577" rx="9" ry="7" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M565 592 Q578 602 591 592" stroke-width="6"/>
+  <!-- Beutel -->
+  <path d="M498 600 Q578 640 658 596 C670 670 642 722 580 724 C525 724 494 668 498 600 Z" fill="#fff" data-c="#f5d6a8"/>
+  <!-- Oberschenkel -->
+  <ellipse cx="430" cy="650" rx="115" ry="95" fill="#fff" data-c="#c98a4b"/>
+  <!-- Fuß -->
+  <ellipse cx="550" cy="745" rx="150" ry="34" fill="#fff" data-c="#e8b06e"/>
+  <!-- Arm -->
+  <ellipse cx="612" cy="388" rx="34" ry="68" transform="rotate(-65 612 388)" fill="#fff" data-c="#c98a4b"/>
+  <!-- Ohren -->
+  <path d="M390 170 C340 130 340 60 375 28 C425 50 460 100 460 150 Z" fill="#fff" data-c="#c98a4b"/>
+  <path d="M610 170 C660 130 660 60 625 28 C575 50 540 100 540 150 Z" fill="#fff" data-c="#c98a4b"/>
+  <!-- Kopf -->
+  <ellipse cx="500" cy="202" rx="128" ry="106" fill="#fff" data-c="#e6ad6e"/>
+  <!-- Schnauze -->
+  <ellipse cx="500" cy="278" rx="72" ry="62" fill="#fff" data-c="#f5d6a8"/>
+  <ellipse cx="500" cy="250" rx="20" ry="14" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M500 266 V284" stroke-width="7"/>
+  <path d="M470 292 Q500 320 530 292" stroke-width="7"/>
+  <!-- Augen -->
+  <circle cx="436" cy="178" r="33" fill="#fff"/>
+  <circle cx="564" cy="178" r="33" fill="#fff"/>
+  <circle cx="442" cy="182" r="18" fill="#2b2b2b"/>
+  <circle cx="558" cy="182" r="18" fill="#2b2b2b"/>
+  <circle cx="448" cy="175" r="6" fill="#fff" stroke="none"/>
+  <circle cx="564" cy="175" r="6" fill="#fff" stroke="none"/>
+</g>
+</svg>

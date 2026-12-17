@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Hubschrauber</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="94" cy="108" r="50" fill="#fff" data-c="#ffd54f"/>
+  <line x1="94" y1="44" x2="94" y2="23" transform="rotate(90 94 108)"/>
+  <line x1="94" y1="44" x2="94" y2="23" transform="rotate(135 94 108)"/>
+  <line x1="94" y1="44" x2="94" y2="23" transform="rotate(180 94 108)"/>
+  <line x1="94" y1="44" x2="94" y2="23" transform="rotate(225 94 108)"/>
+  <!-- Wolke -->
+  <path d="M70 705 Q30 705 30 670 Q30 635 70 635 Q75 585 130 590 Q170 575 190 620 Q250 615 250 665 Q250 705 210 705 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Heckausleger -->
+  <path d="M370 372 L118 290 L118 346 L370 520 Z" fill="#fff" data-c="#43a047"/>
+  <!-- Heckrotor -->
+  <circle cx="100" cy="318" r="58" fill="#fff" data-c="#cfd8dc"/>
+  <path d="M66 284 L134 352"/>
+  <path d="M134 284 L66 352"/>
+  <circle cx="100" cy="318" r="8" fill="#2b2b2b"/>
+  <!-- Kufen: kurze, kräftige Streben -->
+  <line x1="446" y1="620" x2="426" y2="716" stroke-width="14"/>
+  <line x1="614" y1="620" x2="634" y2="716" stroke-width="14"/>
+  <rect x="310" y="694" width="440" height="58" rx="29" fill="#fff" data-c="#78909c"/>
+  <!-- Rotorblätter -->
+  <rect x="215" y="126" width="275" height="58" rx="29" fill="#fff" data-c="#90a4ae"/>
+  <rect x="490" y="126" width="275" height="58" rx="29" fill="#fff" data-c="#b0bec5"/>
+  <!-- Rotorkopf -->
+  <path d="M452 300 L452 204 Q428 192 428 164 Q428 116 490 116 Q552 116 552 164 Q552 192 528 204 L528 300 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Rumpf -->
+  <ellipse cx="530" cy="458" rx="208" ry="186" fill="#fff" data-c="#66bb6a"/>
+  <!-- Fenster -->
+  <path d="M560 302 Q690 312 716 446 Q719 464 701 464 L560 464 Q545 464 545 449 L545 317 Q545 302 560 302 Z" fill="#fff" data-c="#b3e5fc"/>
+  <circle cx="434" cy="392" r="52" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Gesicht -->
+  <circle cx="522" cy="544" r="33" fill="#fff" stroke-width="7"/>
+  <circle cx="628" cy="544" r="33" fill="#fff" stroke-width="7"/>
+  <circle cx="527" cy="547" r="18" fill="#2b2b2b" stroke="none"/>
+  <circle cx="633" cy="547" r="18" fill="#2b2b2b" stroke="none"/>
+  <circle cx="534" cy="539" r="7" fill="#fff" stroke="none"/>
+  <circle cx="640" cy="539" r="7" fill="#fff" stroke="none"/>
+  <path d="M548 592 Q575 620 602 592"/>
+</g>
+</svg>

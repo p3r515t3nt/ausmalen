@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3d6">
+<title>Mama Schwein</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="800" rx="480" ry="100" fill="#fff" data-c="#8bc34a"/>
+  <!-- Beine -->
+  <path d="M292 610 V716 Q292 762 339 762 Q386 762 386 716 V610 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M414 610 V716 Q414 762 461 762 Q508 762 508 716 V610 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M339 762 V736" stroke-width="7"/>
+  <path d="M461 762 V736" stroke-width="7"/>
+  <!-- Arm unten (rechts im Bild) -->
+  <path d="M496 460 Q566 492 577 571 A33 33 0 0 0 643 561 Q626 448 524 400 A33 33 0 0 0 496 460 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- winkender Arm (links im Bild) -->
+  <path d="M297 403 Q221 391 192 294 A33 33 0 0 0 128 314 Q171 449 287 469 A33 33 0 0 0 297 403 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Kleid -->
+  <path d="M300 372 Q236 500 190 628 Q400 694 610 628 Q564 500 500 372 Z" fill="#fff" data-c="#b39ddb"/>
+  <!-- Schürze -->
+  <path d="M322 446 H478 Q500 550 520 646 Q400 680 280 646 Q300 550 322 446 Z" fill="#fff" data-c="#fff176"/>
+  <!-- Schürzentasche (fest) -->
+  <path d="M352 540 H448 V586 Q400 620 352 586 Z" stroke-width="7"/>
+  <!-- Ohren -->
+  <path d="M230 198 Q166 107 208 53 Q304 56 368 128 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M570 198 Q634 107 592 53 Q496 56 432 128 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="248" rx="189" ry="157" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Gesicht -->
+  <ellipse cx="400" cy="286" rx="82" ry="58" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="371" cy="286" rx="12" ry="19" fill="#2b2b2b"/>
+  <ellipse cx="429" cy="286" rx="12" ry="19" fill="#2b2b2b"/>
+  <circle cx="306" cy="206" r="34" fill="#fff"/>
+  <circle cx="310" cy="211" r="18" fill="#2b2b2b"/>
+  <circle cx="316" cy="205" r="7" fill="#fff" stroke="none"/>
+  <path d="M282 179 L264 162" stroke-width="7"/>
+  <path d="M272 195 L250 187" stroke-width="7"/>
+  <circle cx="494" cy="206" r="34" fill="#fff"/>
+  <circle cx="490" cy="211" r="18" fill="#2b2b2b"/>
+  <circle cx="497" cy="205" r="7" fill="#fff" stroke="none"/>
+  <path d="M518 179 L536 162" stroke-width="7"/>
+  <path d="M528 195 L550 187" stroke-width="7"/>
+  <path d="M360 357 Q400 386 440 357"/>
+  <path d="M235 283 Q253 296 270 283" stroke-width="7"/>
+  <path d="M530 283 Q547 296 565 283" stroke-width="7"/>
+</g>
+</svg>

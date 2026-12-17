@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6d5">
+<title>Specht</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Baumstamm -->
+  <path d="M578 -20 C590 180 566 380 580 580 C586 670 574 750 580 820 L830 820 L830 -20 Z" fill="#fff" data-c="#a9744a"/>
+  <path d="M664 40 Q650 100 664 160" stroke-width="7"/>
+  <path d="M742 250 Q756 320 742 390" stroke-width="7"/>
+  <path d="M650 660 Q638 714 652 768" stroke-width="7"/>
+  <path d="M748 610 Q760 670 748 740" stroke-width="7"/>
+  <!-- Astloch -->
+  <ellipse cx="694" cy="520" rx="58" ry="78" fill="#fff" data-c="#5d4037"/>
+  <!-- Klopf-Striche -->
+  <path d="M604 196 L628 180 M610 236 L640 236 M604 276 L628 292" stroke-width="7"/>
+  <!-- Schwanz -->
+  <path d="M315 630 L435 590 L574 692 Q580 726 558 748 Q534 768 504 760 Z" fill="#fff" data-c="#4f5b66"/>
+  <path d="M446 660 L540 724" stroke-width="7"/>
+  <!-- Füße -->
+  <path d="M450 418 L546 414 Q560 390 588 402 Q612 414 604 442 Q622 458 606 482 Q590 500 562 488 L450 490 Z" fill="#fff" data-c="#f6a623"/>
+  <path d="M450 514 L546 512 Q560 488 588 500 Q612 512 604 540 Q622 556 606 580 Q590 598 562 586 L450 588 Z" fill="#fff" data-c="#f6a623"/>
+  <!-- Körper -->
+  <ellipse cx="355" cy="480" rx="150" ry="185" transform="rotate(-15 355 480)" fill="#fff" data-c="#fff1d6"/>
+  <!-- Roter Bauchfleck -->
+  <path d="M253.5 603 A150 185 -15 0 0 496.8 565 Q375 548 253.5 603 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Flügel -->
+  <path d="M257 328 C129 400 125 592 275 704 C347 602 351 448 257 328 Z" fill="#fff" data-c="#4f5b66"/>
+  <circle cx="239" cy="446" r="17" fill="#fff" stroke-width="6"/>
+  <circle cx="217" cy="520" r="17" fill="#fff" stroke-width="6"/>
+  <circle cx="269" cy="574" r="17" fill="#fff" stroke-width="6"/>
+  <!-- Schnabel -->
+  <path d="M400 162 Q500 190 584 236 Q500 264 400 306 Z" fill="#fff" data-c="#f6a623"/>
+  <path d="M436 236 L560 236" stroke-width="7"/>
+  <!-- Kopf -->
+  <circle cx="300" cy="225" r="132" fill="#fff" data-c="#fff8e7"/>
+  <!-- Rote Kappe mit Federschopf -->
+  <path d="M424 180 A132 132 0 0 0 204 135 L160 88 Q138 84 142 106 L158 140 L122 136 Q100 140 114 158 L176 180 Q300 214 424 180 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Auge (fest) -->
+  <circle cx="346" cy="240" r="44" fill="#fff"/>
+  <circle cx="354" cy="243" r="24" fill="#2b2b2b"/>
+  <circle cx="363" cy="234" r="8" fill="#fff" stroke="none"/>
+  <path d="M398 318 Q372 336 344 326" stroke-width="7"/>
+</g>
+</svg>

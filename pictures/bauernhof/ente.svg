@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6ff">
+<title>Ente</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="660" cy="140" r="90" fill="#fff" data-c="#ffd23f"/>
+  <!-- Schwanz -->
+  <path d="M590 452 Q700 410 742 312 Q784 440 700 540 Z" fill="#fff" data-c="#8d6e63"/>
+  <!-- Schnabel -->
+  <path d="M200 180 Q92 160 34 230 Q20 262 50 284 Q112 326 200 306 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- Kopf mit Hals -->
+  <path d="M262 114 C336 114 392 170 392 244 C392 300 400 340 434 380 L450 470 L232 470 C252 430 250 400 228 368 C172 352 132 304 132 244 C132 170 188 114 262 114 Z" fill="#fff" data-c="#2e9e5b"/>
+  <path d="M46 250 Q96 264 138 256" stroke-width="7"/>
+  <path d="M156 308 q22 20 48 6" stroke-width="7"/>
+  <!-- Körper -->
+  <ellipse cx="446" cy="516" rx="272" ry="150" fill="#fff" data-c="#c8a27a"/>
+  <!-- Flügel -->
+  <path d="M368 474 Q486 400 636 468 Q600 596 446 584 Q350 560 368 474 Z" fill="#fff" data-c="#8d9aa8"/>
+  <path d="M430 524 q24 24 48 0 q24 24 48 0" stroke-width="7"/>
+  <!-- Auge -->
+  <circle cx="234" cy="216" r="44" fill="#fff"/>
+  <circle cx="225" cy="222" r="24" fill="#2b2b2b"/>
+  <circle cx="234" cy="213" r="9" fill="#fff" stroke="none"/>
+  <!-- Wasser -->
+  <path d="M-20 592 Q60 556 140 592 T300 592 T460 592 T620 592 T780 592 T940 592 V820 H-20 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M70 648 q26 -16 52 0 q26 16 52 0" stroke-width="7"/>
+  <path d="M300 656 q26 -16 52 0 q26 16 52 0" stroke-width="7"/>
+  <!-- Wasser vorne -->
+  <path d="M-20 722 Q70 688 160 722 T340 722 T520 722 T700 722 T880 722 V820 H-20 Z" fill="#fff" data-c="#2196f3"/>
+  <!-- Seerosenblatt mit Blüte -->
+  <path d="M664 710 L766 718 A130 48 0 1 0 740 737 Z" fill="#fff" data-c="#3fa34d"/>
+  <path d="M546 700 Q526 640 554 612 Q578 628 586 650 Q596 606 612 588 Q628 606 638 650 Q646 628 670 612 Q698 640 678 700 Q612 724 546 700 Z" fill="#fff" data-c="#ff8fb1"/>
+</g>
+</svg>

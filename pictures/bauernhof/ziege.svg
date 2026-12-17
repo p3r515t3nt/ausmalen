@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f0ff">
+<title>Ziege</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Schmetterling -->
+  <ellipse cx="150" cy="170" rx="62" ry="82" transform="rotate(-24 150 170)" fill="#fff" data-c="#ff8a65"/>
+  <ellipse cx="262" cy="170" rx="62" ry="82" transform="rotate(24 262 170)" fill="#fff" data-c="#ff8a65"/>
+  <ellipse cx="206" cy="188" rx="11" ry="50" fill="#2b2b2b"/>
+  <path d="M200 140 Q190 104 168 96" stroke-width="7"/>
+  <path d="M212 140 Q222 104 244 96" stroke-width="7"/>
+  <!-- Wiese -->
+  <ellipse cx="400" cy="786" rx="440" ry="84" fill="#fff" data-c="#7ed957"/>
+  <!-- Blume -->
+  <path d="M688 650 V734"/>
+  <path d="M634 516 L664 558 L688 508 L712 558 L742 516 Q758 600 734 634 Q688 672 642 634 Q618 600 634 516 Z" fill="#fff" data-c="#ff5c8a"/>
+  <!-- Schwänzchen -->
+  <path d="M156 446 Q84 414 92 342 Q98 314 126 326 Q196 356 222 412 Z" fill="#fff" data-c="#b98a5e"/>
+  <!-- hintere Beine (dunkler) -->
+  <rect x="190" y="560" width="108" height="182" rx="34" fill="#fff" data-c="#d9cbb8"/>
+  <rect x="334" y="560" width="106" height="182" rx="34" fill="#fff" data-c="#d9cbb8"/>
+  <path d="M218 702 H294"/>
+  <path d="M338 702 H414"/>
+  <!-- vordere Beine -->
+  <rect x="126" y="560" width="88" height="192" rx="36" fill="#fff" data-c="#f7efe2"/>
+  <rect x="420" y="560" width="88" height="192" rx="36" fill="#fff" data-c="#f7efe2"/>
+  <path d="M130 710 H210"/>
+  <path d="M424 710 H504"/>
+  <!-- Körper mit Hals -->
+  <path d="M108 516 C104 440 150 400 226 404 Q320 420 400 398 Q450 376 456 290 L600 300 C556 400 530 440 530 516 C530 600 488 640 410 636 Q320 652 226 638 C140 634 110 590 108 516 Z" fill="#fff" data-c="#f7efe2"/>
+  <!-- Fleck auf dem Rücken -->
+  <path d="M226 404 Q320 420 400 398 Q414 474 330 486 Q236 490 204 444 Q196 412 226 404 Z" fill="#fff" data-c="#b98a5e"/>
+  <!-- Hörner -->
+  <path d="M464 204 C452 130 430 96 396 70 C376 52 392 34 420 40 C500 56 536 110 548 172 Z" fill="#fff" data-c="#c9b79c"/>
+  <path d="M656 204 C668 130 690 96 724 70 C744 52 728 34 700 40 C620 56 584 110 572 172 Z" fill="#fff" data-c="#c9b79c"/>
+  <!-- Ohren -->
+  <ellipse cx="418" cy="270" rx="88" ry="44" transform="rotate(-16 418 270)" fill="#fff" data-c="#b98a5e"/>
+  <ellipse cx="702" cy="270" rx="88" ry="44" transform="rotate(16 702 270)" fill="#fff" data-c="#b98a5e"/>
+  <!-- Bart -->
+  <path d="M506 430 Q496 530 540 576 Q560 594 580 576 Q624 530 614 430 Z" fill="#fff" data-c="#b98a5e"/>
+  <!-- Kopf -->
+  <ellipse cx="560" cy="278" rx="128" ry="130" fill="#fff" data-c="#f7efe2"/>
+  <!-- Maul -->
+  <ellipse cx="560" cy="394" rx="92" ry="78" fill="#fff" data-c="#ffd9c4"/>
+  <path d="M542 372 Q560 362 578 372 Q570 390 560 392 Q550 390 542 372 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M560 394 V410" stroke-width="7"/>
+  <path d="M526 406 Q544 426 560 410 Q576 426 594 406" stroke-width="7"/>
+  <!-- Augen -->
+  <circle cx="510" cy="270" r="35" fill="#fff"/>
+  <circle cx="610" cy="270" r="35" fill="#fff"/>
+  <circle cx="517" cy="276" r="20" fill="#2b2b2b"/>
+  <circle cx="603" cy="276" r="20" fill="#2b2b2b"/>
+  <circle cx="524" cy="268" r="8" fill="#fff" stroke="none"/>
+  <circle cx="610" cy="268" r="8" fill="#fff" stroke="none"/>
+</g>
+</svg>

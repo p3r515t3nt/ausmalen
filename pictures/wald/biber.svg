@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cdeffd">
+<title>Biber</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="762" rx="392" ry="58" fill="#fff" data-c="#8bd450"/>
+  <!-- Flacher Schwanz mit Muster -->
+  <g transform="rotate(-18 600 668)">
+    <ellipse cx="600" cy="668" rx="150" ry="72" fill="#fff" data-c="#6d4c41"/>
+    <path d="M479 638 L540 724 M515 619 L594 730 M558 609 L642 727 M606 606 L685 717 M660 612 L721 698" stroke-width="6"/>
+    <path d="M479 698 L540 612 M515 717 L594 606 M558 727 L642 609 M606 730 L685 619 M660 724 L721 638" stroke-width="6"/>
+  </g>
+  <!-- Ohren -->
+  <circle cx="215" cy="150" r="62" fill="#fff" data-c="#8d5a3b"/>
+  <circle cx="525" cy="150" r="62" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Körper -->
+  <ellipse cx="370" cy="565" rx="172" ry="180" fill="#fff" data-c="#a9744a"/>
+  <!-- Bauch -->
+  <ellipse cx="370" cy="604" rx="108" ry="122" fill="#fff" data-c="#f1d6a8"/>
+  <!-- Füße -->
+  <path d="M222 754 Q206 692 266 700 Q292 660 320 700 Q378 692 364 754 Z" fill="#fff" data-c="#8d5a3b"/>
+  <path d="M518 754 Q534 692 474 700 Q448 660 420 700 Q362 692 376 754 Z" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Ast -->
+  <rect x="150" y="516" width="440" height="84" rx="42" fill="#fff" data-c="#d9a05b"/>
+  <ellipse cx="186" cy="558" rx="20" ry="28" stroke-width="7"/>
+  <path d="M330 546 L400 546 M350 574 L410 574" stroke-width="6"/>
+  <!-- Pfoten -->
+  <ellipse cx="276" cy="560" rx="50" ry="58" fill="#fff" data-c="#8d5a3b"/>
+  <ellipse cx="464" cy="560" rx="50" ry="58" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Kopf -->
+  <ellipse cx="370" cy="280" rx="205" ry="172" fill="#fff" data-c="#a9744a"/>
+  <!-- Schnauze -->
+  <ellipse cx="370" cy="335" rx="105" ry="72" fill="#fff" data-c="#f1d6a8"/>
+  <!-- Zähne (fest, bleiben weiß) -->
+  <rect x="338" y="362" width="64" height="66" rx="10" fill="#fff"/>
+  <path d="M370 366 L370 426" stroke-width="6"/>
+  <!-- Augen (fest) -->
+  <circle cx="282" cy="232" r="40" fill="#fff"/>
+  <circle cx="458" cy="232" r="40" fill="#fff"/>
+  <circle cx="289" cy="237" r="22" fill="#2b2b2b"/>
+  <circle cx="451" cy="237" r="22" fill="#2b2b2b"/>
+  <circle cx="297" cy="228" r="8" fill="#fff" stroke="none"/>
+  <circle cx="459" cy="228" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="370" cy="298" rx="38" ry="26" fill="#2b2b2b"/>
+  <path d="M370 324 L370 348" stroke-width="7"/>
+  <path d="M318 348 Q344 372 370 348 Q396 372 422 348" stroke-width="7"/>
+</g>
+</svg>

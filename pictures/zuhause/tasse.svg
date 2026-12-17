@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff1dc">
+<title>Tasse</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Untertasse -->
+  <ellipse cx="400" cy="692" rx="345" ry="72" fill="#fff" data-c="#ffd23f"/>
+  <!-- Dampf -->
+  <path d="M280 255 C210 215 230 165 265 140 C290 120 275 85 255 55 C335 75 350 125 320 165 C300 195 325 225 280 255 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M400 240 C330 200 350 150 385 125 C410 105 395 70 375 40 C455 60 470 110 440 150 C420 180 445 210 400 240 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M520 255 C450 215 470 165 505 140 C530 120 515 85 495 55 C575 75 590 125 560 165 C540 195 565 225 520 255 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Henkel -->
+  <path d="M590 372 Q770 352 770 480 Q770 612 580 606 L580 548 Q708 556 708 480 Q708 418 590 430 Z" fill="#fff" data-c="#2f8fd6"/>
+  <!-- Tasse -->
+  <path d="M170 330 L170 470 Q170 690 400 690 Q630 690 630 470 L630 330 Z" fill="#fff" data-c="#5cc8f2"/>
+  <!-- Kakao -->
+  <ellipse cx="400" cy="330" rx="230" ry="62" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Keks -->
+  <circle cx="668" cy="688" r="62" fill="#fff" data-c="#e0a85c"/>
+  <circle cx="646" cy="668" r="8" fill="#2b2b2b"/>
+  <circle cx="690" cy="684" r="8" fill="#2b2b2b"/>
+  <circle cx="656" cy="714" r="8" fill="#2b2b2b"/>
+  <!-- Gesicht -->
+  <circle cx="315" cy="490" r="42" fill="#fff"/>
+  <circle cx="485" cy="490" r="42" fill="#fff"/>
+  <circle cx="322" cy="496" r="22" fill="#2b2b2b"/>
+  <circle cx="478" cy="496" r="22" fill="#2b2b2b"/>
+  <circle cx="330" cy="487" r="8" fill="#fff" stroke="none"/>
+  <circle cx="486" cy="487" r="8" fill="#fff" stroke="none"/>
+  <path d="M352 562 Q400 610 448 562"/>
+  <ellipse cx="248" cy="558" rx="27" ry="17" stroke-width="7"/>
+  <ellipse cx="552" cy="558" rx="27" ry="17" stroke-width="7"/>
+</g>
+</svg>

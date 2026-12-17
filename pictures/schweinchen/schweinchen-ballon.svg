@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f1ff">
+<title>Schweinchen mit Luftballon</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="806" rx="480" ry="96" fill="#fff" data-c="#9ccc65"/>
+  <!-- Wolke -->
+  <path d="M70 176 Q40 176 40 144 Q40 108 80 110 Q88 62 140 66 Q180 36 216 76 Q268 72 268 120 Q300 130 290 158 Q284 176 260 176 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Ballonschnur (fest) -->
+  <path d="M606 408 Q590 480 524 548"/>
+  <!-- Luftballon mit Knoten -->
+  <path d="M582 376 A150 170 0 1 1 630 376 L640 412 H572 Z" fill="#fff" data-c="#ffca28"/>
+  <path d="M686 116 Q716 156 714 202" stroke-width="7"/>
+  <!-- Beine -->
+  <path d="M184 630 V720 Q184 766 232 766 Q280 766 280 720 V630 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M296 630 V720 Q296 766 344 766 Q392 766 392 720 V630 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M232 766 V742" stroke-width="7"/>
+  <path d="M344 766 V742" stroke-width="7"/>
+  <!-- Arme -->
+  <path d="M194 508 Q88 541 85 651 A33 33 0 0 0 151 653 Q152 591 214 572 A33 33 0 0 0 194 508 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M366 599 Q467 636 545 563 A31 31 0 0 0 503 517 Q453 564 386 541 A31 31 0 0 0 366 599 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Körper mit Ringelpulli -->
+  <path d="M190 520 Q146 600 170 660 Q288 688 406 660 Q430 600 386 520 Z" fill="#fff" data-c="#4db6ac"/>
+  <path d="M162 584 Q288 608 414 584" stroke-width="7"/>
+  <path d="M164 624 Q288 650 412 624" stroke-width="7"/>
+  <!-- Ohren -->
+  <path d="M125 345 Q64 258 104 207 Q195 210 256 278 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M447 345 Q508 258 468 207 Q377 210 316 278 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="286" cy="392" rx="179" ry="149" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Gesicht -->
+  <ellipse cx="286" cy="428" rx="78" ry="55" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="259" cy="428" rx="11" ry="18" fill="#2b2b2b"/>
+  <ellipse cx="313" cy="428" rx="11" ry="18" fill="#2b2b2b"/>
+  <circle cx="196" cy="352" r="32" fill="#fff"/>
+  <circle cx="200" cy="357" r="17" fill="#2b2b2b"/>
+  <circle cx="206" cy="351" r="6" fill="#fff" stroke="none"/>
+  <circle cx="376" cy="352" r="32" fill="#fff"/>
+  <circle cx="372" cy="357" r="17" fill="#2b2b2b"/>
+  <circle cx="378" cy="351" r="6" fill="#fff" stroke="none"/>
+  <path d="M248 495 Q286 523 324 495"/>
+  <path d="M129 425 Q146 438 163 425" stroke-width="7"/>
+  <path d="M409 425 Q426 438 443 425" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6ff">
+<title>Schweinchen auf der Schaukel</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="820" rx="480" ry="80" fill="#fff" data-c="#9ccc65"/>
+  <!-- Seile (fest) -->
+  <path d="M196 96 V612"/>
+  <path d="M604 96 V612"/>
+  <!-- Ast -->
+  <path d="M-20 44 H820 V112 Q600 126 400 112 Q200 98 -20 122 Z" fill="#fff" data-c="#a1887f"/>
+  <!-- Blätter -->
+  <path d="M40 150 Q-30 150 -20 80 Q-30 10 60 16 Q110 -20 160 24 Q230 30 216 96 Q226 154 150 150 Q96 180 40 150 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M650 150 Q574 154 584 96 Q570 30 640 24 Q690 -20 740 16 Q830 10 820 80 Q830 150 760 150 Q704 180 650 150 Z" fill="#fff" data-c="#66bb6a"/>
+  <!-- Beine -->
+  <path d="M296 600 V700 Q296 744 340 744 Q384 744 384 700 V600 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M416 600 V700 Q416 744 460 744 Q504 744 504 700 V600 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M340 744 V720" stroke-width="7"/>
+  <path d="M460 744 V720" stroke-width="7"/>
+  <!-- Schaukelbrett -->
+  <rect x="150" y="604" width="500" height="50" rx="14" ry="14" fill="#fff" data-c="#ffb74d"/>
+  <!-- Körper mit Latzkleid -->
+  <path d="M296 440 Q250 540 276 620 Q400 640 524 620 Q550 540 504 440 Z" fill="#fff" data-c="#ff8a65"/>
+  <circle cx="400" cy="540" r="16" stroke-width="7"/>
+  <circle cx="400" cy="590" r="16" stroke-width="7"/>
+  <!-- Arme zu den Seilen -->
+  <path d="M291 452 Q252 464 223 423 A30 30 0 0 0 173 457 Q228 536 309 508 A30 30 0 0 0 291 452 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M491 508 Q572 536 627 457 A30 30 0 0 0 577 423 Q548 464 509 452 A30 30 0 0 0 491 508 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Ohren -->
+  <path d="M243 272 Q184 188 222 137 Q311 140 370 207 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M557 272 Q616 188 578 137 Q489 140 430 207 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="318" rx="175" ry="145" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Gesicht -->
+  <ellipse cx="400" cy="354" rx="75" ry="53" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="373" cy="354" rx="11" ry="18" fill="#2b2b2b"/>
+  <ellipse cx="427" cy="354" rx="11" ry="18" fill="#2b2b2b"/>
+  <circle cx="313" cy="280" r="31" fill="#fff"/>
+  <circle cx="316" cy="284" r="17" fill="#2b2b2b"/>
+  <circle cx="322" cy="278" r="6" fill="#fff" stroke="none"/>
+  <circle cx="487" cy="280" r="31" fill="#fff"/>
+  <circle cx="484" cy="284" r="17" fill="#2b2b2b"/>
+  <circle cx="490" cy="278" r="6" fill="#fff" stroke="none"/>
+  <path d="M363 419 Q400 445 437 419"/>
+  <path d="M248 351 Q264 362 280 351" stroke-width="6"/>
+  <path d="M520 351 Q536 362 552 351" stroke-width="6"/>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cfeaff">
+<title>Flugsaurier</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="694" cy="100" r="66" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wolken -->
+  <path d="M-30 840 Q-50 730 30 716 Q44 656 110 668 Q160 630 210 676 Q272 680 268 740 Q310 780 270 840 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M830 840 Q850 730 770 716 Q756 656 690 668 Q640 630 590 676 Q528 680 532 740 Q490 780 530 840 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Kopfkamm -->
+  <path d="M356 130 Q270 82 176 60 Q226 164 322 240 Z" fill="#fff" data-c="#ff7043"/>
+  <!-- Flügel -->
+  <path d="M350 360 C290 330 215 300 140 310 C85 318 44 370 26 450 Q100 450 150 525 Q215 505 262 578 Q320 552 365 600 Z" fill="#fff" data-c="#4db6ac"/>
+  <path d="M450 360 C510 330 585 300 660 310 C715 318 756 370 774 450 Q700 450 650 525 Q585 505 538 578 Q480 552 435 600 Z" fill="#fff" data-c="#4db6ac"/>
+  <!-- Beine -->
+  <ellipse cx="358" cy="612" rx="42" ry="74" transform="rotate(10 358 612)" fill="#fff" data-c="#ffb74d"/>
+  <ellipse cx="442" cy="612" rx="42" ry="74" transform="rotate(-10 442 612)" fill="#fff" data-c="#ffb74d"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="440" rx="84" ry="146" fill="#fff" data-c="#80cbc4"/>
+  <ellipse cx="400" cy="470" rx="50" ry="92" fill="#fff" data-c="#fff59d"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="200" r="96" fill="#fff" data-c="#80cbc4"/>
+  <!-- Schnabel -->
+  <path d="M470 158 Q606 176 726 232 Q600 286 470 268 Q450 212 470 158 Z" fill="#fff" data-c="#ffb74d"/>
+  <path d="M486 222 Q600 248 706 234" stroke-width="7"/>
+  <!-- Auge -->
+  <circle cx="402" cy="178" r="38" fill="#fff"/>
+  <circle cx="413" cy="183" r="20" fill="#2b2b2b"/>
+  <circle cx="422" cy="174" r="8" fill="#fff" stroke="none"/>
+  <path d="M340 236 q20 12 40 0" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M336 680 l4 -22" stroke-width="7"/>
+  <path d="M356 684 l3 -22" stroke-width="7"/>
+  <path d="M444 684 l-3 -22" stroke-width="7"/>
+  <path d="M464 680 l-4 -22" stroke-width="7"/>
+</g>
+</svg>

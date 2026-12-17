@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e1f5fe">
+<title>Hund im Boot</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="662" cy="138" r="68" fill="#fff" data-c="#ffd54f"/>
+  <path d="M662 50 L662 28"/>
+  <path d="M572 138 L548 138"/>
+  <path d="M752 138 L776 138"/>
+  <path d="M598 74 L581 57"/>
+  <path d="M726 74 L743 57"/>
+  <path d="M598 202 L581 219"/>
+  <path d="M726 202 L743 219"/>
+  <path d="M662 228 L662 252"/>
+  <!-- hintere Welle -->
+  <path d="M-10 575 Q45 540 100 575 T210 575 T320 575 T430 575 T540 575 T650 575 T760 575 T870 575 L870 810 L-10 810 Z" fill="#fff" data-c="#81d4fa"/>
+  <!-- Fahne -->
+  <path d="M95 445 L95 100"/>
+  <path d="M95 105 Q190 118 262 160 Q190 198 95 218 Z" fill="#fff" data-c="#ffee58"/>
+  <!-- Hund: Körper mit Schwimmweste -->
+  <ellipse cx="330" cy="430" rx="108" ry="110" fill="#fff" data-c="#ffb300"/>
+  <path d="M330 372 L330 440" stroke-width="7"/>
+  <!-- Steuerrad -->
+  <circle cx="545" cy="385" r="62" fill="#fff" data-c="#8d6e63"/>
+  <circle cx="545" cy="385" r="22"/>
+  <path d="M545 323 L545 363" stroke-width="7"/>
+  <path d="M545 407 L545 447" stroke-width="7"/>
+  <path d="M483 385 L523 385" stroke-width="7"/>
+  <path d="M567 385 L607 385" stroke-width="7"/>
+  <!-- Boot -->
+  <path d="M70 455 L740 455 Q762 455 752 482 Q700 655 590 665 L210 665 Q112 645 60 482 Q52 455 70 455 Z" fill="#fff" data-c="#f4511e"/>
+  <path d="M58 440 L748 440 Q775 440 775 468 Q775 496 748 496 L58 496 Q31 496 31 468 Q31 440 58 440 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M110 560 Q400 590 705 560" stroke-width="7"/>
+  <!-- Arm -->
+  <ellipse cx="446" cy="404" rx="72" ry="32" transform="rotate(-10 446 404)" fill="#fff" data-c="#fff8e7"/>
+  <!-- Kopf -->
+  <ellipse cx="330" cy="258" rx="138" ry="118" fill="#fff" data-c="#fff8e7"/>
+  <!-- Ohren -->
+  <path d="M218 185 C165 200 140 300 170 350 C192 380 235 358 238 305 C240 260 235 220 218 185 Z" fill="#fff" data-c="#8d5a2b"/>
+  <path d="M442 185 C495 200 520 300 490 350 C468 380 425 358 422 305 C420 260 425 220 442 185 Z" fill="#fff" data-c="#8d5a2b"/>
+  <!-- Augenfleck -->
+  <path d="M356 146 C400 150 440 180 458 215 C470 270 440 324 392 324 C340 324 318 270 328 215 C332 185 340 160 356 146 Z" fill="#fff" data-c="#c98a45"/>
+  <!-- Augen (fest) -->
+  <circle cx="276" cy="255" r="33" fill="#fff"/>
+  <circle cx="386" cy="255" r="33" fill="#fff"/>
+  <circle cx="282" cy="259" r="18" fill="#2b2b2b"/>
+  <circle cx="380" cy="259" r="18" fill="#2b2b2b"/>
+  <circle cx="288" cy="252" r="6" fill="#fff" stroke="none"/>
+  <circle cx="386" cy="252" r="6" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="330" cy="308" rx="24" ry="16" fill="#2b2b2b"/>
+  <path d="M330 324 L330 338" stroke-width="7"/>
+  <path d="M302 338 Q316 356 330 338 Q344 356 358 338" stroke-width="7"/>
+  <!-- vordere Welle -->
+  <path d="M-10 650 Q40 612 90 650 T190 650 T290 650 T390 650 T490 650 T590 650 T690 650 T790 650 T890 650 L890 810 L-10 810 Z" fill="#fff" data-c="#29b6f6"/>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cdeffd">
+<title>Regenbogen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="78" cy="82" r="112" fill="#fff" data-c="#ffeb3b"/>
+  <path d="M214 106 L256 113"/>
+  <path d="M176 180 L206 210"/>
+  <path d="M102 218 L109 260"/>
+  <!-- Bögen -->
+  <path d="M30 700 L30 560 A370 370 0 0 1 770 560 L770 700 L708 700 L708 560 A308 308 0 0 0 92 560 L92 700 Z" fill="#fff" data-c="#f44336"/>
+  <path d="M92 700 L92 560 A308 308 0 0 1 708 560 L708 700 L646 700 L646 560 A246 246 0 0 0 154 560 L154 700 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M154 700 L154 560 A246 246 0 0 1 646 560 L646 700 L584 700 L584 560 A184 184 0 0 0 216 560 L216 700 Z" fill="#fff" data-c="#ffeb3b"/>
+  <path d="M216 700 L216 560 A184 184 0 0 1 584 560 L584 700 L522 700 L522 560 A122 122 0 0 0 278 560 L278 700 Z" fill="#fff" data-c="#4caf50"/>
+  <path d="M278 700 L278 560 A122 122 0 0 1 522 560 L522 700 L460 700 L460 560 A60 60 0 0 0 340 560 L340 700 Z" fill="#fff" data-c="#2196f3"/>
+  <!-- Wolken -->
+  <path d="M85 752 Q10 752 12 680 Q14 625 75 615 Q85 555 165 558 Q200 525 255 548 Q300 560 310 605 Q378 610 376 685 Q374 752 300 752 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M715 752 Q790 752 788 680 Q786 625 725 615 Q715 555 635 558 Q600 525 545 548 Q500 560 490 605 Q422 610 424 685 Q426 752 500 752 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Gesichter -->
+  <circle cx="156" cy="652" r="15" fill="#2b2b2b"/>
+  <circle cx="161.3" cy="646.8" r="5" fill="#fff" stroke="none"/>
+  <circle cx="236" cy="652" r="15" fill="#2b2b2b"/>
+  <circle cx="241.3" cy="646.8" r="5" fill="#fff" stroke="none"/>
+  <path d="M172 690 Q196 714 220 690"/>
+  <circle cx="564" cy="652" r="15" fill="#2b2b2b"/>
+  <circle cx="569.3" cy="646.8" r="5" fill="#fff" stroke="none"/>
+  <circle cx="644" cy="652" r="15" fill="#2b2b2b"/>
+  <circle cx="649.3" cy="646.8" r="5" fill="#fff" stroke="none"/>
+  <path d="M580 690 Q604 714 628 690"/>
+</g>
+</svg>

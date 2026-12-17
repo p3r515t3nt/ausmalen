@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cdeffd">
+<title>Sonne</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Strahlen -->
+  <polygon points="521.7,106.2 506.1,293.9 693.8,278.3 550,400 693.8,521.7 506.1,506.1 521.7,693.8 400,550 278.3,693.8 293.9,506.1 106.2,521.7 250,400 106.2,278.3 293.9,293.9 278.3,106.2 400,250" fill="#fff" data-c="#ffb300"/>
+  <polygon points="400,26 465.1,242.9 664.5,135.5 557.1,334.9 774,400 557.1,465.1 664.5,664.5 465.1,557.1 400,774 334.9,557.1 135.5,664.5 242.9,465.1 26,400 242.9,334.9 135.5,135.5 334.9,242.9" fill="#fff" data-c="#ff9800"/>
+  <!-- Sonne -->
+  <circle cx="400" cy="400" r="205" fill="#fff" data-c="#ffeb3b"/>
+  <!-- Wangen -->
+  <circle cx="262" cy="450" r="50" fill="#fff" data-c="#ff8a80"/>
+  <circle cx="538" cy="450" r="50" fill="#fff" data-c="#ff8a80"/>
+  <!-- Gesicht -->
+  <circle cx="330" cy="362" r="26" fill="#2b2b2b"/>
+  <circle cx="339.1" cy="352.9" r="8.7" fill="#fff" stroke="none"/>
+  <circle cx="470" cy="362" r="26" fill="#2b2b2b"/>
+  <circle cx="479.1" cy="352.9" r="8.7" fill="#fff" stroke="none"/>
+  <path d="M326 448 Q400 538 474 448"/>
+</g>
+</svg>

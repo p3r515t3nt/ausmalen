@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f1ff">
+<title>Pilz</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="830" rx="580" ry="135" fill="#fff" data-c="#8bd94a"/>
+  <!-- Stiel -->
+  <path d="M298 440 C298 520 262 600 262 678 Q262 748 400 748 Q538 748 538 678 C538 600 502 520 502 440 Z" fill="#fff" data-c="#ffeccc"/>
+  <!-- Manschette -->
+  <path d="M286 462 L514 462 L536 524 Q500 552 468 524 Q434 556 400 526 Q366 556 332 524 Q300 552 264 524 Z" fill="#fff" data-c="#ffd08a"/>
+  <!-- Hut -->
+  <path d="M62 428 C62 196 220 68 400 68 C580 68 738 196 738 428 C738 474 600 486 400 486 C200 486 62 474 62 428 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Punkte -->
+  <circle cx="400" cy="168" r="62" fill="#fff" data-c="#fff8e7"/>
+  <circle cx="206" cy="290" r="58" fill="#fff" data-c="#fff8e7"/>
+  <circle cx="594" cy="290" r="58" fill="#fff" data-c="#fff8e7"/>
+  <circle cx="332" cy="382" r="52" fill="#fff" data-c="#fff8e7"/>
+  <circle cx="500" cy="372" r="52" fill="#fff" data-c="#fff8e7"/>
+  <!-- Gesicht -->
+  <circle cx="358" cy="612" r="30" fill="#fff"/>
+  <circle cx="362" cy="615" r="16" fill="#2b2b2b"/>
+  <circle cx="368" cy="609" r="5" fill="#fff" stroke="none"/>
+  <circle cx="442" cy="612" r="30" fill="#fff"/>
+  <circle cx="438" cy="615" r="16" fill="#2b2b2b"/>
+  <circle cx="444" cy="609" r="5" fill="#fff" stroke="none"/>
+  <path d="M358 662 Q400 702 442 662"/>
+  <path d="M300 656 q13 10 26 0" stroke-width="7"/>
+  <path d="M474 656 q13 10 26 0" stroke-width="7"/>
+  <!-- Gras -->
+  <path d="M132 744 Q130 716 112 700"/>
+  <path d="M148 744 Q148 710 148 692"/>
+  <path d="M164 744 Q166 716 184 700"/>
+  <path d="M636 744 Q634 716 616 700"/>
+  <path d="M652 744 Q652 710 652 692"/>
+  <path d="M668 744 Q670 716 688 700"/>
+</g>
+</svg>

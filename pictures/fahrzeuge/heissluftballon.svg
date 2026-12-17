@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Heißluftballon</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolken -->
+  <path d="M70 720 Q30 720 30 685 Q30 650 70 650 Q75 600 130 605 Q170 590 190 635 Q250 630 250 680 Q250 720 210 720 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M590 690 Q550 690 550 655 Q550 620 590 620 Q595 570 650 575 Q690 560 710 605 Q770 600 770 650 Q770 690 730 690 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Seile (fest) -->
+  <path d="M345 628 L334 694"/>
+  <path d="M455 628 L466 694"/>
+  <!-- Ballonbahnen -->
+  <path d="M400 35 C251 35 130 140 130 270 C130 395 265 500 325 585 L349 585 C308 500 215 395 215 270 C215 140 298 35 400 35 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M400 35 C298 35 215 140 215 270 C215 395 308 500 349 585 L374 585 C352 500 305 395 305 270 C305 140 348 35 400 35 Z" fill="#fff" data-c="#ffa726"/>
+  <path d="M400 35 C348 35 305 140 305 270 C305 395 352 500 374 585 L426 585 C448 500 495 395 495 270 C495 140 452 35 400 35 Z" fill="#fff" data-c="#ffee58"/>
+  <path d="M400 35 C452 35 495 140 495 270 C495 395 448 500 426 585 L451 585 C492 500 585 395 585 270 C585 140 502 35 400 35 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M400 35 C502 35 585 140 585 270 C585 395 492 500 451 585 L475 585 C535 500 670 395 670 270 C670 140 549 35 400 35 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Kappe -->
+  <ellipse cx="400" cy="60" rx="74" ry="36" fill="#fff" data-c="#ab47bc"/>
+  <!-- Schürze -->
+  <path d="M316 577 L484 577 L466 636 L334 636 Z" fill="#fff" data-c="#ab47bc"/>
+  <!-- Korb -->
+  <path d="M314 690 L486 690 L472 776 Q470 787 458 787 L342 787 Q330 787 328 776 Z" fill="#fff" data-c="#a1887f"/>
+  <path d="M322 722 L478 722"/>
+  <path d="M372 722 L376 787"/>
+  <path d="M428 722 L424 787"/>
+  <!-- Gesicht -->
+  <circle cx="358" cy="268" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="442" cy="268" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="361" cy="272" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="439" cy="272" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="367" cy="265" r="6" fill="#fff" stroke="none"/>
+  <circle cx="445" cy="265" r="6" fill="#fff" stroke="none"/>
+  <path d="M368 328 Q400 362 432 328"/>
+  <path d="M322 312 q14 10 28 0" stroke-width="7"/>
+  <path d="M450 312 q14 10 28 0" stroke-width="7"/>
+</g>
+</svg>

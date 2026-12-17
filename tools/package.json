@@ -1,0 +1,14 @@
+{
+  "name": "ausmalen-tools",
+  "private": true,
+  "type": "module",
+  "description": "Werkzeuge für die Ausmalbilder: prüfen, Vorschau rendern, App-Daten bauen",
+  "scripts": {
+    "check": "node check.mjs ../pictures",
+    "sheet": "node sheet.mjs",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

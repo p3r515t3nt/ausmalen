@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e1f5fe">
+<title>Donut</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Teig -->
+  <circle cx="400" cy="400" r="345" fill="#fff" data-c="#e0a458"/>
+  <!-- Glasur -->
+  <path d="M448.8 670.3 Q400 705 351.2 670.3 Q302.4 635.6 243.4 625.6 Q184.3 615.7 174.4 556.6 Q164.4 497.6 129.7 448.8 Q95 400 129.7 351.2 Q164.4 302.4 174.4 243.4 Q184.3 184.3 243.4 174.4 Q302.4 164.4 351.2 129.7 Q400 95 448.8 129.7 Q497.6 164.4 556.6 174.4 Q615.7 184.3 625.6 243.4 Q635.6 302.4 670.3 351.2 Q705 400 670.3 448.8 Q635.6 497.6 625.6 556.6 Q615.7 615.7 556.6 625.6 Q497.6 635.6 448.8 670.3 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- Loch -->
+  <circle cx="400" cy="400" r="88" fill="#fff" data-c="#e1f5fe"/>
+  <!-- Streusel -->
+  <rect x="-68" y="-30" width="136" height="60" rx="30" transform="translate(227.5 330.3) rotate(35)" fill="#fff" data-c="#4fc3f7"/>
+  <rect x="-68" y="-30" width="136" height="60" rx="30" transform="translate(330.3 227.5) rotate(-30)" fill="#fff" data-c="#fff176"/>
+  <rect x="-68" y="-30" width="136" height="60" rx="30" transform="translate(469.7 227.5) rotate(30)" fill="#fff" data-c="#81c784"/>
+  <rect x="-68" y="-30" width="136" height="60" rx="30" transform="translate(572.5 330.3) rotate(-35)" fill="#fff" data-c="#ba68c8"/>
+  <!-- Gesicht -->
+  <circle cx="332" cy="572" r="32" fill="#fff"/>
+  <circle cx="468" cy="572" r="32" fill="#fff"/>
+  <circle cx="337" cy="577" r="17" fill="#2b2b2b"/>
+  <circle cx="463" cy="577" r="17" fill="#2b2b2b"/>
+  <circle cx="344" cy="570" r="6" fill="#fff" stroke="none"/>
+  <circle cx="470" cy="570" r="6" fill="#fff" stroke="none"/>
+  <path d="M374 622 Q400 648 426 622" stroke-width="9"/>
+</g>
+</svg>

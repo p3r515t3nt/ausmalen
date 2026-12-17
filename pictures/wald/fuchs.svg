@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f3dc">
+<title>Fuchs</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="748" rx="392" ry="68" fill="#fff" data-c="#8bd450"/>
+  <!-- Schwanzspitze (hinten) -->
+  <path d="M668 250 C722 300 762 380 752 470 C700 482 640 470 590 440 C622 380 652 320 668 250 Z" fill="#fff" data-c="#fff3d6"/>
+  <!-- Schwanz -->
+  <path d="M420 705 C560 762 768 690 764 500 Q764 460 758 424 Q722 466 694 430 Q662 470 632 432 Q606 462 578 424 C540 500 480 560 420 620 Z" fill="#fff" data-c="#f57c2a"/>
+  <!-- Körper -->
+  <ellipse cx="340" cy="570" rx="150" ry="165" fill="#fff" data-c="#ff8a3d"/>
+  <!-- Bauch -->
+  <ellipse cx="340" cy="592" rx="88" ry="118" fill="#fff" data-c="#fff3d6"/>
+  <!-- Pfoten -->
+  <ellipse cx="274" cy="722" rx="63" ry="38" fill="#fff" data-c="#6d4c41"/>
+  <ellipse cx="406" cy="722" rx="63" ry="38" fill="#fff" data-c="#6d4c41"/>
+  <!-- Ohren -->
+  <path d="M135 260 L138 62 Q142 38 165 50 L315 150 Z" fill="#fff" data-c="#e8701a"/>
+  <path d="M545 260 L542 62 Q538 38 515 50 L365 150 Z" fill="#fff" data-c="#e8701a"/>
+  <path d="M176 196 L174 104 L246 152" stroke-width="7"/>
+  <path d="M504 196 L506 104 L434 152" stroke-width="7"/>
+  <!-- Kopf -->
+  <path d="M340 135 C450 135 540 215 575 330 C510 405 425 440 340 440 C255 440 170 405 105 330 C140 215 230 135 340 135 Z" fill="#fff" data-c="#ff8a3d"/>
+  <!-- Weiße Wangen -->
+  <path d="M105 330 Q225 285 340 365 Q455 285 575 330 C510 405 425 440 340 440 C255 440 170 405 105 330 Z" fill="#fff" data-c="#fff8e7"/>
+  <!-- Augen (fest) -->
+  <circle cx="252" cy="250" r="43" fill="#fff"/>
+  <circle cx="428" cy="250" r="43" fill="#fff"/>
+  <circle cx="259" cy="255" r="23" fill="#2b2b2b"/>
+  <circle cx="421" cy="255" r="23" fill="#2b2b2b"/>
+  <circle cx="267" cy="246" r="8" fill="#fff" stroke="none"/>
+  <circle cx="429" cy="246" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="340" cy="372" rx="27" ry="19" fill="#2b2b2b"/>
+  <path d="M340 392 L340 402" stroke-width="7"/>
+  <path d="M310 402 Q326 420 340 402 Q354 420 370 402" stroke-width="7"/>
+</g>
+</svg>

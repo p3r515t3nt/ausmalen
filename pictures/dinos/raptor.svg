@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f0ff">
+<title>Raptor</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke -->
+  <path d="M98 166 Q56 166 56 130 Q56 92 100 92 Q112 42 166 42 Q214 42 228 82 Q282 78 286 124 Q288 166 246 166 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="805" rx="470" ry="92" fill="#fff" data-c="#f0d9a0"/>
+  <!-- Schwanzfedern -->
+  <path d="M92 322 C58 300 26 266 12 220 C52 232 84 254 106 282 C100 244 106 214 124 190 C148 222 160 262 156 336 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Schwanz -->
+  <path d="M290 372 C200 356 110 318 36 288 C22 284 14 298 26 310 C90 384 170 462 280 492 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- hinteres Bein -->
+  <path d="M250 450 C230 500 200 560 160 620 L112 690 Q98 712 120 722 L206 726 Q226 722 222 702 L212 680 C262 630 320 560 340 500 Z" fill="#fff" data-c="#ef8a17"/>
+  <!-- Hals -->
+  <path d="M420 410 C465 340 498 285 512 215 L625 255 C605 330 565 420 520 480 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- Körper -->
+  <ellipse cx="370" cy="430" rx="165" ry="110" transform="rotate(-12 370 430)" fill="#fff" data-c="#ffa726"/>
+  <!-- vorderes Bein -->
+  <path d="M305 470 C320 420 420 420 440 480 C455 525 440 570 455 600 L505 688 L560 690 Q588 694 584 716 Q580 734 558 734 L452 734 Q432 734 424 714 L395 640 C340 610 290 540 305 470 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- vorderer Arm -->
+  <path d="M470 408 C526 414 584 444 614 478 Q626 500 604 510 Q582 514 572 500 C540 494 500 484 468 472 Q446 440 470 408 Z" fill="#fff" data-c="#ef8a17"/>
+  <!-- Kopffedern -->
+  <path d="M500 150 C470 100 440 70 400 50 C402 86 412 112 432 138 C400 124 366 124 336 136 C372 160 410 180 452 188 C430 196 404 210 388 228 C430 232 462 224 490 214 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Kopf -->
+  <path d="M470 210 C470 120 540 70 620 80 C680 86 720 120 750 150 C775 170 780 215 760 240 C730 275 680 290 620 292 C530 295 470 280 470 210 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- Auge -->
+  <circle cx="606" cy="166" r="44" fill="#fff"/>
+  <circle cx="618" cy="171" r="23" fill="#2b2b2b"/>
+  <circle cx="628" cy="161" r="9" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M758 218 Q690 262 596 250"/>
+  <circle cx="742" cy="170" r="6" fill="#2b2b2b"/>
+  <path d="M512 232 q20 12 40 0" stroke-width="7"/>
+  <!-- Streifen -->
+  <path d="M250 350 q14 30 4 56" stroke-width="7"/>
+  <path d="M310 338 q14 30 4 56" stroke-width="7"/>
+  <path d="M150 340 q10 22 0 40" stroke-width="7"/>
+  <!-- Krallen -->
+  <path d="M470 732 v-20" stroke-width="7"/>
+  <path d="M508 732 v-20" stroke-width="7"/>
+</g>
+</svg>

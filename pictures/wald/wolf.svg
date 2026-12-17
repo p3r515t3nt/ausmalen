@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6dcf7">
+<title>Wolf</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Mond -->
+  <circle cx="205" cy="174" r="150" fill="#fff" data-c="#ffe680"/>
+  <!-- Tanne -->
+  <path d="M684 402 L754 508 L724 508 L768 616 L738 616 L778 728 L590 728 L630 616 L600 616 L644 508 L614 508 Z" fill="#fff" data-c="#3fa34d"/>
+  <!-- Hügel -->
+  <ellipse cx="400" cy="778" rx="440" ry="96" fill="#fff" data-c="#7cc96b"/>
+  <!-- Schwanz -->
+  <path d="M360 704 C240 764 58 724 48 584 C44 522 68 470 108 440 C118 500 172 560 304 596 Z" fill="#fff" data-c="#7f8b9b"/>
+  <!-- Körper -->
+  <ellipse cx="440" cy="580" rx="150" ry="162" fill="#fff" data-c="#9aa5b4"/>
+  <!-- Bauch -->
+  <path d="M350 500 L382 536 L411 504 L440 540 L469 504 L498 536 L530 500 C552 590 520 704 440 716 C360 704 328 590 350 500 Z" fill="#fff" data-c="#eef1f6"/>
+  <!-- Pfoten -->
+  <ellipse cx="374" cy="728" rx="63" ry="38" fill="#fff" data-c="#5f6b7a"/>
+  <ellipse cx="506" cy="728" rx="63" ry="38" fill="#fff" data-c="#5f6b7a"/>
+  <g transform="rotate(-7 440 440)">
+  <!-- Ohren -->
+  <path d="M268 252 L290 56 Q296 34 318 48 L424 146 Z" fill="#fff" data-c="#7f8b9b"/>
+  <path d="M612 252 L590 56 Q584 34 562 48 L456 146 Z" fill="#fff" data-c="#7f8b9b"/>
+  <path d="M312 186 L322 100 L374 146" stroke-width="7"/>
+  <path d="M568 186 L558 100 L506 146" stroke-width="7"/>
+  <!-- Kopf mit Wangenfell -->
+  <path d="M440 128 C530 128 598 188 618 262 L685 296 L636 322 L672 378 L610 376 C570 420 505 446 440 446 C375 446 310 420 270 376 L208 378 L244 322 L195 296 L262 262 C282 188 350 128 440 128 Z" fill="#fff" data-c="#9aa5b4"/>
+  <!-- Schnauze -->
+  <ellipse cx="440" cy="366" rx="112" ry="74" fill="#fff" data-c="#eef1f6"/>
+  <!-- Augen (fest) -->
+  <circle cx="352" cy="256" r="42" fill="#fff"/>
+  <circle cx="528" cy="256" r="42" fill="#fff"/>
+  <circle cx="347" cy="250" r="23" fill="#2b2b2b"/>
+  <circle cx="523" cy="250" r="23" fill="#2b2b2b"/>
+  <circle cx="339" cy="241" r="8" fill="#fff" stroke="none"/>
+  <circle cx="515" cy="241" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="440" cy="326" rx="31" ry="21" fill="#2b2b2b"/>
+  <path d="M440 348 L440 366" stroke-width="7"/>
+  <path d="M398 366 Q420 392 440 366 Q460 392 482 366" stroke-width="7"/>
+  </g>
+</g>
+</svg>

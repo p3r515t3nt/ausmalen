@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f7d6">
+<title>Affe</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="796" rx="470" ry="84" fill="#fff" data-c="#8bd450"/>
+  <!-- Schwanz -->
+  <path d="M520 706 C660 736 764 660 752 552 C744 468 652 440 612 498 Q598 532 640 540 C672 512 700 540 698 580 C694 640 618 668 536 650 Z" fill="#fff" data-c="#8a5228"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="590" rx="152" ry="152" fill="#fff" data-c="#b0703c"/>
+  <!-- Bauch -->
+  <ellipse cx="400" cy="614" rx="92" ry="100" fill="#fff" data-c="#f6d7a8"/>
+  <!-- linker Arm -->
+  <ellipse cx="258" cy="584" rx="47" ry="108" transform="rotate(16 258 584)" fill="#fff" data-c="#8a5228"/>
+  <!-- Füße -->
+  <ellipse cx="288" cy="738" rx="90" ry="44" fill="#fff" data-c="#f6d7a8"/>
+  <ellipse cx="512" cy="738" rx="90" ry="44" fill="#fff" data-c="#f6d7a8"/>
+  <!-- Ohren -->
+  <circle cx="192" cy="272" r="64" fill="#fff" data-c="#f6d7a8"/>
+  <circle cx="608" cy="272" r="64" fill="#fff" data-c="#f6d7a8"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="266" rx="198" ry="172" fill="#fff" data-c="#b0703c"/>
+  <path d="M384 96 q-6 -30 10 -44 M404 94 q4 -32 28 -38" stroke-width="8"/>
+  <!-- Gesicht -->
+  <path d="M400 198 C352 138 244 168 256 264 C204 324 262 416 400 416 C538 416 596 324 544 264 C556 168 448 138 400 198 Z" fill="#fff" data-c="#f6d7a8"/>
+  <!-- Banane -->
+  <path d="M634 388 C694 336 702 258 680 196 L710 166 C786 244 778 372 678 426 Q646 424 634 388 Z" fill="#fff" data-c="#ffe135"/>
+  <!-- rechter Arm -->
+  <ellipse cx="580" cy="456" rx="47" ry="112" transform="rotate(50 580 456)" fill="#fff" data-c="#8a5228"/>
+  <!-- Augen -->
+  <circle cx="334" cy="256" r="35" fill="#fff"/>
+  <circle cx="466" cy="256" r="35" fill="#fff"/>
+  <circle cx="340" cy="260" r="19" fill="#2b2b2b"/>
+  <circle cx="460" cy="260" r="19" fill="#2b2b2b"/>
+  <circle cx="347" cy="253" r="7" fill="#fff" stroke="none"/>
+  <circle cx="467" cy="253" r="7" fill="#fff" stroke="none"/>
+  <!-- Nase, Mund, Wangen -->
+  <path d="M380 322 q6 -8 12 0 M408 322 q6 -8 12 0" stroke-width="7"/>
+  <path d="M330 348 Q400 404 470 348" stroke-width="8"/>
+  <path d="M272 330 q18 12 36 0" stroke-width="7"/>
+  <path d="M492 330 q18 12 36 0" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e8e4f7">
+<title>Schweinchen im Bett</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Fenster mit Nachthimmel -->
+  <rect x="456" y="40" width="296" height="262" rx="18" ry="18" fill="#fff" data-c="#5c6bc0"/>
+  <!-- Mond -->
+  <path d="M608 85 A80 80 0 1 0 672 201 A66 66 0 1 1 608 85 Z" fill="#fff" data-c="#ffe082"/>
+  <!-- Sterne (fest) -->
+  <path d="M510 96 L518 118 L540 126 L518 134 L510 156 L502 134 L480 126 L502 118 Z" fill="#fff" stroke-width="6"/>
+  <path d="M700 236 L706 252 L722 258 L706 264 L700 280 L694 264 L678 258 L694 252 Z" fill="#fff" stroke-width="6"/>
+  <!-- Bettgestell: Kopfteil, Fußteil, Seitenteil -->
+  <path d="M30 750 V330 Q30 284 82 284 Q134 284 134 330 V750 Z" fill="#fff" data-c="#a67c52"/>
+  <path d="M672 750 V486 Q672 446 720 446 Q768 446 768 486 V750 Z" fill="#fff" data-c="#a67c52"/>
+  <rect x="110" y="650" width="590" height="74" fill="#fff" data-c="#c9a273"/>
+  <!-- Matratze -->
+  <rect x="110" y="566" width="590" height="92" rx="20" ry="20" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Kissen -->
+  <ellipse cx="262" cy="540" rx="166" ry="60" fill="#fff" data-c="#aee3f5"/>
+  <!-- Kopf (schläft, leicht geneigt) -->
+  <g transform="rotate(-9 262 426)">
+  <path d="M109 381 Q52 299 89 250 Q176 253 233 318 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M415 381 Q472 299 435 250 Q348 253 291 318 Z" fill="#fff" data-c="#f7a1bc"/>
+  <ellipse cx="262" cy="426" rx="170" ry="141" fill="#fff" data-c="#ffc2d1"/>
+  <ellipse cx="262" cy="461" rx="73" ry="52" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="236" cy="461" rx="11" ry="17" fill="#2b2b2b"/>
+  <ellipse cx="288" cy="461" rx="11" ry="17" fill="#2b2b2b"/>
+  <path d="M150 390 Q177 416 204 390"/>
+  <path d="M320 390 Q347 416 374 390"/>
+  <path d="M243 527 Q262 540 281 527"/>
+  <path d="M114 458 Q130 469 145 458" stroke-width="6"/>
+  <path d="M379 458 Q394 469 410 458" stroke-width="6"/>
+  </g>
+  <!-- Decke -->
+  <path d="M330 600 Q326 500 420 476 Q560 430 690 500 Q704 580 696 656 H336 Q330 630 330 600 Z" fill="#fff" data-c="#81c784"/>
+  <!-- Deckenmuster (fest) -->
+  <path d="M352 540 Q372 498 428 494" stroke-width="7"/>
+  <circle cx="470" cy="540" r="24" stroke-width="7"/>
+  <circle cx="570" cy="510" r="24" stroke-width="7"/>
+  <circle cx="630" cy="590" r="24" stroke-width="7"/>
+  <circle cx="520" cy="606" r="24" stroke-width="7"/>
+  <circle cx="410" cy="612" r="24" stroke-width="7"/>
+</g>
+</svg>

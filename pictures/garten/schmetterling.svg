@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6d5">
+<title>Schmetterling</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Fühler -->
+  <path d="M372 172 Q350 92 292 78"/>
+  <path d="M428 172 Q450 92 508 78"/>
+  <circle cx="288" cy="76" r="15" fill="#2b2b2b"/>
+  <circle cx="512" cy="76" r="15" fill="#2b2b2b"/>
+  <!-- Untere Flügel -->
+  <path d="M400 455 C300 432 150 452 104 562 C68 662 150 764 262 748 C352 732 396 622 400 545 Z" fill="#fff" data-c="#ffd54f"/>
+  <path d="M400 455 C500 432 650 452 696 562 C732 662 650 764 538 748 C448 732 404 622 400 545 Z" fill="#fff" data-c="#ffd54f"/>
+  <circle cx="212" cy="608" r="70" fill="#fff" data-c="#ba68c8"/>
+  <circle cx="588" cy="608" r="70" fill="#fff" data-c="#ba68c8"/>
+  <!-- Obere Flügel -->
+  <path d="M400 405 C360 250 250 62 122 84 C22 100 8 300 78 400 C150 486 300 480 400 445 Z" fill="#fff" data-c="#ff8a65"/>
+  <path d="M400 405 C440 250 550 62 678 84 C778 100 792 300 722 400 C650 486 500 480 400 445 Z" fill="#fff" data-c="#ff8a65"/>
+  <ellipse cx="178" cy="262" rx="80" ry="96" fill="#fff" data-c="#4fc3f7"/>
+  <ellipse cx="622" cy="262" rx="80" ry="96" fill="#fff" data-c="#4fc3f7"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="492" rx="52" ry="182" fill="#fff" data-c="#8d6e63"/>
+  <path d="M356 470 Q400 490 444 470"/>
+  <path d="M354 550 Q400 570 446 550"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="262" r="96" fill="#fff" data-c="#ffcc80"/>
+  <circle cx="362" cy="248" r="28" fill="#fff"/>
+  <circle cx="366" cy="251" r="15" fill="#2b2b2b"/>
+  <circle cx="372" cy="245" r="5" fill="#fff" stroke="none"/>
+  <circle cx="438" cy="248" r="28" fill="#fff"/>
+  <circle cx="434" cy="251" r="15" fill="#2b2b2b"/>
+  <circle cx="440" cy="245" r="5" fill="#fff" stroke="none"/>
+  <path d="M362 296 Q400 332 438 296"/>
+  <path d="M318 290 q13 10 26 0" stroke-width="7"/>
+  <path d="M456 290 q13 10 26 0" stroke-width="7"/>
+</g>
+</svg>

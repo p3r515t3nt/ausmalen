@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Segelboot</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="118" cy="122" r="66" fill="#fff" data-c="#ffd54f"/>
+  <line x1="118" y1="38" x2="118" y2="14" transform="rotate(45 118 122)"/>
+  <line x1="118" y1="38" x2="118" y2="14" transform="rotate(90 118 122)"/>
+  <line x1="118" y1="38" x2="118" y2="14" transform="rotate(135 118 122)"/>
+  <line x1="118" y1="38" x2="118" y2="14" transform="rotate(180 118 122)"/>
+  <!-- Mast und Wimpel (fest) -->
+  <line x1="400" y1="72" x2="400" y2="520" stroke-width="12"/>
+  <polygon points="400,72 472,98 400,124" fill="#fff"/>
+  <!-- Segel -->
+  <path d="M375 185 L375 478 L130 478 Q300 385 375 185 Z" fill="#fff" data-c="#ffa726"/>
+  <path d="M425 150 Q640 290 700 478 L425 478 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Rumpf -->
+  <path d="M90 508 L710 508 Q690 645 590 695 L210 695 Q110 645 90 508 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Gesicht -->
+  <circle cx="340" cy="574" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="460" cy="574" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="344" cy="577" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="464" cy="577" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="350" cy="570" r="6" fill="#fff" stroke="none"/>
+  <circle cx="470" cy="570" r="6" fill="#fff" stroke="none"/>
+  <path d="M372 622 Q400 652 428 622"/>
+  <!-- Meer -->
+  <path d="M-20 676 Q30 636 80 676 T180 676 T280 676 T380 676 T480 676 T580 676 T680 676 T780 676 T880 676 L880 820 L-20 820 Z" fill="#fff" data-c="#29b6f6"/>
+  <path d="M110 752 q30 -22 60 0 q30 22 60 0"/>
+  <path d="M520 752 q30 -22 60 0 q30 22 60 0"/>
+</g>
+</svg>

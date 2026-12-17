@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3dcf8">
+<title>Erde</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Mond und Sterne -->
+  <circle cx="690" cy="112" r="76" fill="#fff" data-c="#fff59d"/>
+  <circle cx="668" cy="96" r="16" stroke-width="7"/>
+  <circle cx="712" cy="136" r="12" stroke-width="7"/>
+  <path d="M86 36.9 Q90.1 25.2 98 34.8 L119 60.4 Q122.9 65.2 129.1 65.3 L162.2 66.1 Q174.6 66.4 168 76.9 L150.1 104.8 Q146.8 110 148.6 116 L158 147.7 Q161.5 159.6 149.5 156.4 L117.5 148.1 Q111.5 146.5 106.4 150.1 L79.1 168.9 Q68.9 175.9 68.2 163.5 L66.2 130.5 Q65.9 124.3 60.9 120.5 L34.6 100.4 Q24.8 92.9 36.3 88.3 L67.1 76.3 Q72.9 74 75 68.1 Z" fill="#fff" data-c="#ffeb3b"/>
+  <path d="M701.6 630.6 Q709.1 620.8 713.7 632.3 L725.7 663.1 Q728 668.9 733.9 671 L765.1 682 Q776.8 686.1 767.2 694 L741.6 715 Q736.8 718.9 736.7 725.1 L735.9 758.2 Q735.6 770.6 725.1 764 L697.2 746.1 Q692 742.8 686 744.6 L654.3 754 Q642.4 757.5 645.6 745.5 L653.9 713.5 Q655.5 707.5 651.9 702.4 L633.1 675.1 Q626.1 664.9 638.5 664.2 L671.5 662.2 Q677.7 661.9 681.5 656.9 Z" fill="#fff" data-c="#ffeb3b"/>
+  <!-- Meer -->
+  <circle cx="385" cy="420" r="305" fill="#fff" data-c="#4fc3f7"/>
+  <!-- Kontinente -->
+  <path d="M90.4 341.1 A305 305 0 0 1 332 119.6 Q385 170 340 225 Q285 235 280 295 Q235 345 180 315 Q140 365 90.4 341.1 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M581 186.4 A305 305 0 0 1 661.4 548.9 Q600 520 595 455 Q545 425 570 350 Q530 290 560 230 Q560 195 581 186.4 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M280.7 706.6 A305 305 0 0 1 98.4 524.3 Q170 505 205 555 Q280 565 290 630 Q330 675 280.7 706.6 Z" fill="#fff" data-c="#66bb6a"/>
+  <ellipse cx="496" cy="612" rx="64" ry="46" transform="rotate(-20 496 612)" fill="#fff" data-c="#66bb6a"/>
+  <!-- Gesicht -->
+  <circle cx="322" cy="402" r="40" fill="#fff"/>
+  <circle cx="326" cy="405" r="20" fill="#2b2b2b"/>
+  <circle cx="334" cy="397" r="6.7" fill="#fff" stroke="none"/>
+  <circle cx="448" cy="402" r="40" fill="#fff"/>
+  <circle cx="444" cy="405" r="20" fill="#2b2b2b"/>
+  <circle cx="452" cy="397" r="6.7" fill="#fff" stroke="none"/>
+  <path d="M340 474 Q385 524 430 474"/>
+</g>
+</svg>

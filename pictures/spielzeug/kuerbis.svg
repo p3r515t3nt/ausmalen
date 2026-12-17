@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9efff">
+<title>Kürbis</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <path d="M-20 680 Q400 615 820 680 L820 820 L-20 820 Z" fill="#fff" data-c="#7cc35a"/>
+  <!-- Ranke -->
+  <path d="M352 258 C300 246 262 210 222 192 C180 174 150 200 164 228 C176 250 208 240 200 218"/>
+  <!-- gezacktes Kürbisblatt -->
+  <path d="M452 264 C474 262 494 256 514 248"/>
+  <g transform="translate(512 248) rotate(50) scale(1.15)">
+    <path d="M0 0 C-30 8 -80 -10 -105 -70 C-88 -78 -70 -86 -55 -98 C-58 -140 -34 -176 0 -205 C34 -176 58 -140 55 -98 C70 -86 88 -78 105 -70 C80 -10 30 8 0 0 Z" fill="#fff" data-c="#4caf50"/>
+    <path d="M0 -18 Q8 -90 0 -152" stroke-width="7"/>
+  </g>
+  <!-- dicker Stiel -->
+  <path d="M338 290 C350 238 346 182 322 138 C312 118 326 100 348 96 L420 84 C442 82 452 96 450 116 C446 180 456 238 478 290 Z" fill="#fff" data-c="#8d6e3f"/>
+  <!-- Rippen von außen nach innen -->
+  <ellipse cx="160" cy="478" rx="125" ry="182" fill="#fff" data-c="#f57c00"/>
+  <ellipse cx="640" cy="478" rx="125" ry="182" fill="#fff" data-c="#f57c00"/>
+  <ellipse cx="252" cy="472" rx="150" ry="212" fill="#fff" data-c="#ff9800"/>
+  <ellipse cx="548" cy="472" rx="150" ry="212" fill="#fff" data-c="#ff9800"/>
+  <ellipse cx="400" cy="470" rx="176" ry="228" fill="#fff" data-c="#ffb74d"/>
+  <!-- Augen -->
+  <circle cx="330" cy="420" r="46" fill="#fff"/>
+  <circle cx="470" cy="420" r="46" fill="#fff"/>
+  <circle cx="336" cy="425" r="24" fill="#2b2b2b"/>
+  <circle cx="464" cy="425" r="24" fill="#2b2b2b"/>
+  <circle cx="345" cy="416" r="8" fill="#fff" stroke="none"/>
+  <circle cx="473" cy="416" r="8" fill="#fff" stroke="none"/>
+  <!-- lachender Mund mit einem Zahn -->
+  <path d="M284 508 Q400 548 516 508 Q500 632 400 632 Q300 632 284 508 Z" fill="#fff" data-c="#ffe066"/>
+  <rect x="372" y="524" width="56" height="46" rx="8" fill="#fff"/>
+  <!-- Bäckchen -->
+  <path d="M254 492 q16 12 32 2" stroke-width="7"/>
+  <path d="M514 494 q16 10 32 -2" stroke-width="7"/>
+</g>
+</svg>

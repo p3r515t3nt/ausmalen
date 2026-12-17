@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3ff">
+<title>Papa Schwein</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="806" rx="480" ry="92" fill="#fff" data-c="#a5d6a7"/>
+  <!-- Arme -->
+  <path d="M200 440 Q90 513 115 637 A36 36 0 0 0 185 623 Q170 547 240 500 A36 36 0 0 0 200 440 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M560 500 Q630 547 615 623 A36 36 0 0 0 685 637 Q710 513 600 440 A36 36 0 0 0 560 500 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Bauch im Hemd -->
+  <ellipse cx="400" cy="552" rx="232" ry="172" fill="#fff" data-c="#ffd54f"/>
+  <!-- Latzhose -->
+  <path d="M318 462 H482 V550 Q560 550 620 592 Q616 680 566 730 H234 Q184 680 180 592 Q240 550 318 550 Z" fill="#fff" data-c="#7986cb"/>
+  <!-- Träger, Knöpfe und Tasche (fest) -->
+  <circle cx="346" cy="490" r="13" fill="#fff" stroke-width="7"/>
+  <circle cx="454" cy="490" r="13" fill="#fff" stroke-width="7"/>
+  <path d="M352 584 H448 V624 Q400 650 352 624 Z" stroke-width="7"/>
+  <path d="M400 730 V688" stroke-width="7"/>
+  <!-- Stiefel -->
+  <ellipse cx="300" cy="736" rx="94" ry="42" fill="#fff" data-c="#8d6e63"/>
+  <ellipse cx="500" cy="736" rx="94" ry="42" fill="#fff" data-c="#8d6e63"/>
+  <!-- Schlappohren -->
+  <path d="M250 200 Q150 176 112 250 Q120 330 214 346 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M550 200 Q650 176 688 250 Q680 330 586 346 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="300" rx="184" ry="153" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Strohhut -->
+  <path d="M290 168 Q292 38 400 38 Q508 38 510 168 Z" fill="#fff" data-c="#e6b655"/>
+  <ellipse cx="400" cy="172" rx="236" ry="42" fill="#fff" data-c="#f6d27a"/>
+  <path d="M294 150 Q400 174 506 150" stroke-width="7"/>
+  <!-- Gesicht -->
+  <ellipse cx="400" cy="337" rx="80" ry="56" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="372" cy="337" rx="12" ry="19" fill="#2b2b2b"/>
+  <ellipse cx="428" cy="337" rx="12" ry="19" fill="#2b2b2b"/>
+  <circle cx="308" cy="259" r="33" fill="#fff"/>
+  <circle cx="312" cy="264" r="18" fill="#2b2b2b"/>
+  <circle cx="318" cy="258" r="7" fill="#fff" stroke="none"/>
+  <circle cx="492" cy="259" r="33" fill="#fff"/>
+  <circle cx="488" cy="264" r="18" fill="#2b2b2b"/>
+  <circle cx="494" cy="258" r="7" fill="#fff" stroke="none"/>
+  <path d="M361 406 Q400 434 439 406"/>
+  <path d="M239 334 Q256 347 274 334" stroke-width="7"/>
+  <path d="M526 334 Q544 347 561 334" stroke-width="7"/>
+</g>
+</svg>

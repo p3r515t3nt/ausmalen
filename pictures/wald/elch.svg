@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f1fb">
+<title>Elch</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="772" rx="392" ry="52" fill="#fff" data-c="#8bd450"/>
+  <!-- Tanne (hinter dem Elch) -->
+  <path d="M655 48 L730 170 L700 170 L745 300 L715 300 L722 450 L588 450 L595 300 L565 300 L610 170 L580 170 Z" fill="#fff" data-c="#3fa34d"/>
+  <!-- Ferne Beine -->
+  <path d="M430 500 C440 580 452 650 452 714 Q452 740 476 740 L500 740 Q524 740 524 714 C524 650 520 580 516 500 Z" fill="#fff" data-c="#c49a6c"/>
+  <path d="M452 698 L524 698 L524 714 Q524 740 500 740 L476 740 Q452 740 452 714 Z" fill="#2b2b2b"/>
+  <path d="M560 500 C562 580 566 650 566 714 Q566 740 590 740 L612 740 Q636 740 636 714 C636 650 640 580 644 500 Z" fill="#fff" data-c="#c49a6c"/>
+  <path d="M566 698 L636 698 L636 714 Q636 740 612 740 L590 740 Q566 740 566 714 Z" fill="#2b2b2b"/>
+  <!-- Nahe Beine -->
+  <path d="M335 500 C338 580 346 660 346 726 Q346 752 370 752 L396 752 Q420 752 420 726 C420 660 424 580 428 500 Z" fill="#fff" data-c="#d9b48a"/>
+  <path d="M346 710 L420 710 L420 726 Q420 752 396 752 L370 752 Q346 752 346 726 Z" fill="#2b2b2b"/>
+  <path d="M740 470 C744 540 752 590 748 624 C744 660 726 692 726 726 Q726 752 702 752 L678 752 Q654 752 654 726 C654 692 670 662 668 628 C664 592 632 552 628 470 Z" fill="#fff" data-c="#d9b48a"/>
+  <path d="M654 710 L726 710 L726 726 Q726 752 702 752 L678 752 Q654 752 654 726 Z" fill="#2b2b2b"/>
+  <!-- Körper -->
+  <ellipse cx="505" cy="465" rx="245" ry="125" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Schaufelgeweih -->
+  <path d="M228 252 C170 264 96 258 60 216 C34 186 32 140 50 112 Q64 92 82 110 C88 140 96 158 114 160 C108 118 110 76 128 50 Q146 32 164 52 C174 92 172 132 190 146 C190 110 196 80 212 62 Q230 48 242 68 C250 100 246 130 254 160 C262 180 268 192 274 208 Z" fill="#fff" data-c="#e6c58f"/>
+  <path transform="translate(570 0) scale(-1 1)" d="M228 252 C170 264 96 258 60 216 C34 186 32 140 50 112 Q64 92 82 110 C88 140 96 158 114 160 C108 118 110 76 128 50 Q146 32 164 52 C174 92 172 132 190 146 C190 110 196 80 212 62 Q230 48 242 68 C250 100 246 130 254 160 C262 180 268 192 274 208 Z" fill="#fff" data-c="#e6c58f"/>
+  <!-- Ohren -->
+  <ellipse cx="117" cy="299" rx="82" ry="42" transform="rotate(18 117 299)" fill="#fff" data-c="#8d5a3b"/>
+  <ellipse cx="453" cy="299" rx="82" ry="42" transform="rotate(-18 453 299)" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Kopf -->
+  <path d="M285 193 C365 193 405 243 405 313 C405 355 425 387 425 443 C425 509 365 535 285 535 C205 535 145 509 145 443 C145 387 165 355 165 313 C165 243 205 193 285 193 Z" fill="#fff" data-c="#a9744a"/>
+  <!-- Schnauze -->
+  <ellipse cx="285" cy="451" rx="146" ry="90" fill="#fff" data-c="#d9b48a"/>
+  <!-- Augen (fest) -->
+  <circle cx="223" cy="301" r="38" fill="#fff"/>
+  <circle cx="347" cy="301" r="38" fill="#fff"/>
+  <circle cx="229" cy="306" r="21" fill="#2b2b2b"/>
+  <circle cx="341" cy="306" r="21" fill="#2b2b2b"/>
+  <circle cx="237" cy="297" r="7" fill="#fff" stroke="none"/>
+  <circle cx="349" cy="297" r="7" fill="#fff" stroke="none"/>
+  <!-- Nasenlöcher und Mund (fest) -->
+  <ellipse cx="237" cy="433" rx="15" ry="21" fill="#2b2b2b"/>
+  <ellipse cx="333" cy="433" rx="15" ry="21" fill="#2b2b2b"/>
+  <path d="M223 487 Q285 529 347 487" stroke-width="8"/>
+</g>
+</svg>

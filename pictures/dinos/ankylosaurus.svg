@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f2ff">
+<title>Ankylosaurus</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne und Wolke -->
+  <circle cx="128" cy="150" r="76" fill="#fff" data-c="#ffd54f"/>
+  <path d="M482 204 Q440 204 440 168 Q440 130 484 130 Q496 80 550 80 Q598 80 612 120 Q666 116 670 162 Q672 204 630 204 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="800" rx="470" ry="98" fill="#fff" data-c="#f0d9a0"/>
+  <!-- hintere Beine (rundlich, mit Fuß) -->
+  <path d="M304 572 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#7cb342"/>
+  <path d="M540 572 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#7cb342"/>
+  <!-- Schwanz -->
+  <path d="M570 440 C632 450 664 428 684 392 L744 436 C712 506 650 556 572 566 Z" fill="#fff" data-c="#9ccc65"/>
+  <!-- Keule -->
+  <path d="M688 310 C730 292 780 314 782 362 C786 408 758 448 716 448 C676 452 642 424 646 382 C644 350 662 324 688 310 Z" fill="#fff" data-c="#a1887f"/>
+  <!-- Stacheln (fest, weiss) -->
+  <path d="M262 428 L292 318 L352 402 Z" fill="#fff"/>
+  <path d="M366 400 L412 298 L458 402 Z" fill="#fff"/>
+  <path d="M472 404 L538 320 L566 436 Z" fill="#fff"/>
+  <!-- Körper -->
+  <ellipse cx="390" cy="530" rx="240" ry="110" fill="#fff" data-c="#9ccc65"/>
+  <!-- Panzer -->
+  <path d="M150 520 C150 350 630 350 630 520 Q390 580 150 520 Z" fill="#fff" data-c="#c98f4e"/>
+  <!-- Buckel -->
+  <circle cx="318" cy="474" r="48" fill="#fff" data-c="#f0c27b"/>
+  <circle cx="424" cy="462" r="48" fill="#fff" data-c="#f0c27b"/>
+  <circle cx="530" cy="474" r="48" fill="#fff" data-c="#f0c27b"/>
+  <!-- Hörner am Kopf (fest, weiss) -->
+  <path d="M172 436 L204 366 L244 450 Z" fill="#fff"/>
+  <!-- vordere Beine -->
+  <path d="M228 580 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#9ccc65"/>
+  <path d="M470 580 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#9ccc65"/>
+  <!-- Kopf -->
+  <path d="M270 520 C270 450 222 420 168 424 C110 428 62 462 40 512 C30 540 40 566 62 578 C100 600 160 612 210 604 C250 596 270 566 270 520 Z" fill="#fff" data-c="#9ccc65"/>
+  <!-- Auge -->
+  <circle cx="176" cy="498" r="40" fill="#fff"/>
+  <circle cx="165" cy="503" r="21" fill="#2b2b2b"/>
+  <circle cx="156" cy="494" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M58 552 Q100 584 150 572"/>
+  <circle cx="62" cy="524" r="6" fill="#2b2b2b"/>
+  <path d="M208 560 q18 11 36 0" stroke-width="7"/>
+  <!-- Keulen-Linie und Zehen -->
+  <path d="M708 318 Q730 378 714 442" stroke-width="7"/>
+  <path d="M226 748 v-20" stroke-width="7"/>
+  <path d="M256 748 v-20" stroke-width="7"/>
+  <path d="M468 748 v-20" stroke-width="7"/>
+  <path d="M498 748 v-20" stroke-width="7"/>
+</g>
+</svg>

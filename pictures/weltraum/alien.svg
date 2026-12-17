@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e8dcfb">
+<title>Außerirdischer</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Mondboden -->
+  <ellipse cx="400" cy="862" rx="580" ry="164" fill="#fff" data-c="#b0bec5"/>
+  <ellipse cx="130" cy="752" rx="46" ry="14" stroke-width="7"/>
+  <ellipse cx="640" cy="768" rx="52" ry="15" stroke-width="7"/>
+  <!-- Stern in der Hand -->
+  <path d="M682.3 435.3 Q690.6 425.3 694.9 437.6 L706.5 470.3 Q708.6 476.5 714.7 478.9 L747 491.6 Q759.2 496.3 748.8 504.2 L721.2 525.3 Q716.1 529.3 715.7 535.8 L713.6 570.5 Q712.8 583.5 702.1 576.1 L673.5 556.4 Q668.1 552.7 661.8 554.3 L628.2 563.1 Q615.6 566.4 619.3 553.9 L629.2 520.6 Q631.1 514.3 627.6 508.8 L608.9 479.5 Q601.8 468.6 614.9 468.2 L649.6 467.4 Q656.1 467.2 660.3 462.2 Z" fill="#fff" data-c="#ffeb3b"/>
+  <!-- Fühler -->
+  <path d="M300 188 Q262 160 246 126"/>
+  <path d="M500 188 Q538 160 554 126"/>
+  <circle cx="236" cy="84" r="50" fill="#fff" data-c="#ff7043"/>
+  <circle cx="564" cy="84" r="50" fill="#fff" data-c="#ff7043"/>
+  <!-- Füße -->
+  <ellipse cx="332" cy="716" rx="70" ry="42" fill="#fff" data-c="#558b2f"/>
+  <ellipse cx="468" cy="716" rx="70" ry="42" fill="#fff" data-c="#558b2f"/>
+  <!-- Arme -->
+  <ellipse cx="246" cy="566" rx="96" ry="44" transform="rotate(24 246 566)" fill="#fff" data-c="#8bc34a"/>
+  <ellipse cx="554" cy="566" rx="96" ry="44" transform="rotate(-24 554 566)" fill="#fff" data-c="#8bc34a"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="588" rx="124" ry="112" fill="#fff" data-c="#8bc34a"/>
+  <ellipse cx="400" cy="606" rx="78" ry="72" fill="#fff" data-c="#dcedc8"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="336" rx="252" ry="168" fill="#fff" data-c="#8bc34a"/>
+  <ellipse cx="400" cy="214" rx="30" ry="17" stroke-width="7"/>
+  <!-- Augen -->
+  <circle cx="304" cy="326" r="60" fill="#fff"/>
+  <circle cx="310" cy="330" r="30" fill="#2b2b2b"/>
+  <circle cx="322" cy="318" r="10" fill="#fff" stroke="none"/>
+  <circle cx="496" cy="326" r="60" fill="#fff"/>
+  <circle cx="490" cy="330" r="30" fill="#2b2b2b"/>
+  <circle cx="502" cy="318" r="10" fill="#fff" stroke="none"/>
+  <path d="M352 420 Q400 462 448 420"/>
+</g>
+</svg>

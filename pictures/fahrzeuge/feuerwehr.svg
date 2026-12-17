@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Feuerwehrauto</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Straße -->
+  <path d="M-20 692 Q400 656 820 692 L820 820 L-20 820 Z" fill="#fff" data-c="#b0bec5"/>
+  <!-- Leiter (hinter dem Aufbau) -->
+  <g transform="translate(95 352) rotate(-21.2)">
+    <rect x="-20" y="-34" width="500" height="68" rx="10" fill="#fff" data-c="#ffca28"/>
+    <line x1="60" y1="-34" x2="60" y2="34"/>
+    <line x1="130" y1="-34" x2="130" y2="34"/>
+    <line x1="200" y1="-34" x2="200" y2="34"/>
+    <line x1="270" y1="-34" x2="270" y2="34"/>
+    <line x1="340" y1="-34" x2="340" y2="34"/>
+    <line x1="410" y1="-34" x2="410" y2="34"/>
+  </g>
+  <!-- Blaulicht -->
+  <path d="M585 270 L585 225 Q585 180 632 180 Q680 180 680 225 L680 270 Z" fill="#fff" data-c="#2979ff"/>
+  <path d="M572 168 L556 146"/>
+  <path d="M632 152 L632 124"/>
+  <path d="M692 168 L708 146"/>
+  <!-- Aufbau -->
+  <rect x="50" y="340" width="480" height="272" rx="20" fill="#fff" data-c="#ef5350"/>
+  <!-- Fahrerhaus -->
+  <path d="M500 265 L670 265 Q715 265 728 320 L750 420 Q758 450 758 480 L758 582 Q758 612 728 612 L500 612 Z" fill="#fff" data-c="#d32f2f"/>
+  <!-- Fenster -->
+  <path d="M540 300 L655 300 Q688 300 696 335 L712 410 L540 410 Z" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Rollladen -->
+  <rect x="85" y="385" width="200" height="150" rx="12" fill="#fff" data-c="#cfd8dc"/>
+  <path d="M85 435 L285 435"/>
+  <path d="M85 485 L285 485"/>
+  <!-- Schlauchrolle -->
+  <circle cx="405" cy="462" r="64" fill="#fff" data-c="#ffca28"/>
+  <circle cx="405" cy="462" r="32"/>
+  <circle cx="405" cy="462" r="6" fill="#2b2b2b"/>
+  <!-- Räder -->
+  <circle cx="190" cy="622" r="84" fill="#fff" data-c="#455a64"/>
+  <circle cx="610" cy="622" r="84" fill="#fff" data-c="#455a64"/>
+  <circle cx="190" cy="622" r="48" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="610" cy="622" r="48" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Gesicht -->
+  <circle cx="585" cy="466" r="28" fill="#fff" stroke-width="7"/>
+  <circle cx="682" cy="466" r="28" fill="#fff" stroke-width="7"/>
+  <circle cx="589" cy="469" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="686" cy="469" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="595" cy="462" r="6" fill="#fff" stroke="none"/>
+  <circle cx="692" cy="462" r="6" fill="#fff" stroke="none"/>
+  <path d="M609.5 508 Q633.5 533 657.5 508"/>
+</g>
+</svg>

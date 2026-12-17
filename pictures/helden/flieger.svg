@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cfeaff">
+<title>Fliegender Held</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="118" cy="112" r="76" fill="#fff" data-c="#ffd93b"/>
+  <!-- Wolken -->
+  <path d="M-30 820 L-30 700 Q-10 640 60 652 Q90 590 170 606 Q250 584 286 648 Q356 640 372 704 Q420 730 400 820 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M440 820 Q424 744 484 728 Q500 664 572 680 Q624 624 700 660 Q776 640 830 704 L830 820 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Umhang -->
+  <path d="M540 372 Q420 220 150 222 Q204 272 172 314 Q226 338 204 392 Q290 372 340 392 Q420 404 470 446 Z" fill="#fff" data-c="#6c7bff"/>
+  <!-- hinteres Bein -->
+  <ellipse cx="196" cy="438" rx="114" ry="46" transform="rotate(12 196 438)" fill="#fff" data-c="#f2762e"/>
+  <ellipse cx="96" cy="418" rx="58" ry="46" transform="rotate(12 96 418)" fill="#fff" data-c="#1d9a8a"/>
+  <!-- vorderes Bein -->
+  <ellipse cx="198" cy="522" rx="118" ry="46" transform="rotate(-12 198 522)" fill="#fff" data-c="#f2762e"/>
+  <ellipse cx="94" cy="546" rx="60" ry="48" transform="rotate(-12 94 546)" fill="#fff" data-c="#1d9a8a"/>
+  <!-- Körper -->
+  <ellipse cx="372" cy="450" rx="158" ry="84" transform="rotate(-14 372 450)" fill="#fff" data-c="#ff8a3d"/>
+  <!-- Kreis auf der Brust -->
+  <circle cx="384" cy="446" r="52" fill="#fff" data-c="#ffd93b"/>
+  <!-- ausgestreckter Arm -->
+  <path d="M476 414 L706 378 A46 46 0 1 1 712 466 L490 482 Q470 450 476 414 Z" fill="#fff" data-c="#f2762e"/>
+  <path d="M672 384 L676 468" stroke-width="7"/>
+  <!-- Kopf -->
+  <circle cx="588" cy="282" r="136" fill="#fff" data-c="#ffdcb8"/>
+  <!-- Haare im Wind -->
+  <path d="M458 292 L400 264 L450 240 L404 196 L470 198 Q480 132 580 138 Q690 130 724 258 Q690 204 610 200 Q540 200 500 240 Q474 262 458 292 Z" fill="#fff" data-c="#5a3a22"/>
+  <!-- Augenmaske -->
+  <path d="M462 300 Q462 258 506 256 L686 256 Q722 262 722 300 Q716 340 664 340 Q624 340 594 320 Q560 340 516 340 Q462 340 462 300 Z" fill="#fff" data-c="#1d9a8a"/>
+  <!-- Augen (fest) -->
+  <circle cx="536" cy="298" r="32" fill="#fff"/>
+  <circle cx="650" cy="298" r="32" fill="#fff"/>
+  <circle cx="543" cy="301" r="18" fill="#2b2b2b"/>
+  <circle cx="657" cy="301" r="18" fill="#2b2b2b"/>
+  <circle cx="550" cy="294" r="6" fill="#fff" stroke="none"/>
+  <circle cx="664" cy="294" r="6" fill="#fff" stroke="none"/>
+  <!-- Mund -->
+  <path d="M556 364 Q594 398 632 364" stroke-width="8"/>
+</g>
+</svg>

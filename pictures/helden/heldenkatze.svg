@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6e0ff">
+<title>Heldenkatze</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="760" rx="380" ry="42" fill="#fff" data-c="#8bd450"/>
+  <!-- Stern am Himmel -->
+  <polygon points="112,40 134,85 184,93 148,128 157,178 112,154 67,178 76,128 40,93 90,85" fill="#fff" data-c="#ffd93b"/>
+  <!-- Umhang -->
+  <path d="M330 400 Q200 500 140 738 Q270 762 400 744 Q530 762 660 738 Q600 500 470 400 Z" fill="#fff" data-c="#8c6cf0"/>
+  <!-- Schwanz -->
+  <path d="M540 700 Q700 712 726 580 Q740 500 690 456 Q662 436 642 458 Q626 480 648 504 Q680 546 666 600 Q648 650 540 646 Z" fill="#fff" data-c="#f08a2e"/>
+  <path d="M672 546 L720 536 M666 604 L706 626" stroke-width="7"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="596" rx="166" ry="150" fill="#fff" data-c="#ffa64d"/>
+  <!-- Hinterbeine -->
+  <ellipse cx="270" cy="660" rx="72" ry="88" fill="#fff" data-c="#f5953a"/>
+  <ellipse cx="530" cy="660" rx="72" ry="88" fill="#fff" data-c="#f5953a"/>
+  <ellipse cx="250" cy="736" rx="76" ry="34" fill="#fff" data-c="#ffc27a"/>
+  <ellipse cx="550" cy="736" rx="76" ry="34" fill="#fff" data-c="#ffc27a"/>
+  <!-- Vorderbeine -->
+  <rect x="326" y="560" width="72" height="194" rx="36" fill="#fff" data-c="#ffc27a"/>
+  <rect x="402" y="560" width="72" height="194" rx="36" fill="#fff" data-c="#ffc27a"/>
+  <path d="M350 754 v-20 M374 754 v-20 M426 754 v-20 M450 754 v-20" stroke-width="7"/>
+  <!-- Herz auf der Brust -->
+  <path d="M400 560 Q330 520 326 482 Q324 446 358 442 Q386 440 400 468 Q414 440 442 442 Q476 446 474 482 Q470 520 400 560 Z" fill="#fff" data-c="#ff4d6d"/>
+  <!-- Ohren -->
+  <path d="M262 214 Q236 110 262 46 Q330 70 380 140 Z" fill="#fff" data-c="#f08a2e"/>
+  <path d="M538 214 Q564 110 538 46 Q470 70 420 140 Z" fill="#fff" data-c="#f08a2e"/>
+  <path d="M278 160 Q270 116 280 88 Q314 104 336 136" stroke-width="7"/>
+  <path d="M522 160 Q530 116 520 88 Q486 104 464 136" stroke-width="7"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="272" rx="176" ry="154" fill="#fff" data-c="#ffa64d"/>
+  <!-- Streifen -->
+  <path d="M370 128 L374 162 M400 122 L400 164 M430 128 L426 162" stroke-width="7"/>
+  <!-- Augenmaske -->
+  <path d="M244 266 Q246 222 292 220 L508 220 Q554 222 556 266 Q550 314 498 314 Q446 314 400 290 Q354 314 302 314 Q250 314 244 266 Z" fill="#fff" data-c="#2ec4b6"/>
+  <!-- Augen (fest) -->
+  <circle cx="334" cy="266" r="38" fill="#fff"/>
+  <circle cx="466" cy="266" r="38" fill="#fff"/>
+  <circle cx="340" cy="270" r="21" fill="#2b2b2b"/>
+  <circle cx="460" cy="270" r="21" fill="#2b2b2b"/>
+  <circle cx="348" cy="262" r="7" fill="#fff" stroke="none"/>
+  <circle cx="468" cy="262" r="7" fill="#fff" stroke="none"/>
+  <!-- Nase, Mund, Schnurrhaare -->
+  <path d="M384 336 L416 336 L400 354 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M364 368 Q384 388 400 358 Q416 388 436 368" stroke-width="7"/>
+  <path d="M300 344 L238 334 M300 364 L240 376" stroke-width="6"/>
+  <path d="M500 344 L562 334 M500 364 L560 376" stroke-width="6"/>
+</g>
+</svg>

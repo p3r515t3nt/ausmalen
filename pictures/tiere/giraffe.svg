@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff4ff">
+<title>Giraffe</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="800" rx="480" ry="84" fill="#fff" data-c="#8bd450"/>
+  <!-- Schwanz (fest) -->
+  <path d="M136 500 Q92 536 90 596" stroke-width="10"/>
+  <ellipse cx="86" cy="622" rx="21" ry="33" transform="rotate(10 86 622)" fill="#2b2b2b"/>
+  <!-- hintere Beine -->
+  <rect x="238" y="580" width="72" height="188" rx="26" fill="#fff" data-c="#eeb23a"/>
+  <rect x="316" y="580" width="72" height="188" rx="26" fill="#fff" data-c="#eeb23a"/>
+  <rect x="238" y="742" width="72" height="26" rx="12" fill="#2b2b2b"/>
+  <rect x="316" y="742" width="72" height="26" rx="12" fill="#2b2b2b"/>
+  <!-- Hals -->
+  <path d="M456 200 L594 200 C596 340 572 460 500 588 L352 500 C418 420 454 320 456 200 Z" fill="#fff" data-c="#ffd24d"/>
+  <!-- Körper -->
+  <ellipse cx="320" cy="540" rx="204" ry="102" fill="#fff" data-c="#ffd24d"/>
+  <!-- vordere Beine -->
+  <rect x="158" y="584" width="76" height="192" rx="28" fill="#fff" data-c="#ffd24d"/>
+  <rect x="394" y="584" width="76" height="192" rx="28" fill="#fff" data-c="#ffd24d"/>
+  <rect x="158" y="748" width="76" height="28" rx="13" fill="#2b2b2b"/>
+  <rect x="394" y="748" width="76" height="28" rx="13" fill="#2b2b2b"/>
+  <!-- Flecken auf dem Körper -->
+  <ellipse cx="212" cy="512" rx="52" ry="45" transform="rotate(-18 212 512)" fill="#fff" data-c="#c9772c"/>
+  <ellipse cx="318" cy="566" rx="52" ry="45" transform="rotate(12 318 566)" fill="#fff" data-c="#c9772c"/>
+  <ellipse cx="420" cy="514" rx="53" ry="46" transform="rotate(-10 420 514)" fill="#fff" data-c="#c9772c"/>
+  <!-- Flecken am Hals -->
+  <ellipse cx="538" cy="346" rx="45" ry="51" fill="#fff" data-c="#c9772c"/>
+  <ellipse cx="482" cy="432" rx="45" ry="51" transform="rotate(20 482 432)" fill="#fff" data-c="#c9772c"/>
+  <!-- Ohren -->
+  <ellipse cx="402" cy="164" rx="76" ry="48" transform="rotate(-18 402 164)" fill="#fff" data-c="#ffd24d"/>
+  <ellipse cx="658" cy="164" rx="76" ry="48" transform="rotate(18 658 164)" fill="#fff" data-c="#ffd24d"/>
+  <!-- Hörnchen (fest) -->
+  <path d="M494 104 L484 58 M566 104 L576 58" stroke-width="13"/>
+  <circle cx="482" cy="48" r="15" fill="#2b2b2b"/>
+  <circle cx="578" cy="48" r="15" fill="#2b2b2b"/>
+  <!-- Kopf -->
+  <ellipse cx="530" cy="180" rx="112" ry="96" fill="#fff" data-c="#ffd24d"/>
+  <!-- Schnauze -->
+  <ellipse cx="530" cy="232" rx="92" ry="60" fill="#fff" data-c="#ffeab0"/>
+  <!-- Augen -->
+  <circle cx="484" cy="150" r="29" fill="#fff"/>
+  <circle cx="576" cy="150" r="29" fill="#fff"/>
+  <circle cx="489" cy="154" r="16" fill="#2b2b2b"/>
+  <circle cx="571" cy="154" r="16" fill="#2b2b2b"/>
+  <circle cx="495" cy="148" r="6" fill="#fff" stroke="none"/>
+  <circle cx="577" cy="148" r="6" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund -->
+  <path d="M506 214 q5 -8 10 0 M544 214 q5 -8 10 0" stroke-width="7"/>
+  <path d="M492 244 Q530 276 568 244" stroke-width="7"/>
+</g>
+</svg>

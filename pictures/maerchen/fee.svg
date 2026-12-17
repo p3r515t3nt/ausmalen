@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff8d6">
+<title>Fee</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Flügel -->
+  <ellipse cx="215" cy="350" rx="165" ry="115" transform="rotate(28 215 350)" fill="#fff" data-c="#b3e5fc"/>
+  <ellipse cx="585" cy="350" rx="165" ry="115" transform="rotate(-28 585 350)" fill="#fff" data-c="#b3e5fc"/>
+  <ellipse cx="240" cy="530" rx="115" ry="85" transform="rotate(-28 240 530)" fill="#fff" data-c="#d1c4e9"/>
+  <ellipse cx="560" cy="530" rx="115" ry="85" transform="rotate(28 560 530)" fill="#fff" data-c="#d1c4e9"/>
+  <circle cx="146" cy="312" r="32"/>
+  <circle cx="654" cy="322" r="32"/>
+  <circle cx="225" cy="550" r="24"/>
+  <circle cx="575" cy="550" r="24"/>
+  <!-- Zauberstab -->
+  <line x1="578" y1="356" x2="645" y2="190"/>
+  <!-- Dutt -->
+  <circle cx="400" cy="112" r="62" fill="#fff" data-c="#ff8a50"/>
+  <!-- Beine -->
+  <rect x="320" y="540" width="66" height="198" rx="31" transform="rotate(7 353 540)" fill="#fff" data-c="#ffe0bd"/>
+  <rect x="414" y="540" width="66" height="198" rx="31" transform="rotate(-7 447 540)" fill="#fff" data-c="#ffe0bd"/>
+  <path d="M320 700 h66" stroke-width="7" transform="rotate(7 353 540)"/>
+  <path d="M414 700 h66" stroke-width="7" transform="rotate(-7 447 540)"/>
+  <!-- Arme -->
+  <ellipse cx="288" cy="384" rx="88" ry="40" transform="rotate(20 288 384)" fill="#fff" data-c="#ffe0bd"/>
+  <ellipse cx="512" cy="384" rx="88" ry="40" transform="rotate(-20 512 384)" fill="#fff" data-c="#ffe0bd"/>
+  <!-- Kleid -->
+  <path d="M348 365 L452 365 L535 565 Q505 605 468 570 Q432 612 400 572 Q368 612 332 570 Q295 605 265 565 Z" fill="#fff" data-c="#7ed957"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="255" r="125" fill="#fff" data-c="#ffe0bd"/>
+  <!-- Pony -->
+  <path d="M278 250 C270 170 330 128 400 128 C470 128 530 170 522 250 C490 215 440 190 400 190 C360 190 310 215 278 250 Z" fill="#fff" data-c="#ff8a50"/>
+  <!-- Stern -->
+  <polygon points="659,86 672,139 724,154 678,182 680,237 639,201 587,221 608,170 574,127 629,132" fill="#fff" data-c="#ffd54f"/>
+  <!-- Gesicht (fest) -->
+  <ellipse cx="352" cy="282" rx="16" ry="21" fill="#2b2b2b"/>
+  <ellipse cx="448" cy="282" rx="16" ry="21" fill="#2b2b2b"/>
+  <circle cx="357" cy="275" r="6" fill="#fff" stroke="none"/>
+  <circle cx="453" cy="275" r="6" fill="#fff" stroke="none"/>
+  <path d="M376 326 Q400 346 424 326" stroke-width="7"/>
+</g>
+</svg>

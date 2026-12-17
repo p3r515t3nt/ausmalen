@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f2ff">
+<title>Elefant</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="664" cy="118" r="76" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wiese -->
+  <ellipse cx="400" cy="792" rx="480" ry="92" fill="#fff" data-c="#8bd450"/>
+  <!-- Schwanz (fest) -->
+  <path d="M706 392 Q772 426 758 516" stroke-width="10"/>
+  <ellipse cx="756" cy="544" rx="20" ry="32" transform="rotate(-8 756 544)" fill="#2b2b2b"/>
+  <!-- hintere Beine -->
+  <path d="M346 540 L352 716 Q352 748 384 748 L424 748 Q456 748 456 716 L446 540 Z" fill="#fff" data-c="#8fa3b8"/>
+  <path d="M492 540 L482 716 Q482 748 514 748 L554 748 Q586 748 586 716 L592 540 Z" fill="#fff" data-c="#8fa3b8"/>
+  <!-- Körper -->
+  <ellipse cx="484" cy="446" rx="236" ry="200" fill="#fff" data-c="#a9bfd6"/>
+  <!-- vordere Beine -->
+  <path d="M246 566 Q246 520 296 520 Q346 520 346 566 L354 716 Q356 758 316 758 L270 758 Q230 758 232 716 Z" fill="#fff" data-c="#a9bfd6"/>
+  <path d="M590 566 Q590 520 640 520 Q690 520 690 566 L700 716 Q702 758 662 758 L618 758 Q578 758 578 716 Z" fill="#fff" data-c="#a9bfd6"/>
+  <path d="M252 747 q14 -24 28 0 M280 747 q14 -24 28 0 M308 747 q14 -24 28 0" stroke-width="7"/>
+  <path d="M598 747 q14 -24 28 0 M626 747 q14 -24 28 0 M654 747 q14 -24 28 0" stroke-width="7"/>
+  <!-- Kopf mit Rüssel (eine Fläche) -->
+  <path d="M115 361 A160 160 0 1 1 202 465 C206 520 200 580 176 624 Q134 700 62 678 Q20 664 34 626 Q46 594 78 606 Q96 610 104 584 C124 540 106 440 115 361 Z" fill="#fff" data-c="#b7cbe0"/>
+  <path d="M110 524 q24 12 48 4 M116 472 q26 12 54 4" stroke-width="7"/>
+  <!-- Ohr -->
+  <ellipse cx="352" cy="322" rx="100" ry="138" fill="#fff" data-c="#f4b6c2"/>
+  <!-- Auge -->
+  <circle cx="192" cy="286" r="38" fill="#fff"/>
+  <circle cx="186" cy="290" r="21" fill="#2b2b2b"/>
+  <circle cx="194" cy="282" r="7" fill="#fff" stroke="none"/>
+  <!-- Mund und Wange -->
+  <path d="M206 430 Q236 452 264 430" stroke-width="7"/>
+  <path d="M200 354 q16 10 32 0" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f0ff">
+<title>Pferd</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="640" cy="150" r="92" fill="#fff" data-c="#ffd23f"/>
+  <!-- Wiese -->
+  <ellipse cx="400" cy="786" rx="440" ry="84" fill="#fff" data-c="#7ed957"/>
+  <!-- Schweif -->
+  <path d="M664 424 Q778 396 772 540 Q776 660 718 724 Q646 676 678 600 Q692 540 640 500 Z" fill="#fff" data-c="#5d4037"/>
+  <!-- hintere Beine (dunkler) -->
+  <rect x="356" y="560" width="100" height="182" rx="34" fill="#fff" data-c="#b0723a"/>
+  <rect x="514" y="560" width="100" height="182" rx="34" fill="#fff" data-c="#b0723a"/>
+  <path d="M384 702 H452"/>
+  <path d="M518 702 H588"/>
+  <!-- vordere Beine -->
+  <rect x="288" y="560" width="88" height="192" rx="36" fill="#fff" data-c="#c98a4b"/>
+  <rect x="594" y="560" width="88" height="192" rx="36" fill="#fff" data-c="#c98a4b"/>
+  <path d="M292 710 H372"/>
+  <path d="M598 710 H678"/>
+  <!-- Körper mit Hals -->
+  <path d="M274 510 C270 440 278 380 278 300 L308 180 Q398 160 428 290 Q448 380 518 410 Q568 410 600 396 C676 392 704 444 702 516 C700 600 656 640 574 636 Q478 652 388 638 C308 634 274 580 274 510 Z" fill="#fff" data-c="#c98a4b"/>
+  <!-- Mähne -->
+  <path d="M278 96 Q378 70 414 150 Q478 170 484 250 Q544 290 546 372 Q552 440 488 436 Q448 400 418 340 Q378 280 362 220 Q328 170 278 96 Z" fill="#fff" data-c="#5d4037"/>
+  <!-- Ohren -->
+  <path d="M86 214 Q52 104 116 40 Q186 90 204 160 Z" fill="#fff" data-c="#c98a4b"/>
+  <path d="M330 214 Q364 104 300 40 Q230 90 212 160 Z" fill="#fff" data-c="#c98a4b"/>
+  <!-- Kopf -->
+  <ellipse cx="208" cy="258" rx="130" ry="146" fill="#fff" data-c="#c98a4b"/>
+  <!-- Stirnlocke -->
+  <path d="M148 138 Q158 80 214 90 Q270 76 274 134 Q290 186 240 182 Q228 230 190 210 Q144 204 148 138 Z" fill="#fff" data-c="#5d4037"/>
+  <!-- Maul -->
+  <ellipse cx="208" cy="386" rx="116" ry="88" fill="#fff" data-c="#f1d3b0"/>
+  <ellipse cx="168" cy="370" rx="12" ry="17" fill="#2b2b2b"/>
+  <ellipse cx="248" cy="370" rx="12" ry="17" fill="#2b2b2b"/>
+  <path d="M158 420 Q208 458 258 420"/>
+  <!-- Augen -->
+  <circle cx="154" cy="254" r="36" fill="#fff"/>
+  <circle cx="262" cy="254" r="36" fill="#fff"/>
+  <circle cx="161" cy="260" r="20" fill="#2b2b2b"/>
+  <circle cx="255" cy="260" r="20" fill="#2b2b2b"/>
+  <circle cx="168" cy="252" r="8" fill="#fff" stroke="none"/>
+  <circle cx="262" cy="252" r="8" fill="#fff" stroke="none"/>
+</g>
+</svg>

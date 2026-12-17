@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f6d8">
+<title>Ferkel</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Ringelschwanz (feste Linie) -->
+  <path d="M574 600 Q664 604 680 548 Q690 498 650 492 Q614 492 616 526 Q622 556 654 548 Q694 534 710 488"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="584" rx="196" ry="170" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Bauch (feste Linie) -->
+  <path d="M316 640 Q400 712 484 640" stroke-width="7"/>
+  <!-- Füße -->
+  <ellipse cx="282" cy="716" rx="84" ry="48" fill="#fff" data-c="#f7a1bc"/>
+  <ellipse cx="518" cy="716" rx="84" ry="48" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M282 764 V738" stroke-width="7"/>
+  <path d="M518 764 V738" stroke-width="7"/>
+  <!-- Ohren -->
+  <path d="M192 231 Q114 120 165 53 Q282 57 361 145 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M608 231 Q686 120 635 53 Q518 57 439 145 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="292" rx="231" ry="192" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Gesicht -->
+  <ellipse cx="400" cy="339" rx="100" ry="71" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="365" cy="339" rx="15" ry="24" fill="#2b2b2b"/>
+  <ellipse cx="435" cy="339" rx="15" ry="24" fill="#2b2b2b"/>
+  <circle cx="284" cy="241" r="41" fill="#fff"/>
+  <circle cx="289" cy="247" r="23" fill="#2b2b2b"/>
+  <circle cx="297" cy="239" r="8" fill="#fff" stroke="none"/>
+  <circle cx="516" cy="241" r="41" fill="#fff"/>
+  <circle cx="511" cy="247" r="23" fill="#2b2b2b"/>
+  <circle cx="519" cy="239" r="8" fill="#fff" stroke="none"/>
+  <path d="M351 425 Q400 461 449 425"/>
+  <path d="M198 335 Q220 351 241 335" stroke-width="7"/>
+  <path d="M559 335 Q580 351 602 335" stroke-width="7"/>
+</g>
+</svg>

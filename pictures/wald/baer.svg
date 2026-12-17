@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3c4">
+<title>Bär</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="756" rx="392" ry="60" fill="#fff" data-c="#8bd450"/>
+  <!-- Ohren -->
+  <circle cx="225" cy="125" r="70" fill="#fff" data-c="#a5652f"/>
+  <circle cx="575" cy="125" r="70" fill="#fff" data-c="#a5652f"/>
+  <circle cx="225" cy="125" r="34" stroke-width="7"/>
+  <circle cx="575" cy="125" r="34" stroke-width="7"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="565" rx="200" ry="185" fill="#fff" data-c="#b9773f"/>
+  <!-- Füße mit Sohlen -->
+  <circle cx="208" cy="690" r="82" fill="#fff" data-c="#a5652f"/>
+  <circle cx="592" cy="690" r="82" fill="#fff" data-c="#a5652f"/>
+  <circle cx="208" cy="694" r="50" fill="#fff" data-c="#f3d0a0"/>
+  <circle cx="592" cy="694" r="50" fill="#fff" data-c="#f3d0a0"/>
+  <!-- Honigtopf -->
+  <path d="M318 548 L482 548 Q522 630 474 708 L326 708 Q278 630 318 548 Z" fill="#fff" data-c="#5aa9e6"/>
+  <!-- Honig -->
+  <path d="M316 505 L484 505 Q504 505 504 525 L504 548 Q504 566 486 562 Q476 602 452 600 Q432 598 430 566 Q410 560 396 566 Q392 642 362 640 Q336 636 336 566 Q296 570 296 548 L296 525 Q296 505 316 505 Z" fill="#fff" data-c="#ffc93c"/>
+  <!-- Arme -->
+  <ellipse cx="266" cy="548" rx="52" ry="100" transform="rotate(-25 266 548)" fill="#fff" data-c="#a5652f"/>
+  <ellipse cx="534" cy="548" rx="52" ry="100" transform="rotate(25 534 548)" fill="#fff" data-c="#a5652f"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="250" rx="215" ry="180" fill="#fff" data-c="#b9773f"/>
+  <!-- Schnauze -->
+  <ellipse cx="400" cy="318" rx="96" ry="72" fill="#fff" data-c="#f3d0a0"/>
+  <!-- Augen (fest) -->
+  <circle cx="298" cy="226" r="42" fill="#fff"/>
+  <circle cx="502" cy="226" r="42" fill="#fff"/>
+  <circle cx="305" cy="231" r="23" fill="#2b2b2b"/>
+  <circle cx="495" cy="231" r="23" fill="#2b2b2b"/>
+  <circle cx="313" cy="222" r="8" fill="#fff" stroke="none"/>
+  <circle cx="503" cy="222" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="400" cy="284" rx="34" ry="24" fill="#2b2b2b"/>
+  <path d="M400 308 L400 326" stroke-width="7"/>
+  <path d="M362 328 Q382 352 400 326 Q418 352 438 328" stroke-width="7"/>
+</g>
+</svg>

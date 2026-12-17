@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fde7f1">
+<title>Katze</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Kissen -->
+  <ellipse cx="400" cy="734" rx="372" ry="58" fill="#fff" data-c="#b39ddb"/>
+  <!-- Schwanz -->
+  <path d="M500 708 Q724 728 734 560 Q740 436 660 398 Q600 380 580 432 Q576 474 622 472 Q662 482 658 560 Q650 644 500 632 Z" fill="#fff" data-c="#ff8f3a"/>
+  <path d="M664 500 Q700 486 734 500" stroke-width="7"/>
+  <path d="M652 590 Q690 590 722 618" stroke-width="7"/>
+  <path d="M590 450 Q612 420 646 398" stroke-width="7"/>
+  <!-- Körper -->
+  <path d="M236 722 Q186 560 290 440 Q400 380 500 450 Q592 560 562 722 Z" fill="#fff" data-c="#ffa94d"/>
+  <!-- Hinterpfote -->
+  <ellipse cx="506" cy="714" rx="80" ry="42" fill="#fff" data-c="#fff8ee"/>
+  <!-- Vorderbeine -->
+  <rect x="262" y="500" width="82" height="232" rx="36" fill="#fff" data-c="#ffa94d"/>
+  <rect x="344" y="500" width="82" height="232" rx="36" fill="#fff" data-c="#ffa94d"/>
+  <!-- Wollknäuel -->
+  <circle cx="134" cy="676" r="78" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M82 646 Q134 610 190 640" stroke-width="7"/>
+  <path d="M68 690 Q134 650 200 690" stroke-width="7"/>
+  <path d="M96 734 Q140 700 190 722" stroke-width="7"/>
+  <!-- Ohren -->
+  <path d="M176 256 Q144 112 172 66 Q252 98 316 172 Z" fill="#fff" data-c="#ff8f3a"/>
+  <path d="M504 256 Q536 112 508 66 Q428 98 364 172 Z" fill="#fff" data-c="#ff8f3a"/>
+  <!-- Kopf -->
+  <ellipse cx="340" cy="300" rx="196" ry="160" fill="#fff" data-c="#ffa94d"/>
+  <path d="M196 190 Q184 130 192 108 Q232 128 262 162" stroke-width="7"/>
+  <path d="M484 190 Q496 130 488 108 Q448 128 418 162" stroke-width="7"/>
+  <!-- Stirnstreifen -->
+  <path d="M340 150 V196" stroke-width="7"/>
+  <path d="M296 158 L304 198" stroke-width="7"/>
+  <path d="M384 158 L376 198" stroke-width="7"/>
+  <!-- Schnauze -->
+  <ellipse cx="340" cy="366" rx="84" ry="58" fill="#fff" data-c="#fff8ee"/>
+  <path d="M324 340 H356 L340 358 Z" fill="#2b2b2b" stroke-width="7"/>
+  <path d="M340 358 V374" stroke-width="7"/>
+  <path d="M310 376 Q326 394 340 374 Q354 394 370 376" stroke-width="7"/>
+  <!-- Schnurrhaare -->
+  <path d="M250 356 L176 342" stroke-width="6"/>
+  <path d="M250 378 L176 390" stroke-width="6"/>
+  <path d="M430 356 L504 342" stroke-width="6"/>
+  <path d="M430 378 L504 390" stroke-width="6"/>
+  <!-- Augen -->
+  <circle cx="258" cy="284" r="40" fill="#fff"/>
+  <circle cx="422" cy="284" r="40" fill="#fff"/>
+  <ellipse cx="264" cy="288" rx="18" ry="25" fill="#2b2b2b"/>
+  <ellipse cx="416" cy="288" rx="18" ry="25" fill="#2b2b2b"/>
+  <circle cx="271" cy="278" r="8" fill="#fff" stroke="none"/>
+  <circle cx="423" cy="278" r="8" fill="#fff" stroke="none"/>
+</g>
+</svg>

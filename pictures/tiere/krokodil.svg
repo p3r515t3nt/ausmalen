@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e2f6ff">
+<title>Krokodil</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="664" cy="134" r="80" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wolke -->
+  <path d="M246 206 A48 48 0 0 1 308 146 A60 60 0 0 1 418 146 A48 48 0 0 1 480 206 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Zacken auf dem Rücken -->
+  <path d="M150 500 L182 366 L224 458 L266 346 L308 442 L350 336 L392 442 L434 346 L472 454 L350 500 Z" fill="#fff" data-c="#2f9e4f"/>
+  <!-- Schwanz -->
+  <path d="M224 462 C162 468 122 450 112 406 C102 360 110 318 132 264 C84 274 56 316 48 366 C24 500 76 634 204 636 Z" fill="#fff" data-c="#6cc04a"/>
+  <!-- Körper -->
+  <ellipse cx="350" cy="550" rx="240" ry="125" fill="#fff" data-c="#6cc04a"/>
+  <!-- Bauch -->
+  <path d="M122 589 A240 125 0 0 0 578 589 Q350 620 122 589 Z" fill="#fff" data-c="#dcee9a"/>
+  <!-- Beine -->
+  <rect x="178" y="614" width="118" height="160" rx="44" fill="#fff" data-c="#56ad3f"/>
+  <rect x="410" y="614" width="118" height="160" rx="44" fill="#fff" data-c="#56ad3f"/>
+  <!-- Kopf -->
+  <path d="M462 550 C448 446 488 374 550 366 C598 360 632 396 668 418 C712 440 768 434 776 488 C782 550 726 572 674 578 C594 592 500 612 462 550 Z" fill="#fff" data-c="#7ccf55"/>
+  <!-- Zähne und Maul -->
+  <path d="M616 519 L628 543 L640 519 Z" fill="#fff" stroke-width="6"/>
+  <path d="M658 519 L670 543 L682 518 Z" fill="#fff" stroke-width="6"/>
+  <path d="M700 516 L712 540 L724 513 Z" fill="#fff" stroke-width="6"/>
+  <path d="M772 500 Q676 528 584 514 Q562 508 554 482"/>
+  <ellipse cx="746" cy="460" rx="8" ry="6" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M592 460 q16 10 32 0" stroke-width="7"/>
+  <!-- Auge -->
+  <circle cx="550" cy="384" r="38" fill="#fff"/>
+  <circle cx="556" cy="388" r="21" fill="#2b2b2b"/>
+  <circle cx="564" cy="380" r="8" fill="#fff" stroke="none"/>
+  <!-- Wasser -->
+  <path d="M-20 730 Q30 704 80 730 T180 730 T280 730 T380 730 T480 730 T580 730 T680 730 T780 730 T880 730 L880 830 L-20 830 Z" fill="#fff" data-c="#6ec6f1"/>
+</g>
+</svg>

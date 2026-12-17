@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f3e6">
+<title>Papagei</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Schwanzfedern -->
+  <ellipse cx="366" cy="640" rx="48" ry="124" transform="rotate(28 366 640)" fill="#fff" data-c="#2196f3"/>
+  <ellipse cx="526" cy="640" rx="48" ry="124" transform="rotate(-28 526 640)" fill="#fff" data-c="#4caf50"/>
+  <ellipse cx="446" cy="652" rx="48" ry="124" fill="#fff" data-c="#ffd600"/>
+  <!-- Blätter -->
+  <ellipse cx="118" cy="512" rx="78" ry="37" transform="rotate(-35 118 512)" fill="#fff" data-c="#4caf50"/>
+  <ellipse cx="692" cy="520" rx="78" ry="37" transform="rotate(35 692 520)" fill="#fff" data-c="#66bb6a"/>
+  <!-- Ast -->
+  <path d="M-20 566 Q400 544 820 574 L820 632 Q400 604 -20 628 Z" fill="#fff" data-c="#a8703a"/>
+  <!-- Körper -->
+  <ellipse cx="440" cy="396" rx="150" ry="186" transform="rotate(-10 440 396)" fill="#fff" data-c="#e53935"/>
+  <!-- Flügel -->
+  <path d="M455 290 C556 282 618 380 606 552 Q520 524 478 440 Q452 370 455 290 Z" fill="#fff" data-c="#2196f3"/>
+  <path d="M455 290 C520 284 572 320 594 392 Q532 428 470 420 Q452 366 455 290 Z" fill="#fff" data-c="#ffd600"/>
+  <path d="M520 470 q20 16 44 6 M548 512 q16 10 34 2" stroke-width="7"/>
+  <!-- Füße (fest) -->
+  <path d="M408 560 v38 a11 11 0 0 0 22 0 v-38 M432 560 v38 a11 11 0 0 0 22 0 v-38"/>
+  <path d="M480 562 v38 a11 11 0 0 0 22 0 v-38 M504 562 v38 a11 11 0 0 0 22 0 v-38"/>
+  <!-- Schopf (fest) -->
+  <path d="M372 90 q6 -38 36 -46 M396 94 q20 -34 54 -30" stroke-width="8"/>
+  <!-- Kopf -->
+  <circle cx="370" cy="215" r="128" fill="#fff" data-c="#e53935"/>
+  <!-- Unterschnabel (fest) -->
+  <path d="M206 296 Q232 330 266 304 L266 262 Z" fill="#2b2b2b" stroke-width="6"/>
+  <!-- Schnabel -->
+  <path d="M262 148 C180 150 140 230 162 310 Q172 330 190 300 C200 270 236 262 264 264 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- Gesicht -->
+  <ellipse cx="336" cy="214" rx="78" ry="72" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Auge -->
+  <circle cx="322" cy="204" r="31" fill="#fff"/>
+  <circle cx="316" cy="208" r="17" fill="#2b2b2b"/>
+  <circle cx="322" cy="201" r="6" fill="#fff" stroke="none"/>
+</g>
+</svg>

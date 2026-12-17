@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f6e0">
+<title>Panda</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="798" rx="470" ry="84" fill="#fff" data-c="#8bd450"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="590" rx="196" ry="176" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Beine -->
+  <ellipse cx="262" cy="712" rx="94" ry="64" transform="rotate(-14 262 712)" fill="#fff" data-c="#3d4451"/>
+  <ellipse cx="538" cy="712" rx="94" ry="64" transform="rotate(14 538 712)" fill="#fff" data-c="#3d4451"/>
+  <ellipse cx="258" cy="722" rx="42" ry="26" transform="rotate(-14 258 722)" fill="none" stroke-width="7"/>
+  <!-- linker Arm -->
+  <ellipse cx="236" cy="560" rx="56" ry="112" transform="rotate(20 236 560)" fill="#fff" data-c="#3d4451"/>
+  <!-- Bambusblätter -->
+  <ellipse cx="692" cy="256" rx="84" ry="34" transform="rotate(-50 692 256)" fill="#fff" data-c="#4caf50"/>
+  <ellipse cx="702" cy="384" rx="84" ry="34" transform="rotate(25 702 384)" fill="#fff" data-c="#4caf50"/>
+  <!-- Bambus -->
+  <rect x="562" y="300" width="58" height="456" rx="20" transform="rotate(13 591 528)" fill="#fff" data-c="#8bc34a"/>
+  <path d="M562 410 h58 M562 528 h58 M562 646 h58" transform="rotate(13 591 528)" stroke-width="8"/>
+  <!-- rechter Arm -->
+  <ellipse cx="552" cy="548" rx="55" ry="102" transform="rotate(-40 552 548)" fill="#fff" data-c="#3d4451"/>
+  <!-- Ohren -->
+  <circle cx="228" cy="130" r="64" fill="#fff" data-c="#3d4451"/>
+  <circle cx="572" cy="130" r="64" fill="#fff" data-c="#3d4451"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="286" rx="212" ry="180" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Augenflecken -->
+  <ellipse cx="316" cy="276" rx="58" ry="74" transform="rotate(22 316 276)" fill="#fff" data-c="#3d4451"/>
+  <ellipse cx="484" cy="276" rx="58" ry="74" transform="rotate(-22 484 276)" fill="#fff" data-c="#3d4451"/>
+  <!-- Augen -->
+  <circle cx="324" cy="272" r="30" fill="#fff"/>
+  <circle cx="476" cy="272" r="30" fill="#fff"/>
+  <circle cx="329" cy="276" r="16" fill="#2b2b2b"/>
+  <circle cx="471" cy="276" r="16" fill="#2b2b2b"/>
+  <circle cx="335" cy="269" r="6" fill="#fff" stroke="none"/>
+  <circle cx="477" cy="269" r="6" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund -->
+  <path d="M376 346 Q400 336 424 346 Q420 370 400 376 Q380 370 376 346 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M400 378 V394" stroke-width="7"/>
+  <path d="M352 398 Q378 422 400 394 Q422 422 448 398" stroke-width="7"/>
+</g>
+</svg>

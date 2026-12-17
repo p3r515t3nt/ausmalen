@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff0d6">
+<title>Heldenmaske</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sterne -->
+  <polygon points="170,48 199,107 264,117 217,162 228,227 170,196 112,227 123,162 76,117 141,107" fill="#fff" data-c="#ffd93b"/>
+  <polygon points="620,62 645,113 701,121 660,160 670,216 620,190 570,216 580,160 539,121 595,113" fill="#fff" data-c="#ff9f1c"/>
+  <polygon points="180,600 205,651 261,659 220,698 230,754 180,728 130,754 140,698 99,659 155,651" fill="#fff" data-c="#ff8fc7"/>
+  <polygon points="630,609 655,660 711,668 670,707 680,763 630,737 580,763 590,707 549,668 605,660" fill="#fff" data-c="#ffd93b"/>
+  <!-- Maske -->
+  <path d="M400 318 Q470 268 570 268 Q716 272 748 356 Q768 468 692 532 Q620 580 520 552 Q440 528 400 470 Q360 528 280 552 Q180 580 108 532 Q32 468 52 356 Q84 272 230 268 Q330 268 400 318 Z" transform="translate(0 -14)" fill="#fff" data-c="#4a7dff"/>
+  <!-- Augen (fest) -->
+  <path d="M470 414 Q550 334 652 388 Q632 480 540 478 Q482 472 470 414 Z" transform="translate(0 -14)" fill="#fff"/>
+  <path d="M330 414 Q250 334 148 388 Q168 480 260 478 Q318 472 330 414 Z" transform="translate(0 -14)" fill="#fff"/>
+  <circle cx="556" cy="406" r="38" fill="#2b2b2b"/>
+  <circle cx="244" cy="406" r="38" fill="#2b2b2b"/>
+  <circle cx="570" cy="392" r="12" fill="#fff" stroke="none"/>
+  <circle cx="258" cy="392" r="12" fill="#fff" stroke="none"/>
+  <!-- Naht -->
+  <path d="M108 344 Q160 304 240 304 Q330 306 400 352 Q470 306 560 304 Q640 304 692 344" stroke-width="6" stroke-dasharray="4 20" transform="translate(0 -14)"/>
+</g>
+</svg>

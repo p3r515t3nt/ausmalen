@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fdf1cf">
+<title>Igel</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="728" rx="400" ry="74" fill="#fff" data-c="#8bd450"/>
+  <!-- Körper mit Gesicht -->
+  <path d="M56 492 C110 436 200 372 330 350 L520 350 L520 660 L240 660 C140 660 66 590 56 492 Z" fill="#fff" data-c="#f6d2a2"/>
+  <!-- Stachelkleid -->
+  <path d="M245 422 L214 370 L273 352 L261 293 L323 295 L330 235 L389 255 L415 201 L464 239 L507 195 L541 246 L596 218 L612 276 L673 267 L669 327 L730 337 L706 392 L761 420 L720 466 L763 509 L709 540 L735 594 L674 606 Q712 660 660 660 L440 660 Q300 560 245 422 Z" fill="#fff" data-c="#9c6b43"/>
+  <!-- Apfel -->
+  <path d="M492 100 C518 28 606 22 650 52 C622 114 548 128 492 100 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M480 122 C520 90 572 120 566 180 C560 240 520 262 480 250 C440 262 400 240 394 180 C388 120 440 90 480 122 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M480 122 Q482 98 492 82"/>
+  <!-- Füße -->
+  <ellipse cx="300" cy="672" rx="66" ry="37" fill="#fff" data-c="#e0a878"/>
+  <ellipse cx="575" cy="672" rx="66" ry="37" fill="#fff" data-c="#e0a878"/>
+  <!-- Ohr (fest) -->
+  <path d="M250 428 C198 420 208 492 272 474" stroke-width="8"/>
+  <!-- Auge (fest) -->
+  <circle cx="160" cy="456" r="37" fill="#fff"/>
+  <circle cx="153" cy="460" r="20" fill="#2b2b2b"/>
+  <circle cx="146" cy="452" r="7" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <circle cx="64" cy="490" r="26" fill="#2b2b2b"/>
+  <path d="M116 566 Q170 600 226 562" stroke-width="8"/>
+</g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f1ff">
+<title>Raupe</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="150" cy="170" r="98" fill="#fff" data-c="#ffd23f"/>
+  <path d="M150 38 L150 16"/>
+  <path d="M56 76 L40 60"/>
+  <path d="M244 76 L260 60"/>
+  <path d="M282 170 L304 170"/>
+  <path d="M244 264 L260 280"/>
+  <path d="M150 302 L150 324"/>
+  <path d="M56 264 L40 280"/>
+  <path d="M28 170 L10 170"/>
+  <!-- Blatt -->
+  <path d="M8 712 C120 612 620 600 792 696 C640 802 150 808 8 712 Z" fill="#fff" data-c="#3fa34d"/>
+  <!-- Körper: ein Kreis nach dem anderen -->
+  <circle cx="98" cy="604" r="76" fill="#fff" data-c="#8bd94a"/>
+  <circle cx="202" cy="548" r="86" fill="#fff" data-c="#ffe066"/>
+  <circle cx="316" cy="596" r="90" fill="#fff" data-c="#8bd94a"/>
+  <circle cx="432" cy="544" r="92" fill="#fff" data-c="#ffe066"/>
+  <circle cx="546" cy="592" r="92" fill="#fff" data-c="#8bd94a"/>
+  <!-- Füße -->
+  <g stroke-width="12">
+    <path d="M70 674 L66 704"/>
+    <path d="M126 674 L130 704"/>
+    <path d="M288 680 L284 710"/>
+    <path d="M344 680 L348 710"/>
+    <path d="M518 678 L514 708"/>
+    <path d="M574 678 L578 708"/>
+  </g>
+  <!-- Fühler -->
+  <path d="M610 322 Q594 250 560 222"/>
+  <path d="M690 322 Q708 250 742 226"/>
+  <circle cx="556" cy="218" r="16" fill="#2b2b2b"/>
+  <circle cx="746" cy="222" r="16" fill="#2b2b2b"/>
+  <!-- Kopf -->
+  <circle cx="650" cy="434" r="128" fill="#fff" data-c="#ff7043"/>
+  <circle cx="604" cy="416" r="36" fill="#fff"/>
+  <circle cx="609" cy="420" r="19" fill="#2b2b2b"/>
+  <circle cx="617" cy="412" r="6" fill="#fff" stroke="none"/>
+  <circle cx="696" cy="416" r="36" fill="#fff"/>
+  <circle cx="691" cy="420" r="19" fill="#2b2b2b"/>
+  <circle cx="699" cy="412" r="6" fill="#fff" stroke="none"/>
+  <path d="M602 478 Q650 524 698 478"/>
+  <path d="M548 470 q13 10 26 0" stroke-width="7"/>
+  <path d="M726 470 q13 10 26 0" stroke-width="7"/>
+</g>
+</svg>

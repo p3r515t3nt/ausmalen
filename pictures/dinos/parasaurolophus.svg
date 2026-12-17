@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6ff">
+<title>Parasaurolophus</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke -->
+  <path d="M572 290 Q530 290 530 254 Q530 216 574 216 Q586 166 640 166 Q688 166 702 206 Q756 202 760 248 Q762 290 720 290 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="805" rx="470" ry="92" fill="#fff" data-c="#aed581"/>
+  <!-- Blume -->
+  <path d="M120 640 L120 736"/>
+  <path d="M120 728 C70 730 30 700 22 640 C80 640 118 672 120 728 C122 672 160 640 218 640 C210 700 170 730 120 728 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M75 580 A28 28 0 1 1 97.5 541 A28 28 0 1 1 142.5 541 A28 28 0 1 1 165 580 A28 28 0 1 1 142.5 619 A28 28 0 1 1 97.5 619 A28 28 0 1 1 75 580 Z" fill="#fff" data-c="#ef5350"/>
+  <circle cx="120" cy="580" r="48" fill="#fff" data-c="#ffd54f"/>
+  <!-- Schwanz -->
+  <path d="M600 400 C690 400 760 470 785 560 C790 580 772 590 758 578 C710 540 660 550 610 560 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- hintere Beine -->
+  <path d="M286 572 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#e06a98"/>
+  <path d="M498 572 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#e06a98"/>
+  <!-- Hals -->
+  <path d="M330 520 C280 460 250 380 240 290 L350 270 C360 340 400 400 440 430 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- Körper -->
+  <ellipse cx="470" cy="480" rx="200" ry="140" fill="#fff" data-c="#f48fb1"/>
+  <!-- vordere Beine -->
+  <path d="M350 580 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#f48fb1"/>
+  <path d="M562 580 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- Kopfkamm -->
+  <path d="M298 152 C370 100 460 80 550 96 C580 102 580 136 552 142 C470 150 400 180 322 242 Z" fill="#fff" data-c="#7e57c2"/>
+  <!-- Kopf -->
+  <path d="M350 220 C350 150 300 115 240 118 C180 120 130 150 80 185 C40 205 36 250 66 266 C120 296 200 310 270 305 C320 300 350 270 350 220 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- Auge -->
+  <circle cx="256" cy="196" r="44" fill="#fff"/>
+  <circle cx="244" cy="201" r="23" fill="#2b2b2b"/>
+  <circle cx="234" cy="191" r="9" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M62 244 Q110 278 182 270"/>
+  <circle cx="78" cy="212" r="6" fill="#2b2b2b"/>
+  <path d="M286 262 q20 12 40 0" stroke-width="7"/>
+  <!-- Rückenstreifen und Zehen -->
+  <path d="M470 344 q10 30 0 56" stroke-width="7"/>
+  <path d="M540 352 q10 30 0 56" stroke-width="7"/>
+  <path d="M400 356 q10 26 0 50" stroke-width="7"/>
+  <path d="M348 748 v-20" stroke-width="7"/>
+  <path d="M378 748 v-20" stroke-width="7"/>
+  <path d="M560 748 v-20" stroke-width="7"/>
+  <path d="M590 748 v-20" stroke-width="7"/>
+</g>
+</svg>

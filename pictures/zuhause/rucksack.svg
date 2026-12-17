@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e9f7e4">
+<title>Rucksack</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Griff -->
+  <path d="M298 170 Q298 32 400 32 Q502 32 502 170 L450 170 Q450 84 400 84 Q350 84 350 170 Z" fill="#fff" data-c="#5d6d7e"/>
+  <!-- Trinkflasche -->
+  <rect x="100" y="258" width="60" height="40" rx="8" fill="#fff"/>
+  <rect x="82" y="288" width="98" height="200" rx="26" fill="#fff" data-c="#4dd0e1"/>
+  <!-- Seitentaschen -->
+  <rect x="58" y="440" width="180" height="272" rx="50" fill="#fff" data-c="#66bb6a"/>
+  <rect x="562" y="440" width="180" height="272" rx="50" fill="#fff" data-c="#66bb6a"/>
+  <line x1="68" y1="505" x2="176" y2="505" stroke-width="7"/>
+  <line x1="624" y1="505" x2="732" y2="505" stroke-width="7"/>
+  <!-- Rucksack -->
+  <path d="M180 310 Q180 130 400 130 Q620 130 620 310 L620 650 Q620 750 520 750 L280 750 Q180 750 180 650 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Deckel -->
+  <path d="M180 310 Q180 130 400 130 Q620 130 620 310 L620 360 Q400 440 180 360 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M222 338 Q400 402 578 338" stroke-width="6" stroke-dasharray="14 18"/>
+  <!-- Schnalle -->
+  <rect x="350" y="352" width="100" height="108" rx="22" fill="#fff" data-c="#ffd23f"/>
+  <rect x="377" y="408" width="46" height="28" rx="8" stroke-width="7"/>
+  <!-- Vordertasche mit Gesicht -->
+  <rect x="245" y="492" width="310" height="215" rx="55" fill="#fff" data-c="#ffb347"/>
+  <line x1="285" y1="532" x2="515" y2="532" stroke-width="7"/>
+  <circle cx="345" cy="602" r="33" fill="#fff"/>
+  <circle cx="455" cy="602" r="33" fill="#fff"/>
+  <circle cx="351" cy="607" r="17" fill="#2b2b2b"/>
+  <circle cx="449" cy="607" r="17" fill="#2b2b2b"/>
+  <circle cx="358" cy="600" r="6" fill="#fff" stroke="none"/>
+  <circle cx="456" cy="600" r="6" fill="#fff" stroke="none"/>
+  <path d="M368 652 Q400 684 432 652"/>
+</g>
+</svg>

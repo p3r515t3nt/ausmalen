@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f1ff">
+<title>Dino-Held</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="760" rx="392" ry="44" fill="#fff" data-c="#8bd450"/>
+  <!-- Schwanz -->
+  <path d="M500 560 Q620 640 690 560 Q740 520 756 580 Q760 700 600 730 Q520 736 470 700 Z" fill="#fff" data-c="#f28c28"/>
+  <!-- Umhang -->
+  <path d="M440 380 Q600 330 748 244 Q718 320 754 370 Q710 406 736 468 Q640 446 560 486 Q500 506 470 530 Z" fill="#fff" data-c="#8c6cf0"/>
+  <!-- Zacken auf dem Kopf -->
+  <path d="M262 124 L306 34 L372 100 L424 30 L480 112 L548 62 L560 190 Q420 80 262 124 Z" fill="#fff" data-c="#ef5a6f"/>
+  <!-- Füße -->
+  <ellipse cx="300" cy="730" rx="92" ry="42" fill="#fff" data-c="#f28c28"/>
+  <ellipse cx="480" cy="730" rx="92" ry="42" fill="#fff" data-c="#f28c28"/>
+  <path d="M236 756 v-20 M268 764 v-20" stroke-width="7"/>
+  <path d="M512 764 v-20 M544 756 v-20" stroke-width="7"/>
+  <!-- Körper -->
+  <ellipse cx="392" cy="556" rx="160" ry="176" fill="#fff" data-c="#ffb347"/>
+  <!-- Bauch -->
+  <ellipse cx="376" cy="590" rx="100" ry="118" fill="#fff" data-c="#fff3c0"/>
+  <!-- Arme -->
+  <ellipse cx="250" cy="520" rx="66" ry="36" transform="rotate(28 250 520)" fill="#fff" data-c="#f28c28"/>
+  <ellipse cx="520" cy="520" rx="66" ry="36" transform="rotate(-28 520 520)" fill="#fff" data-c="#f28c28"/>
+  <!-- Kopf mit Schnauze -->
+  <path d="M84 334 Q76 250 180 240 Q200 126 350 104 Q530 92 564 250 Q584 404 430 426 L210 430 Q92 424 84 334 Z" fill="#fff" data-c="#ffb347"/>
+  <!-- Augenmaske -->
+  <path d="M236 232 Q238 186 286 184 L486 184 Q534 190 536 236 Q530 284 478 284 Q424 284 386 258 Q348 284 294 284 Q240 282 236 232 Z" fill="#fff" data-c="#1fb5a6"/>
+  <!-- Augen (fest) -->
+  <circle cx="314" cy="232" r="37" fill="#fff"/>
+  <circle cx="458" cy="232" r="37" fill="#fff"/>
+  <circle cx="308" cy="236" r="20" fill="#2b2b2b"/>
+  <circle cx="452" cy="236" r="20" fill="#2b2b2b"/>
+  <circle cx="315" cy="228" r="7" fill="#fff" stroke="none"/>
+  <circle cx="459" cy="228" r="7" fill="#fff" stroke="none"/>
+  <!-- Nasenlöcher, Mund, Zähne -->
+  <circle cx="128" cy="300" r="7" fill="#2b2b2b" stroke="none"/>
+  <circle cx="166" cy="290" r="7" fill="#2b2b2b" stroke="none"/>
+  <path d="M110 364 Q280 420 470 356" stroke-width="8"/>
+  <path d="M200 388 l12 26 l16 -22 Z" fill="#fff" stroke-width="6"/>
+  <path d="M350 392 l16 22 l12 -28 Z" fill="#fff" stroke-width="6"/>
+</g>
+</svg>

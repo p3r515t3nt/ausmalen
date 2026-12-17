@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cfe8fb">
+<title>Schneemann</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Schneeboden -->
+  <path d="M-20 715 Q400 660 820 715 L820 820 L-20 820 Z" fill="#fff" data-c="#e3edf7"/>
+  <!-- Arme (dicke Äste) mit Handschuhen -->
+  <path d="M302 517 L166 416 L134 460 L270 561 Z" fill="#fff" data-c="#8d6e3f"/>
+  <path d="M498 517 L634 416 L666 460 L530 561 Z" fill="#fff" data-c="#8d6e3f"/>
+  <path transform="translate(150 438) rotate(-52) scale(1.2)" d="M-36 0 L-40 -58 C-42 -108 -14 -134 12 -134 C42 -134 58 -104 54 -70 L52 -54 C64 -62 80 -54 78 -39 C76 -24 60 -19 47 -23 L42 0 Z" fill="#fff" data-c="#e53935"/>
+  <path transform="translate(150 438) rotate(-52) scale(1.2)" d="M-37 -24 L46 -24" stroke-width="7.5"/>
+  <path transform="translate(650 438) rotate(52) scale(-1.2 1.2)" d="M-36 0 L-40 -58 C-42 -108 -14 -134 12 -134 C42 -134 58 -104 54 -70 L52 -54 C64 -62 80 -54 78 -39 C76 -24 60 -19 47 -23 L42 0 Z" fill="#fff" data-c="#e53935"/>
+  <path transform="translate(650 438) rotate(52) scale(-1.2 1.2)" d="M-37 -24 L46 -24" stroke-width="7.5"/>
+  <!-- Bauch und Kopf -->
+  <circle cx="400" cy="585" r="185" fill="#fff" data-c="#eaf1f8"/>
+  <circle cx="400" cy="310" r="150" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Schal -->
+  <path d="M452 470 L532 455 Q556 540 552 615 L470 625 Q478 540 452 470 Z" fill="#fff" data-c="#1e88e5"/>
+  <path d="M492 622 L490 598"/>
+  <path d="M520 618 L518 595"/>
+  <path d="M262 400 Q400 475 538 400 L556 452 Q400 540 244 452 Z" fill="#fff" data-c="#42a5f5"/>
+  <path d="M316 440 L308 488"/>
+  <path d="M400 455 L400 506"/>
+  <path d="M484 440 L492 488"/>
+  <!-- Hut -->
+  <g transform="rotate(-8 400 180)">
+    <rect x="305" y="40" width="190" height="140" rx="12" fill="#fff" data-c="#455a64"/>
+    <rect x="305" y="128" width="190" height="48" fill="#fff" data-c="#e53935"/>
+    <rect x="232" y="172" width="336" height="50" rx="22" fill="#fff" data-c="#455a64"/>
+  </g>
+  <!-- Gesicht -->
+  <circle cx="345" cy="270" r="20" fill="#2b2b2b"/>
+  <circle cx="455" cy="270" r="20" fill="#2b2b2b"/>
+  <circle cx="351" cy="263" r="7" fill="#fff" stroke="none"/>
+  <circle cx="461" cy="263" r="7" fill="#fff" stroke="none"/>
+  <path d="M390 286 Q376 331 390 376 L584 342 Z" fill="#fff" data-c="#ff8c1a"/>
+  <circle cx="318" cy="350" r="9" fill="#2b2b2b"/>
+  <circle cx="340" cy="378" r="9" fill="#2b2b2b"/>
+  <circle cx="372" cy="394" r="9" fill="#2b2b2b"/>
+  <circle cx="408" cy="396" r="9" fill="#2b2b2b"/>
+  <circle cx="442" cy="386" r="9" fill="#2b2b2b"/>
+  <!-- Knöpfe -->
+  <circle cx="400" cy="560" r="16" fill="#2b2b2b"/>
+  <circle cx="400" cy="630" r="16" fill="#2b2b2b"/>
+  <circle cx="400" cy="700" r="16" fill="#2b2b2b"/>
+</g>
+</svg>

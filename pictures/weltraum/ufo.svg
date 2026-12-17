@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dce7fb">
+<title>Ufo</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sterne -->
+  <path d="M95.9 66.6 Q100.6 54.8 108.3 64.9 L128.9 91.9 Q132.8 96.9 139.1 97.3 L173 99.3 Q185.7 100.1 178.5 110.5 L159.2 138.5 Q155.6 143.7 157.2 149.8 L165.8 182.7 Q169 195 156.8 191.4 L124.3 181.7 Q118.2 179.8 112.8 183.3 L84.2 201.5 Q73.5 208.4 73.2 195.7 L72.4 161.8 Q72.2 155.4 67.3 151.4 L41.1 129.8 Q31.2 121.8 43.2 117.5 L75.2 106.3 Q81.2 104.1 83.6 98.2 Z" fill="#fff" data-c="#ffeb3b"/>
+  <path d="M700.2 59.1 Q708.2 49.2 712.5 61.2 L723.7 93.2 Q725.9 99.2 731.8 101.6 L763.4 113.9 Q775.2 118.6 765.1 126.3 L738.1 146.9 Q733.1 150.8 732.7 157.1 L730.7 191 Q729.9 203.7 719.5 196.5 L691.5 177.2 Q686.3 173.6 680.2 175.2 L647.3 183.8 Q635 187 638.6 174.8 L648.3 142.3 Q650.2 136.2 646.7 130.8 L628.5 102.2 Q621.6 91.5 634.3 91.2 L668.2 90.4 Q674.6 90.2 678.6 85.3 Z" fill="#fff" data-c="#ffeb3b"/>
+  <!-- Lichtstrahl -->
+  <path d="M326 650 L514 650 L668 830 L164 830 Z" fill="#fff" data-c="#fff59d"/>
+  <g transform="rotate(-6 400 440)">
+  <!-- Unterteil -->
+  <ellipse cx="400" cy="622" rx="196" ry="68" fill="#fff" data-c="#78909c"/>
+  <!-- Glaskuppel -->
+  <circle cx="400" cy="282" r="192" fill="#fff" data-c="#b3e5fc"/>
+  <path d="M236 262 Q244 204 284 160" stroke-width="7"/>
+  <!-- Außerirdischer -->
+  <path d="M356 190 Q346 162 330 146" stroke-width="8"/>
+  <path d="M444 190 Q454 162 470 146" stroke-width="8"/>
+  <circle cx="326" cy="140" r="15" fill="#2b2b2b"/>
+  <circle cx="474" cy="140" r="15" fill="#2b2b2b"/>
+  <ellipse cx="400" cy="296" rx="138" ry="116" fill="#fff" data-c="#8bc34a"/>
+  <circle cx="350" cy="274" r="38" fill="#fff"/>
+  <circle cx="355" cy="277" r="19" fill="#2b2b2b"/>
+  <circle cx="362" cy="269" r="6.5" fill="#fff" stroke="none"/>
+  <circle cx="450" cy="274" r="38" fill="#fff"/>
+  <circle cx="445" cy="277" r="19" fill="#2b2b2b"/>
+  <circle cx="452" cy="269" r="6.5" fill="#fff" stroke="none"/>
+  <path d="M370 330 Q400 358 430 330" stroke-width="8"/>
+  <!-- Oberteil -->
+  <path d="M146 530 Q156 420 270 392 Q400 362 530 392 Q644 420 654 530 Z" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Rand mit Lichtern -->
+  <path d="M45 548 Q45 490 170 482 Q400 462 630 482 Q755 490 755 548 Q755 606 630 614 Q400 636 170 614 Q45 606 45 548 Z" fill="#fff" data-c="#90a4ae"/>
+  <circle cx="186" cy="548" r="50" fill="#fff" data-c="#ff7043"/>
+  <circle cx="400" cy="549" r="50" fill="#fff" data-c="#ffeb3b"/>
+  <circle cx="614" cy="548" r="50" fill="#fff" data-c="#ff7043"/>
+  </g>
+</g>
+</svg>

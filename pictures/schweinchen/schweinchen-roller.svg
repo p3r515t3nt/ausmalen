@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e1f5e4">
+<title>Schweinchen auf dem Roller</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Weg -->
+  <ellipse cx="400" cy="830" rx="520" ry="90" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Fahrtwind (fest) -->
+  <path d="M40 470 H120"/>
+  <path d="M30 540 H96"/>
+  <!-- Roller: Trittbrett und Lenkstange -->
+  <path d="M130 632 H633 L583 405 A24 24 0 0 1 629 395 L693 685 A24 24 0 0 1 647 695 L643 680 H130 A24 24 0 0 1 130 632 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Räder -->
+  <circle cx="150" cy="694" r="58" fill="#fff" data-c="#607d8b"/>
+  <circle cx="670" cy="694" r="58" fill="#fff" data-c="#607d8b"/>
+  <circle cx="150" cy="694" r="20" fill="#fff" stroke-width="7"/>
+  <circle cx="670" cy="694" r="20" fill="#fff" stroke-width="7"/>
+  <!-- Beine -->
+  <path d="M248 510 V588 Q248 630 297 630 Q346 630 346 588 V510 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M354 510 V588 Q354 630 403 630 Q452 630 452 588 V510 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Arm hinten -->
+  <path d="M264 400 Q206 408 176 355 A30 30 0 0 0 124 385 Q174 472 272 460 A30 30 0 0 0 264 400 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Körper -->
+  <path d="M258 384 Q216 470 240 540 Q350 562 460 540 Q484 470 442 384 Z" fill="#fff" data-c="#ffca28"/>
+  <path d="M232 474 Q350 496 468 474" stroke-width="7"/>
+  <!-- Arm zum Lenker -->
+  <path d="M424 461 Q525 482 619 428 A30 30 0 0 0 589 376 Q515 418 436 403 A30 30 0 0 0 424 461 Z" fill="#fff" data-c="#ffc2d1"/>
+  <circle cx="622" cy="386" r="13" fill="#2b2b2b"/>
+  <!-- Ohren (seitlich unter dem Helm) -->
+  <path d="M214 214 Q134 200 104 258 Q114 318 196 326 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M486 214 Q566 200 596 258 Q586 318 504 326 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="350" cy="270" rx="156" ry="129" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Helm -->
+  <path d="M198 232 Q192 92 350 92 Q508 92 502 232 Q350 150 198 232 Z" fill="#fff" data-c="#42a5f5"/>
+  <path d="M310 98 Q300 140 304 180" stroke-width="7"/>
+  <path d="M390 98 Q400 140 396 180" stroke-width="7"/>
+  <!-- Gesicht -->
+  <ellipse cx="350" cy="302" rx="67" ry="48" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="326" cy="302" rx="10" ry="16" fill="#2b2b2b"/>
+  <ellipse cx="374" cy="302" rx="10" ry="16" fill="#2b2b2b"/>
+  <circle cx="272" cy="236" r="28" fill="#fff"/>
+  <circle cx="275" cy="240" r="15" fill="#2b2b2b"/>
+  <circle cx="281" cy="234" r="6" fill="#fff" stroke="none"/>
+  <circle cx="428" cy="236" r="28" fill="#fff"/>
+  <circle cx="425" cy="240" r="15" fill="#2b2b2b"/>
+  <circle cx="430" cy="234" r="6" fill="#fff" stroke="none"/>
+  <path d="M317 360 Q350 384 383 360"/>
+  <path d="M214 299 Q229 310 243 299" stroke-width="6"/>
+  <path d="M457 299 Q471 310 486 299" stroke-width="6"/>
+</g>
+</svg>

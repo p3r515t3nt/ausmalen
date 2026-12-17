@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f1ff">
+<title>Wal</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="735" cy="85" r="80" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wolke -->
+  <path d="M70 128 Q28 128 34 92 Q40 58 84 64 Q100 24 150 36 Q196 26 212 66 Q256 66 254 100 Q252 128 216 128 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Wasserfontäne -->
+  <path d="M440 300 C445 235 430 205 400 185 C360 158 312 176 302 220 C272 175 300 106 370 100 C420 97 455 125 468 155 C481 125 516 97 566 100 C636 106 664 175 634 220 C624 176 576 158 536 185 C506 205 491 235 496 300 Z" fill="#fff" data-c="#81d4fa"/>
+  <!-- Schwanzflosse -->
+  <path d="M235 400 C175 380 152 320 152 282 C204 272 238 222 228 170 C182 170 142 200 124 246 C106 200 70 170 26 170 C16 222 50 272 96 284 C92 360 112 460 192 540 Z" fill="#fff" data-c="#2f6fb5"/>
+  <!-- Körper -->
+  <ellipse cx="430" cy="480" rx="310" ry="200" fill="#fff" data-c="#4a90d9"/>
+  <!-- Bauch -->
+  <path d="M153 570 Q440 530 730 530 A310 200 0 0 1 153 570 Z" fill="#fff" data-c="#e3f2fd"/>
+  <path d="M250 590 Q430 630 640 580" stroke-width="7"/>
+  <!-- Flosse -->
+  <path d="M372 520 Q470 512 486 560 Q450 650 350 650 Q334 580 372 520 Z" fill="#fff" data-c="#2f6fb5"/>
+  <!-- Wellen -->
+  <path d="M-20 690 Q30 640 80 690 Q130 740 180 690 Q230 640 280 690 Q330 740 380 690 Q430 640 480 690 Q530 740 580 690 Q630 640 680 690 Q730 740 780 690 Q805 665 830 690 L830 830 L-20 830 Z" fill="#fff" data-c="#29b6f6"/>
+  <!-- Auge (fest) -->
+  <circle cx="640" cy="408" r="42" fill="#fff"/>
+  <circle cx="648" cy="414" r="21" fill="#2b2b2b"/>
+  <circle cx="656" cy="406" r="8" fill="#fff" stroke="none"/>
+  <!-- Mund und Wange -->
+  <path d="M738 468 Q684 514 610 478"/>
+  <path d="M566 470 q18 12 36 0" stroke-width="7"/>
+</g>
+</svg>

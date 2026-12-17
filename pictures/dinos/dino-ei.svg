@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f2ff">
+<title>Dino-Ei</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Nest hinten -->
+  <ellipse cx="400" cy="600" rx="366" ry="92" fill="#fff" data-c="#8d6e63"/>
+  <!-- Ei -->
+  <path d="M400 60 C560 60 642 300 642 440 C642 592 532 690 400 690 C268 690 158 592 158 440 C158 300 240 60 400 60 Z" fill="#fff" data-c="#fff3c4"/>
+  <!-- grosse Punkte -->
+  <circle cx="318" cy="270" r="60" fill="#fff" data-c="#66bb6a"/>
+  <circle cx="492" cy="212" r="48" fill="#fff" data-c="#ff8a65"/>
+  <circle cx="470" cy="420" r="66" fill="#fff" data-c="#4fc3f7"/>
+  <circle cx="272" cy="470" r="52" fill="#fff" data-c="#ba68c8"/>
+  <!-- Nest vorne -->
+  <path d="M34 600 Q400 716 766 600 Q770 780 400 782 Q30 780 34 600 Z" fill="#fff" data-c="#b98a5a"/>
+  <!-- Zweige (fest) -->
+  <path d="M120 668 L220 706"/>
+  <path d="M250 742 L350 716"/>
+  <path d="M440 738 L548 752"/>
+  <path d="M590 700 L690 668"/>
+  <path d="M360 760 L300 772"/>
+</g>
+</svg>

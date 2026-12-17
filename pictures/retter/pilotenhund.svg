@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#bfe6fb">
+<title>Pilotenhund</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolken -->
+  <path d="M5 520 Q-35 520 -30 480 Q-30 440 15 445 Q35 395 95 410 Q145 385 170 440 Q225 440 220 485 Q220 520 185 520 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M600 145 Q560 145 565 105 Q565 65 610 70 Q630 20 690 35 Q740 10 765 65 Q820 65 815 110 Q815 145 780 145 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Körper -->
+  <path d="M140 810 C140 650 270 585 400 585 C530 585 660 650 660 810 Z" fill="#fff" data-c="#90a4ae"/>
+  <ellipse cx="400" cy="775" rx="115" ry="120" fill="#fff" data-c="#f4f7fb"/>
+  <!-- wehender Schal -->
+  <path d="M545 575 C620 530 690 575 775 505 L792 600 C705 660 640 610 565 655 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Ohren (flattern im Wind) -->
+  <path d="M232 250 C180 185 80 165 38 205 C10 240 55 300 125 312 C165 320 200 322 226 328 Z" fill="#fff" data-c="#607d8b"/>
+  <path d="M568 250 C620 185 720 165 762 205 C790 240 745 300 675 312 C635 320 600 322 574 328 Z" fill="#fff" data-c="#607d8b"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="350" rx="210" ry="180" fill="#fff" data-c="#90a4ae"/>
+  <!-- helle Schnauze -->
+  <ellipse cx="400" cy="465" rx="100" ry="62" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Schal -->
+  <path d="M238 525 Q400 610 562 525 Q600 565 578 615 Q400 700 222 615 Q200 565 238 525 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M300 575 L290 640" stroke-width="7"/>
+  <path d="M400 596 L400 664" stroke-width="7"/>
+  <path d="M500 575 L510 640" stroke-width="7"/>
+  <!-- Fliegerbrille -->
+  <path d="M255 208 L545 208 Q585 208 585 266 Q585 324 545 324 L440 324 Q400 294 360 324 L255 324 Q215 324 215 266 Q215 208 255 208 Z" fill="#fff" data-c="#8d6e63"/>
+  <ellipse cx="308" cy="266" rx="68" ry="42" fill="#fff" data-c="#b3e5fc"/>
+  <ellipse cx="492" cy="266" rx="68" ry="42" fill="#fff" data-c="#b3e5fc"/>
+  <path d="M272 262 L296 244" stroke-width="7"/>
+  <path d="M456 262 L480 244" stroke-width="7"/>
+  <!-- Augen (fest) -->
+  <circle cx="300" cy="374" r="42" fill="#fff"/>
+  <circle cx="500" cy="374" r="42" fill="#fff"/>
+  <circle cx="308" cy="379" r="22" fill="#2b2b2b"/>
+  <circle cx="492" cy="379" r="22" fill="#2b2b2b"/>
+  <circle cx="316" cy="370" r="8" fill="#fff" stroke="none"/>
+  <circle cx="500" cy="370" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="400" cy="430" rx="32" ry="22" fill="#2b2b2b"/>
+  <path d="M400 452 L400 464" stroke-width="7"/>
+  <path d="M362 464 Q381 488 400 464 Q419 488 438 464" stroke-width="7"/>
+  <!-- Zunge (fest) -->
+  <path d="M384 478 L384 498 Q384 518 400 518 Q416 518 416 498 L416 478" fill="#fff" stroke-width="7"/>
+  <path d="M400 486 L400 502" stroke-width="6"/>
+</g>
+</svg>

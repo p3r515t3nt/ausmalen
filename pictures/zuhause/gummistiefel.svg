@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f6e0">
+<title>Gummistiefel</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Pfütze -->
+  <ellipse cx="400" cy="712" rx="378" ry="64" fill="#fff" data-c="#7fc8f8"/>
+  <!-- Hinterer Stiefel -->
+  <g transform="translate(196 -44)">
+    <rect x="66" y="646" width="486" height="78" rx="28" fill="#fff" data-c="#5d6d7e"/>
+    <path d="M84 300 L304 300 L304 462 Q310 524 400 540 Q534 564 534 636 Q534 672 496 672 L124 672 Q84 672 84 632 Z" fill="#fff" data-c="#ffd23f"/>
+    <circle cx="452" cy="606" r="20" stroke-width="7"/>
+    <circle cx="250" cy="396" r="20" stroke-width="7"/>
+    <rect x="62" y="262" width="264" height="84" rx="26" fill="#fff" data-c="#ef5350"/>
+  </g>
+  <!-- Vorderer Stiefel -->
+  <g transform="translate(0 14)">
+    <rect x="66" y="646" width="486" height="78" rx="28" fill="#fff" data-c="#5d6d7e"/>
+    <path d="M84 300 L304 300 L304 462 Q310 524 400 540 Q534 564 534 636 Q534 672 496 672 L124 672 Q84 672 84 632 Z" fill="#fff" data-c="#ffd23f"/>
+    <circle cx="150" cy="420" r="20" stroke-width="7"/>
+    <circle cx="236" cy="500" r="20" stroke-width="7"/>
+    <circle cx="148" cy="590" r="20" stroke-width="7"/>
+    <circle cx="330" cy="606" r="20" stroke-width="7"/>
+    <circle cx="452" cy="606" r="20" stroke-width="7"/>
+    <rect x="62" y="262" width="264" height="84" rx="26" fill="#fff" data-c="#ef5350"/>
+  </g>
+  <!-- Regentropfen -->
+  <path d="M160 70 C169 115 212 138 212 172 A52 52 0 0 1 108 172 C108 138 151 115 160 70 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M400 30 C409 75 452 98 452 132 A52 52 0 0 1 348 132 C348 98 391 75 400 30 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M655 104 C664 149 707 172 707 206 A52 52 0 0 1 603 206 C603 172 646 149 655 104 Z" fill="#fff" data-c="#4fc3f7"/>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Piratenschiff</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="108" cy="112" r="66" fill="#fff" data-c="#ffd54f"/>
+  <circle cx="88" cy="104" r="6" fill="#2b2b2b"/>
+  <circle cx="128" cy="104" r="6" fill="#2b2b2b"/>
+  <path d="M84 130 Q108 152 132 130" stroke-width="7"/>
+  <path d="M194 112 h18"/>
+  <path d="M108 198 v18"/>
+  <path d="M108 26 v-12"/>
+  <path d="M169 173 l14 14"/>
+  <path d="M47 173 l-14 14"/>
+  <path d="M169 51 l14 -14"/>
+  <!-- Wolke -->
+  <path d="M618 205 C574 205 574 150 620 148 C626 100 692 92 710 134 C756 118 790 162 762 205 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Mast -->
+  <line x1="400" y1="45" x2="400" y2="480" stroke-width="12"/>
+  <!-- Flagge -->
+  <path d="M400 40 H574 Q556 88 574 136 H400 Z" fill="#fff" data-c="#607d8b"/>
+  <path d="M448 56 L514 122" stroke-width="8"/>
+  <path d="M514 56 L448 122" stroke-width="8"/>
+  <circle cx="481" cy="86" r="25" fill="#fff"/>
+  <circle cx="472" cy="83" r="4" fill="#2b2b2b" stroke-width="5"/>
+  <circle cx="490" cy="83" r="4" fill="#2b2b2b" stroke-width="5"/>
+  <!-- Segel -->
+  <path d="M285 152 Q400 132 515 152 Q500 200 525 247 Q400 270 275 247 Q300 200 285 152 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M225 282 Q400 260 575 282 Q552 357 590 437 Q400 467 210 437 Q248 357 225 282 Z" fill="#fff" data-c="#fff8e1"/>
+  <!-- Rumpf -->
+  <path d="M55 440 Q400 520 745 440 Q728 630 590 705 L210 705 Q72 630 55 440 Z" fill="#fff" data-c="#a9713c"/>
+  <path d="M55 440 Q400 520 745 440 L737 506 Q400 590 63 506 Z" fill="#fff" data-c="#ffca28"/>
+  <circle cx="270" cy="612" r="26"/>
+  <circle cx="400" cy="626" r="26"/>
+  <circle cx="530" cy="612" r="26"/>
+  <!-- Wellen -->
+  <path d="M-20 820 V685 Q30 650 80 685 Q130 720 180 685 Q230 650 280 685 Q330 720 380 685 Q430 650 480 685 Q530 720 580 685 Q630 650 680 685 Q730 720 780 685 L820 685 V820 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M120 760 q30 -22 60 0" stroke-width="7"/>
+  <path d="M370 768 q30 -22 60 0" stroke-width="7"/>
+  <path d="M620 760 q30 -22 60 0" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f2ff">
+<title>Langhals-Dino</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke -->
+  <path d="M78 196 Q36 196 36 160 Q36 122 80 122 Q92 72 146 72 Q194 72 208 112 Q262 108 266 154 Q268 196 226 196 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="795" rx="470" ry="96" fill="#fff" data-c="#aed581"/>
+  <!-- Schwanz -->
+  <path d="M190 470 C110 480 50 560 30 650 C24 676 44 684 60 670 C110 620 180 620 240 600 Z" fill="#fff" data-c="#ba8fe0"/>
+  <!-- hintere Beine -->
+  <path d="M290 572 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#9a6fc8"/>
+  <path d="M500 572 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#9a6fc8"/>
+  <!-- Hals -->
+  <path d="M300 470 C400 420 456 320 478 160 L576 180 C562 360 524 520 440 610 Z" fill="#fff" data-c="#ba8fe0"/>
+  <!-- Körper -->
+  <ellipse cx="300" cy="520" rx="205" ry="135" fill="#fff" data-c="#ba8fe0"/>
+  <!-- Flecken -->
+  <circle cx="206" cy="470" r="50" fill="#fff" data-c="#f48fb1"/>
+  <circle cx="340" cy="456" r="50" fill="#fff" data-c="#f48fb1"/>
+  <!-- vordere Beine -->
+  <path d="M216 580 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#ba8fe0"/>
+  <path d="M442 580 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#ba8fe0"/>
+  <!-- Blätter -->
+  <path d="M640 190 L712 160"/>
+  <path d="M698 152 C656 98 698 42 762 36 C788 98 756 148 698 152 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M700 162 C760 142 792 206 766 282 C702 274 670 224 700 162 Z" fill="#fff" data-c="#8bc34a"/>
+  <!-- Kopf -->
+  <ellipse cx="540" cy="152" rx="124" ry="90" fill="#fff" data-c="#ba8fe0"/>
+  <!-- Auge -->
+  <circle cx="548" cy="128" r="38" fill="#fff"/>
+  <circle cx="559" cy="133" r="20" fill="#2b2b2b"/>
+  <circle cx="568" cy="124" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M568 200 Q618 212 654 180"/>
+  <circle cx="638" cy="132" r="6" fill="#2b2b2b"/>
+  <path d="M470 180 q20 12 40 0" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M182 748 v-20" stroke-width="7"/>
+  <path d="M212 748 v-20" stroke-width="7"/>
+  <path d="M408 748 v-20" stroke-width="7"/>
+  <path d="M438 748 v-20" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f0ff">
+<title>Schaf</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke am Himmel -->
+  <path d="M510 120 A39 39 0 0 1 565 77 A62 62 0 0 1 675 77 A39 39 0 0 1 730 120 A39 39 0 0 1 675 163 A62 62 0 0 1 565 163 A39 39 0 0 1 510 120 Z" fill="#fff" data-c="#ffffff"/>
+  <!-- Wiese -->
+  <ellipse cx="400" cy="778" rx="440" ry="84" fill="#fff" data-c="#7ed957"/>
+  <!-- hintere Beine (dunkler) -->
+  <rect x="370" y="540" width="102" height="212" rx="32" fill="#fff" data-c="#86746a"/>
+  <rect x="522" y="540" width="96" height="210" rx="32" fill="#fff" data-c="#86746a"/>
+  <!-- vordere Beine -->
+  <rect x="306" y="540" width="84" height="216" rx="34" fill="#fff" data-c="#9e8a7c"/>
+  <rect x="598" y="540" width="84" height="216" rx="34" fill="#fff" data-c="#9e8a7c"/>
+  <!-- Wolle -->
+  <path d="M431 292 A84 84 0 0 1 581 312 A72 72 0 0 1 679 397 A70 70 0 0 1 692 528 A56 56 0 0 1 642 602 A80 80 0 0 1 500 622 A84 84 0 0 1 348 608 A48 48 0 0 1 290 550 A58 58 0 0 1 250 462 A68 68 0 0 1 300 348 A80 80 0 0 1 431 292 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Ohren -->
+  <ellipse cx="120" cy="338" rx="80" ry="46" transform="rotate(-18 120 338)" fill="#fff" data-c="#f2b8a0"/>
+  <ellipse cx="376" cy="338" rx="80" ry="46" transform="rotate(18 376 338)" fill="#fff" data-c="#f2b8a0"/>
+  <!-- Kopf -->
+  <ellipse cx="248" cy="368" rx="110" ry="130" fill="#fff" data-c="#ffe0cc"/>
+  <!-- Wollschopf -->
+  <path d="M166 240 A40 40 0 0 1 223 196 A52 52 0 0 1 314 213 A30 30 0 0 1 314 267 A52 52 0 0 1 223 284 A40 40 0 0 1 166 240 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Augen -->
+  <circle cx="204" cy="356" r="32" fill="#fff"/>
+  <circle cx="292" cy="356" r="32" fill="#fff"/>
+  <circle cx="210" cy="361" r="18" fill="#2b2b2b"/>
+  <circle cx="286" cy="361" r="18" fill="#2b2b2b"/>
+  <circle cx="217" cy="354" r="7" fill="#fff" stroke="none"/>
+  <circle cx="293" cy="354" r="7" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund -->
+  <path d="M230 414 Q248 404 266 414 Q258 432 248 434 Q238 432 230 414 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M248 436 V452" stroke-width="7"/>
+  <path d="M218 448 Q234 466 248 452 Q262 466 278 448" stroke-width="7"/>
+</g>
+</svg>

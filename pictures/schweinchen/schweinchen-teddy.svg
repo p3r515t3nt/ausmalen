@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#ffe9ef">
+<title>Schweinchen mit Teddy</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Teppich -->
+  <ellipse cx="400" cy="728" rx="362" ry="50" fill="#fff" data-c="#b2dfdb"/>
+  <!-- Körper mit Hemd -->
+  <ellipse cx="400" cy="574" rx="196" ry="166" fill="#fff" data-c="#90caf9"/>
+  <!-- Füße (Sohlen nach vorn) -->
+  <ellipse cx="226" cy="712" rx="80" ry="52" fill="#fff" data-c="#f7a1bc"/>
+  <ellipse cx="574" cy="712" rx="80" ry="52" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M226 764 V738" stroke-width="7"/>
+  <path d="M574 764 V738" stroke-width="7"/>
+  <!-- Teddy: Körper -->
+  <ellipse cx="400" cy="648" rx="112" ry="104" fill="#fff" data-c="#c58b52"/>
+  <ellipse cx="400" cy="672" rx="56" ry="50" fill="#fff" stroke-width="7"/>
+  <!-- Teddy: Kopf mit Ohren -->
+  <path d="M318.9 461.4 A38 38 0 1 1 365.5 411.2 A86 86 0 0 1 434.5 411.2 A38 38 0 1 1 481.1 461.4 A86 86 0 1 1 318.9 461.4 Z" fill="#fff" data-c="#c58b52"/>
+  <path d="M332 432 A18 18 0 0 1 344 414" stroke-width="7"/>
+  <path d="M468 432 A18 18 0 0 0 456 414" stroke-width="7"/>
+  <ellipse cx="400" cy="520" rx="40" ry="30" fill="#fff" stroke-width="7"/>
+  <ellipse cx="400" cy="508" rx="14" ry="10" fill="#2b2b2b"/>
+  <path d="M386 530 Q400 542 414 530" stroke-width="6"/>
+  <circle cx="366" cy="472" r="12" fill="#2b2b2b"/>
+  <circle cx="434" cy="472" r="12" fill="#2b2b2b"/>
+  <circle cx="370" cy="468" r="4" fill="#fff" stroke="none"/>
+  <circle cx="438" cy="468" r="4" fill="#fff" stroke="none"/>
+  <!-- Arme drücken den Teddy -->
+  <path d="M226 462 Q182 506 184 568 Q188 652 280 686 A36 36 0 0 0 324 628 Q248 606 246 562 Q244 526 274 500 A33 33 0 0 0 226 462 Z" fill="#fff" data-c="#ffc2d1"/>
+  <path d="M574 462 Q618 506 616 568 Q612 652 520 686 A36 36 0 0 1 476 628 Q552 606 554 562 Q556 526 526 500 A33 33 0 0 1 574 462 Z" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Ohren -->
+  <path d="M230 172 Q166 81 208 27 Q304 30 368 102 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M570 172 Q634 81 592 27 Q496 30 432 102 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="226" rx="196" ry="160" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Gesicht -->
+  <ellipse cx="400" cy="266" rx="84" ry="58" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="371" cy="266" rx="12" ry="19" fill="#2b2b2b"/>
+  <ellipse cx="429" cy="266" rx="12" ry="19" fill="#2b2b2b"/>
+  <circle cx="304" cy="186" r="35" fill="#fff"/>
+  <circle cx="308" cy="191" r="19" fill="#2b2b2b"/>
+  <circle cx="315" cy="185" r="7" fill="#fff" stroke="none"/>
+  <circle cx="496" cy="186" r="35" fill="#fff"/>
+  <circle cx="492" cy="191" r="19" fill="#2b2b2b"/>
+  <circle cx="499" cy="185" r="7" fill="#fff" stroke="none"/>
+  <path d="M356 338 Q400 370 444 338"/>
+  <path d="M232 262 Q250 275 268 262" stroke-width="7"/>
+  <path d="M532 262 Q550 275 568 262" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff5c9">
+<title>Marienkäfer</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Beine -->
+  <g stroke-width="12">
+    <path d="M200 390 L112 350 L84 372"/>
+    <path d="M150 505 L62 505 L42 530"/>
+    <path d="M200 625 L114 668 L102 700"/>
+    <path d="M600 390 L688 350 L716 372"/>
+    <path d="M650 505 L738 505 L758 530"/>
+    <path d="M600 625 L686 668 L698 700"/>
+  </g>
+  <!-- Fühler -->
+  <path d="M340 88 Q320 46 282 40"/>
+  <path d="M460 88 Q480 46 518 40"/>
+  <circle cx="278" cy="40" r="14" fill="#2b2b2b"/>
+  <circle cx="522" cy="40" r="14" fill="#2b2b2b"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="220" rx="188" ry="152" fill="#fff" data-c="#555555"/>
+  <!-- Körper -->
+  <circle cx="400" cy="505" r="262" fill="#fff" data-c="#e53935"/>
+  <path d="M400 243 L400 767"/>
+  <!-- Punkte -->
+  <circle cx="278" cy="412" r="64" fill="#fff" data-c="#444444"/>
+  <circle cx="522" cy="412" r="64" fill="#fff" data-c="#444444"/>
+  <circle cx="284" cy="612" r="64" fill="#fff" data-c="#444444"/>
+  <circle cx="516" cy="612" r="64" fill="#fff" data-c="#444444"/>
+  <!-- Gesicht -->
+  <circle cx="334" cy="146" r="40" fill="#fff"/>
+  <circle cx="340" cy="150" r="21" fill="#2b2b2b"/>
+  <circle cx="348" cy="142" r="7" fill="#fff" stroke="none"/>
+  <circle cx="466" cy="146" r="40" fill="#fff"/>
+  <circle cx="460" cy="150" r="21" fill="#2b2b2b"/>
+  <circle cx="468" cy="142" r="7" fill="#fff" stroke="none"/>
+  <path d="M356 198 Q400 242 444 198 Z" fill="#fff" stroke-width="7"/>
+</g>
+</svg>

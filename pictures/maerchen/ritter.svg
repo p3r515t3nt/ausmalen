@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f4d7">
+<title>Ritter</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Federbusch -->
+  <path d="M370 115 C350 50 410 18 470 30 C535 42 570 90 565 150 C530 110 480 100 430 125 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Schwert -->
+  <path d="M138 400 V165 L168 100 L198 165 V400 Z" fill="#fff" data-c="#cfd8dc"/>
+  <rect x="84" y="384" width="168" height="54" rx="24" fill="#fff" data-c="#ffca28"/>
+  <!-- Beine und Stiefel -->
+  <rect x="305" y="575" width="88" height="150" rx="30" fill="#fff" data-c="#78909c"/>
+  <rect x="407" y="575" width="88" height="150" rx="30" fill="#fff" data-c="#78909c"/>
+  <ellipse cx="338" cy="735" rx="66" ry="36" fill="#fff" data-c="#546e7a"/>
+  <ellipse cx="462" cy="735" rx="66" ry="36" fill="#fff" data-c="#546e7a"/>
+  <!-- Rüstung -->
+  <rect x="285" y="375" width="230" height="235" rx="55" fill="#fff" data-c="#90a4ae"/>
+  <path d="M290 545 h220" stroke-width="7"/>
+  <!-- Arm mit Schwert -->
+  <ellipse cx="250" cy="488" rx="78" ry="42" fill="#fff" data-c="#78909c"/>
+  <circle cx="168" cy="482" r="52" fill="#fff" data-c="#546e7a"/>
+  <!-- Helm -->
+  <circle cx="400" cy="250" r="150" fill="#fff" data-c="#b0bec5"/>
+  <!-- Gesicht -->
+  <rect x="292" y="205" width="216" height="128" rx="58" fill="#fff" data-c="#ffe0bd"/>
+  <ellipse cx="350" cy="262" rx="15" ry="20" fill="#2b2b2b"/>
+  <ellipse cx="450" cy="262" rx="15" ry="20" fill="#2b2b2b"/>
+  <circle cx="355" cy="255" r="6" fill="#fff" stroke="none"/>
+  <circle cx="455" cy="255" r="6" fill="#fff" stroke="none"/>
+  <path d="M376 298 Q400 318 424 298" stroke-width="7"/>
+  <path d="M266 185 Q400 130 534 185" stroke-width="7"/>
+  <path d="M370 354 v24" stroke-width="7"/>
+  <path d="M400 356 v24" stroke-width="7"/>
+  <path d="M430 354 v24" stroke-width="7"/>
+  <!-- Schild -->
+  <path d="M455 395 H695 V520 Q695 650 575 715 Q455 650 455 520 Z" fill="#fff" data-c="#e53935"/>
+  <polygon points="575,458 597,510 653,515 610,551 623,606 575,577 527,606 540,551 497,515 553,510" fill="#fff" data-c="#ffd54f"/>
+</g>
+</svg>

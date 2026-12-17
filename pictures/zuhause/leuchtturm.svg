@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cfe6f7">
+<title>Leuchtturm</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Lichtstrahlen -->
+  <polygon points="400,178 25,55 25,285" fill="#fff" data-c="#fff59d"/>
+  <polygon points="400,178 775,55 775,285" fill="#fff" data-c="#fff59d"/>
+  <!-- Möwen (fest) -->
+  <path d="M95 400 q22 -24 44 0 q22 -24 44 0" stroke-width="7"/>
+  <path d="M610 370 q22 -24 44 0 q22 -24 44 0" stroke-width="7"/>
+  <!-- Meer hinten -->
+  <path d="M-20 685 Q30 648 80 685 Q130 648 180 685 Q230 648 280 685 Q330 648 380 685 Q430 648 480 685 Q530 648 580 685 Q630 648 680 685 Q730 648 780 685 Q805 665 830 685 L830 830 L-20 830 Z" fill="#fff" data-c="#81d4fa"/>
+  <!-- Laterne -->
+  <rect x="330" y="112" width="140" height="125" rx="10" fill="#fff" data-c="#ffd23f"/>
+  <line x1="377" y1="122" x2="377" y2="225" stroke-width="7"/>
+  <line x1="423" y1="122" x2="423" y2="225" stroke-width="7"/>
+  <!-- Dach -->
+  <path d="M298 124 L400 42 L502 124 Z" fill="#fff" data-c="#ef5350"/>
+  <circle cx="400" cy="36" r="12" fill="#2b2b2b"/>
+  <!-- Turm mit Streifen -->
+  <path d="M305 270 L495 270 L513.4 397 L286.6 397 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M286.6 397 L513.4 397 L531.8 524 L268.2 524 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M268.2 524 L531.8 524 L550 650 L250 650 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Tür (fest) -->
+  <path d="M365 612 L365 574 Q365 542 400 542 Q435 542 435 574 L435 612"/>
+  <!-- Galerie -->
+  <rect x="275" y="222" width="250" height="58" rx="16" fill="#fff" data-c="#5d6d7e"/>
+  <!-- Gesicht -->
+  <circle cx="355" cy="448" r="31" fill="#fff"/>
+  <circle cx="445" cy="448" r="31" fill="#fff"/>
+  <circle cx="360" cy="453" r="16" fill="#2b2b2b"/>
+  <circle cx="440" cy="453" r="16" fill="#2b2b2b"/>
+  <circle cx="366" cy="446" r="6" fill="#fff" stroke="none"/>
+  <circle cx="446" cy="446" r="6" fill="#fff" stroke="none"/>
+  <path d="M372 492 Q400 518 428 492"/>
+  <!-- Felsen -->
+  <path d="M165 735 Q185 615 400 605 Q615 615 635 735 Z" fill="#fff" data-c="#b9a58c"/>
+  <!-- Welle vorne -->
+  <path d="M-20 745 Q40 702 100 745 Q160 702 220 745 Q280 702 340 745 Q400 702 460 745 Q520 702 580 745 Q640 702 700 745 Q760 702 820 745 L820 830 L-20 830 Z" fill="#fff" data-c="#29b6f6"/>
+</g>
+</svg>

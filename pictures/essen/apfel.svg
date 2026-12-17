@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3ff">
+<title>Apfel</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Stiel -->
+  <path d="M356 280 Q354 165 378 72 L440 88 Q418 172 416 280 Z" fill="#fff" data-c="#8d5a2b"/>
+  <!-- Blatt -->
+  <path d="M418 200 C440 100 560 48 692 80 C682 182 570 236 418 200 Z" fill="#fff" data-c="#4caf50"/>
+  <path d="M456 188 Q560 150 648 102" stroke-width="7"/>
+  <!-- Apfel -->
+  <path d="M385 255 C320 195 140 195 90 380 C50 560 190 770 315 760 Q385 740 455 760 C580 770 720 560 680 380 C630 195 450 195 385 255 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Glanzlicht -->
+  <path d="M150 420 Q152 322 226 278"/>
+  <!-- Gesicht -->
+  <circle cx="300" cy="455" r="44" fill="#fff"/>
+  <circle cx="470" cy="455" r="44" fill="#fff"/>
+  <circle cx="311" cy="460" r="23" fill="#2b2b2b"/>
+  <circle cx="481" cy="460" r="23" fill="#2b2b2b"/>
+  <circle cx="320" cy="451" r="8" fill="#fff" stroke="none"/>
+  <circle cx="490" cy="451" r="8" fill="#fff" stroke="none"/>
+  <path d="M330 548 Q385 606 440 548"/>
+  <path d="M220 522 q22 14 44 0" stroke-width="7"/>
+  <!-- Wurmloch -->
+  <ellipse cx="590" cy="592" rx="52" ry="32" fill="#2b2b2b"/>
+  <!-- Würmchen -->
+  <path d="M548 592 C544 500 612 468 664 436 L722 494 C690 520 634 532 632 592 Q590 624 548 592 Z" fill="#fff" data-c="#8bc34a"/>
+  <path d="M566 548 Q596 534 632 546" stroke-width="7"/>
+  <circle cx="706" cy="446" r="58" fill="#fff" data-c="#cddc39"/>
+  <circle cx="688" cy="436" r="15" fill="#fff" stroke-width="6"/>
+  <circle cx="728" cy="436" r="15" fill="#fff" stroke-width="6"/>
+  <circle cx="691" cy="438" r="7" fill="#2b2b2b" stroke="none"/>
+  <circle cx="731" cy="438" r="7" fill="#2b2b2b" stroke="none"/>
+  <path d="M692 468 Q708 484 726 468" stroke-width="7"/>
+</g>
+</svg>

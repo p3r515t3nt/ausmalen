@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9ecff">
+<title>Einhorn</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="800" rx="540" ry="130" fill="#fff" data-c="#8bd46a"/>
+  <!-- Schweif -->
+  <path d="M176 452 C120 520 150 610 96 668 C40 650 22 560 48 492 C70 432 130 412 176 452 Z" fill="#fff" data-c="#b388ff"/>
+  <path d="M196 420 C150 372 70 392 52 452 C40 500 62 540 100 556 C150 560 190 520 204 470 Z" fill="#fff" data-c="#ff8fc7"/>
+  <!-- hintere Beine (hinter dem Körper, im Schritt) -->
+  <rect x="286" y="540" width="92" height="194" rx="38" transform="rotate(-12 332 540)" fill="#fff" data-c="#eadcf7"/>
+  <path d="M286 694 h92" transform="rotate(-12 332 540)"/>
+  <rect x="516" y="540" width="92" height="194" rx="38" transform="rotate(-14 562 540)" fill="#fff" data-c="#eadcf7"/>
+  <path d="M516 694 h92" transform="rotate(-14 562 540)"/>
+  <!-- Körper mit den vorderen Beinen -->
+  <path d="M140 484 C134 398 250 356 370 356 C480 356 588 400 588 492 C590 556 562 592 556 650 L562 714 Q562 744 532 744 L482 744 Q452 744 452 714 L456 650 C438 614 400 604 362 604 C324 604 294 614 274 650 L276 714 Q276 744 246 744 L196 744 Q166 744 166 714 L176 652 C176 598 144 560 140 484 Z" fill="#fff" data-c="#fff5fb"/>
+  <path d="M172 700 L275 700"/>
+  <path d="M453 700 L561 700"/>
+  <!-- Ohr -->
+  <path d="M455 245 Q425 100 498 66 Q570 125 566 225 Z" fill="#fff" data-c="#fff5fb"/>
+  <!-- Horn -->
+  <path d="M530 240 L622 24 L676 230 Z" fill="#fff" data-c="#ffd54f"/>
+  <path d="M586 132 L644 124" stroke-width="7"/>
+  <path d="M606 82 L632 78" stroke-width="7"/>
+  <!-- Mähne -->
+  <ellipse cx="395" cy="405" rx="68" ry="62" fill="#fff" data-c="#4fc3f7"/>
+  <ellipse cx="398" cy="305" rx="70" ry="65" fill="#fff" data-c="#b388ff"/>
+  <ellipse cx="447" cy="212" rx="70" ry="62" fill="#fff" data-c="#ff8fc7"/>
+  <!-- Kopf -->
+  <ellipse cx="570" cy="320" rx="160" ry="140" fill="#fff" data-c="#fff5fb"/>
+  <!-- Schnauze -->
+  <ellipse cx="660" cy="382" rx="84" ry="64" fill="#fff" data-c="#ffd0e4"/>
+  <!-- Auge (fest) -->
+  <circle cx="566" cy="290" r="38" fill="#fff"/>
+  <circle cx="572" cy="295" r="23" fill="#2b2b2b"/>
+  <circle cx="581" cy="286" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <circle cx="702" cy="370" r="6" fill="#2b2b2b"/>
+  <path d="M648 406 Q682 430 716 404" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Ausmalen für Kinder 2+</title>
+<meta name="description" content="Ausmalbilder für kleine Kinder: antippen und ausmalen.">
+<meta name="theme-color" content="#ffb703">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Ausmalen">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Muster-Farben (werden von allen Bildern per url(#pat-…) benutzt) -->
+<svg id="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="pat-regenbogen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff4d4d"/><stop offset=".2" stop-color="#ff9f1c"/><stop offset=".4" stop-color="#ffe14d"/>
+      <stop offset=".6" stop-color="#4cd964"/><stop offset=".8" stop-color="#3fa9ff"/><stop offset="1" stop-color="#a65cff"/>
+    </linearGradient>
+    <pattern id="pat-punkte" width="70" height="70" patternUnits="userSpaceOnUse">
+      <rect width="70" height="70" fill="#fff0a8"/><circle cx="18" cy="18" r="12" fill="#ff5d8f"/><circle cx="53" cy="53" r="12" fill="#ff5d8f"/>
+    </pattern>
+    <pattern id="pat-streifen" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="60" height="60" fill="#e8f6ff"/><rect width="30" height="60" fill="#3fa9ff"/>
+    </pattern>
+    <pattern id="pat-sterne" width="90" height="90" patternUnits="userSpaceOnUse">
+      <rect width="90" height="90" fill="#2c3aa8"/>
+      <polygon transform="translate(24 24)" fill="#ffe14d" points="0,-14 3.5,-4.9 13.3,-4.3 5.7,1.9 8.2,11.3 0,6 -8.2,11.3 -5.7,1.9 -13.3,-4.3 -3.5,-4.9"/>
+      <polygon transform="translate(68 66) scale(.8)" fill="#fff6c2" points="0,-14 3.5,-4.9 13.3,-4.3 5.7,1.9 8.2,11.3 0,6 -8.2,11.3 -5.7,1.9 -13.3,-4.3 -3.5,-4.9"/>
+    </pattern>
+    <pattern id="pat-herzen" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="#ffd6e6"/>
+      <path transform="translate(20 22) scale(1.3)" fill="#ff3b7f" d="M0 9 C-16 -2 -10 -14 0 -6 C10 -14 16 -2 0 9 Z"/>
+      <path transform="translate(60 62) scale(1.3)" fill="#ff3b7f" d="M0 9 C-16 -2 -10 -14 0 -6 C10 -14 16 -2 0 9 Z"/>
+    </pattern>
+    <pattern id="pat-konfetti" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="#ffffff"/>
+      <circle cx="16" cy="18" r="9" fill="#ff4d4d"/><circle cx="58" cy="12" r="7" fill="#3fa9ff"/><circle cx="84" cy="40" r="9" fill="#ffd21f"/>
+      <circle cx="34" cy="52" r="8" fill="#4cd964"/><circle cx="68" cy="74" r="9" fill="#a65cff"/><circle cx="14" cy="84" r="7" fill="#ff9f1c"/>
+    </pattern>
+  </defs>
+</svg>
+
+<div id="app">
+
+  <!-- Startseite: Kategorien -->
+  <section id="home" class="screen">
+    <header class="home-head">
+      <h1 class="logo" aria-label="Ausmalen für Kinder 2+">
+        <span class="logo-word"><i>A</i><i>u</i><i>s</i><i>m</i><i>a</i><i>l</i><i>e</i><i>n</i></span>
+        <span class="logo-sub">für Kinder 2+</span>
+      </h1>
+      <button id="btnParent" class="gear" aria-label="Für Eltern (gedrückt halten)">
+        <svg viewBox="0 0 48 48"><path fill="#fff" d="M27.6 4l1.2 5.1c1.3.4 2.5.9 3.6 1.5l4.4-2.8 5.4 5.4-2.8 4.4c.6 1.1 1.1 2.3 1.5 3.6l5.1 1.2v7.6l-5.1 1.2c-.4 1.3-.9 2.5-1.5 3.6l2.8 4.4-5.4 5.4-4.4-2.8c-1.1.6-2.3 1.1-3.6 1.5L27.6 48h-7.6l-1.2-5.1c-1.3-.4-2.5-.9-3.6-1.5l-4.4 2.8-5.4-5.4 2.8-4.4c-.6-1.1-1.1-2.3-1.5-3.6L1.6 29.6V22l5.1-1.2c.4-1.3.9-2.5 1.5-3.6l-2.8-4.4 5.4-5.4 4.4 2.8c1.1-.6 2.3-1.1 3.6-1.5L20 4z" transform="translate(.2 -2)"/><circle cx="24" cy="24" r="8" fill="#5b6b7a"/></svg>
+      </button>
+    </header>
+    <div id="catGrid" class="cat-grid"></div>
+  </section>
+
+  <!-- Bilder einer Kategorie -->
+  <section id="cat" class="screen" hidden>
+    <header class="bar">
+      <button class="btn btn-back" data-act="back" aria-label="Zurück">
+        <svg viewBox="0 0 48 48"><path d="M28 10 L14 24 L28 38" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="bar-title"><span id="catEmoji"></span><span id="catName"></span></div>
+    </header>
+    <div id="picGrid" class="pic-grid"></div>
+  </section>
+
+  <!-- Malen -->
+  <section id="paint" class="screen" hidden>
+    <div id="topbar">
+      <button class="btn btn-back" data-act="back" aria-label="Zurück">
+        <svg viewBox="0 0 48 48"><path d="M28 10 L14 24 L28 38" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div id="picName" class="pic-name"></div>
+      <button class="btn btn-util" id="btnUndo" aria-label="Rückgängig">
+        <svg viewBox="0 0 48 48"><path d="M18 12 L8 21 L18 30" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21 H27 A11 11 0 0 1 27 43 H18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+      </button>
+      <button class="btn btn-util" id="btnClear" aria-label="Neu anfangen">
+        <svg viewBox="0 0 48 48"><path d="M13 16 H35 L33 42 H15 Z" fill="#fff"/><rect x="9" y="10" width="30" height="5" rx="2.5" fill="#fff"/><rect x="19" y="5" width="10" height="5" rx="2" fill="#fff"/><path d="M20 22 V36 M28 22 V36" stroke="#f0554a" stroke-width="3.5" stroke-linecap="round"/></svg>
+      </button>
+      <button class="btn btn-util hold" id="btnSave" aria-label="Bild speichern (gedrückt halten)">
+        <svg viewBox="0 0 48 48"><path d="M6 15 H15 L18 10 H30 L33 15 H42 V39 H6 Z" fill="#fff"/><circle cx="24" cy="27" r="8" fill="#7a8794"/><circle cx="24" cy="27" r="4" fill="#fff"/></svg>
+      </button>
+    </div>
+
+    <div id="stage">
+      <div id="sheet"></div>
+    </div>
+
+    <div id="tools">
+      <button class="tool" data-tool="fill" aria-label="Ausmalen">
+        <svg viewBox="0 0 64 64"><path d="M14 30 L34 10 L54 30 L36 50 Q30 54 24 50 L14 40 Q10 35 14 30 Z" fill="#fff" stroke="#2b2b2b" stroke-width="4" stroke-linejoin="round"/><path d="M17 33 L50 33 L36 48 Q30 52 25 48 L17 40 Z" fill="var(--ink,#e53935)"/><path d="M34 10 Q22 4 20 16 L20 24" fill="none" stroke="#2b2b2b" stroke-width="4" stroke-linecap="round"/><path d="M54 36 Q61 46 54 50 Q47 46 54 36 Z" fill="var(--ink,#e53935)" stroke="#2b2b2b" stroke-width="3" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="tool" data-tool="magic" aria-label="Zauberstab">
+        <svg viewBox="0 0 64 64"><path d="M12 54 L38 28" stroke="#2b2b2b" stroke-width="11" stroke-linecap="round"/><path d="M12 54 L38 28" stroke="#8e5bd9" stroke-width="6" stroke-linecap="round"/><polygon points="44,6 48.5,17 60,18 51,25.5 54,37 44,30.5 34,37 37,25.5 28,18 39.5,17" fill="#ffd21f" stroke="#2b2b2b" stroke-width="3.5" stroke-linejoin="round"/><circle cx="14" cy="14" r="4" fill="#ff5d8f"/><circle cx="56" cy="50" r="4" fill="#3fa9ff"/><circle cx="26" cy="6" r="2.5" fill="#4cd964"/></svg>
+      </button>
+      <button class="tool" data-tool="crayon" aria-label="Stift">
+        <svg viewBox="0 0 64 64"><g transform="rotate(45 32 32)"><rect x="24" y="2" width="16" height="42" rx="4" fill="var(--ink,#e53935)" stroke="#2b2b2b" stroke-width="4"/><rect x="24" y="14" width="16" height="16" fill="#fff" fill-opacity=".55"/><path d="M24 44 L32 62 L40 44 Z" fill="#f6d7a8" stroke="#2b2b2b" stroke-width="4" stroke-linejoin="round"/><path d="M29 55 L32 62 L35 55 Z" fill="var(--ink,#e53935)"/></g></svg>
+      </button>
+      <button class="tool" data-tool="eraser" aria-label="Radierer">
+        <svg viewBox="0 0 64 64"><g transform="rotate(-35 32 32)"><rect x="8" y="20" width="48" height="26" rx="6" fill="#ff9ec4" stroke="#2b2b2b" stroke-width="4"/><path d="M36 20 H50 Q56 20 56 26 V40 Q56 46 50 46 H36 Z" fill="#6ec6ff" stroke="#2b2b2b" stroke-width="4" stroke-linejoin="round"/></g></svg>
+      </button>
+    </div>
+
+    <div id="palette"></div>
+  </section>
+</div>
+
+<!-- Elternbereich -->
+<div id="parent" class="modal" hidden>
+  <div class="modal-card">
+    <h2>Für Eltern</h2>
+    <label class="row"><span>Töne</span><input type="checkbox" id="setSound"></label>
+    <label class="row"><span>Vorlesen (Bildnamen und Farben)</span><input type="checkbox" id="setSpeech"></label>
+    <button class="wide" id="btnInstall" hidden>App auf dem Handy installieren</button>
+    <button class="wide danger hold" id="btnReset">Alle Bilder zurücksetzen (gedrückt halten)</button>
+    <p class="hint">Bild speichern oder teilen: beim Malen die Kamera-Taste gedrückt halten.</p>
+    <p class="hint">Tipp: Mit „App anpinnen“ (Android) bzw. „Geführter Zugriff“ (iPhone) bleibt das Kind in der App.</p>
+    <p class="hint" id="aboutLine"></p>
+    <button class="wide primary" id="btnParentClose">Fertig</button>
+  </div>
+</div>
+
+<canvas id="fx"></canvas>
+<div id="toast" hidden></div>
+
+<script src="pictures.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

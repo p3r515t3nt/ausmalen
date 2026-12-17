@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dcd6ff">
+<title>Heldenrakete</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Planet und Stern -->
+  <circle cx="664" cy="140" r="84" fill="#fff" data-c="#ffc77a"/>
+  <path d="M600 110 q40 26 80 6 M632 186 q36 10 70 -12" stroke-width="7"/>
+  <polygon points="116,46 140,92 190,100 154,136 162,187 116,164 70,187 78,136 42,100 93,92" fill="#fff" data-c="#ffd93b"/>
+  <!-- Feuerstrahl -->
+  <path d="M190 492 Q96 470 26 540 Q96 610 190 588 Z" transform="rotate(-18 400 540)" fill="#fff" data-c="#ffc233"/>
+  <!-- Flossen -->
+  <path d="M176 492 L106 376 Q214 376 296 474 Z" transform="rotate(-18 400 540)" fill="#fff" data-c="#7b5cd6"/>
+  <path d="M176 588 L126 672 Q214 684 296 606 Z" transform="rotate(-18 400 540)" fill="#fff" data-c="#7b5cd6"/>
+  <!-- Raketenrumpf -->
+  <path d="M184 470 L566 470 Q586 540 566 610 L184 610 Q154 540 184 470 Z" transform="rotate(-18 400 540)" fill="#fff" data-c="#5ab8ff"/>
+  <path d="M236 470 Q250 540 236 610" transform="rotate(-18 400 540)" stroke-width="7"/>
+  <!-- Raketenspitze -->
+  <path d="M566 470 Q704 480 744 540 Q704 600 566 610 Q586 540 566 470 Z" transform="rotate(-18 400 540)" fill="#fff" data-c="#e84a8a"/>
+  <!-- Fenster -->
+  <circle cx="512" cy="552" r="48" transform="rotate(-18 400 540)" fill="#fff" data-c="#d6f3ff"/>
+  <!-- Umhang -->
+  <path d="M330 352 Q230 350 112 268 Q142 338 112 382 Q168 396 156 440 Q236 436 304 468 Z" fill="#fff" data-c="#ff9f1c"/>
+  <!-- jubelnder Arm -->
+  <path d="M322 368 L214 262 Q186 242 164 268 Q148 300 174 322 L284 430 Z" fill="#fff" data-c="#37a653"/>
+  <!-- Körper -->
+  <rect x="276" y="336" width="156" height="156" rx="52" transform="rotate(8 354 414)" fill="#fff" data-c="#4fc36a"/>
+  <!-- Bein und Stiefel -->
+  <path d="M322 466 Q340 540 366 600 L438 582 Q420 510 400 448 Z" fill="#fff" data-c="#37a653"/>
+  <ellipse cx="416" cy="608" rx="64" ry="42" transform="rotate(-18 416 608)" fill="#fff" data-c="#ffd23f"/>
+  <!-- Arm am Raketenrumpf -->
+  <path d="M386 374 Q400 362 416 374 L500 412 Q532 430 520 462 Q500 488 466 472 L378 428 Q368 398 386 374 Z" fill="#fff" data-c="#37a653"/>
+  <!-- Kopf -->
+  <circle cx="372" cy="238" r="122" fill="#fff" data-c="#ffdcb8"/>
+  <!-- Haare -->
+  <path d="M250 232 Q240 110 372 110 Q504 110 494 232 Q470 170 420 160 Q380 190 330 160 Q274 172 250 232 Z" fill="#fff" data-c="#6b4226"/>
+  <!-- Augenmaske -->
+  <path d="M252 246 Q254 210 294 208 L450 208 Q490 210 492 246 Q488 286 440 286 Q404 286 372 266 Q340 286 304 286 Q256 286 252 246 Z" fill="#fff" data-c="#7b5cd6"/>
+  <!-- Augen (fest) -->
+  <circle cx="322" cy="246" r="28" fill="#fff"/>
+  <circle cx="422" cy="246" r="28" fill="#fff"/>
+  <circle cx="328" cy="249" r="15" fill="#2b2b2b"/>
+  <circle cx="428" cy="249" r="15" fill="#2b2b2b"/>
+  <circle cx="334" cy="243" r="5" fill="#fff" stroke="none"/>
+  <circle cx="434" cy="243" r="5" fill="#fff" stroke="none"/>
+  <!-- Mund -->
+  <path d="M338 306 Q372 344 406 306 Z" fill="#fff" stroke-width="7"/>
+</g>
+</svg>

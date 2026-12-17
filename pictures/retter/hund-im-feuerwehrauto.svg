@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f2fd">
+<title>Hund im Feuerwehrauto</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Straße -->
+  <rect x="-10" y="700" width="820" height="110" fill="#fff" data-c="#b0bec5"/>
+  <!-- Leiter -->
+  <rect x="30" y="232" width="305" height="64" rx="12" fill="#fff" data-c="#cfd8dc"/>
+  <path d="M82 238 L82 290"/>
+  <path d="M134 238 L134 290"/>
+  <path d="M186 238 L186 290"/>
+  <path d="M238 238 L238 290"/>
+  <path d="M290 238 L290 290"/>
+  <!-- Aufbau -->
+  <rect x="40" y="292" width="320" height="330" rx="36" fill="#fff" data-c="#d32f2f"/>
+  <rect x="40" y="462" width="282" height="64" fill="#fff" data-c="#ffd54f"/>
+  <!-- Blaulicht -->
+  <path d="M465 158 L465 122 Q465 68 518 68 Q571 68 571 122 L571 158 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Fahrerhaus -->
+  <path d="M320 180 Q320 150 350 150 L640 150 Q762 160 768 380 L768 590 Q768 622 738 622 L320 622 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Fenster -->
+  <rect x="360" y="190" width="330" height="272" rx="36" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Türgriff, Lampe, Stoßstange (fest) -->
+  <path d="M640 510 L700 510"/>
+  <circle cx="738" cy="532" r="24" fill="#fff"/>
+  <path d="M708 588 L776 588 Q793 588 793 607 Q793 626 776 626 L708 626 Z" fill="#fff"/>
+  <!-- Räder -->
+  <circle cx="170" cy="640" r="85" fill="#fff" data-c="#455a64"/>
+  <circle cx="170" cy="640" r="48" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="590" cy="640" r="85" fill="#fff" data-c="#455a64"/>
+  <circle cx="590" cy="640" r="48" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Hund: Kopf -->
+  <ellipse cx="525" cy="348" rx="130" ry="110" fill="#fff" data-c="#c98a45"/>
+  <!-- Ohren -->
+  <ellipse cx="402" cy="368" rx="42" ry="88" transform="rotate(14 402 368)" fill="#fff" data-c="#8d5524"/>
+  <ellipse cx="648" cy="368" rx="42" ry="88" transform="rotate(-14 648 368)" fill="#fff" data-c="#8d5524"/>
+  <!-- Helm -->
+  <path d="M395 308 Q388 290 414 284 C416 172 634 172 636 284 Q662 290 655 308 Q660 326 642 322 Q525 296 408 322 Q390 326 395 308 Z" fill="#fff" data-c="#ffd54f"/>
+  <path d="M414 286 Q525 264 636 286" stroke-width="7"/>
+  <!-- Gesicht (fest) -->
+  <circle cx="480" cy="358" r="33" fill="#fff"/>
+  <circle cx="570" cy="358" r="33" fill="#fff"/>
+  <circle cx="486" cy="362" r="18" fill="#2b2b2b"/>
+  <circle cx="564" cy="362" r="18" fill="#2b2b2b"/>
+  <circle cx="492" cy="355" r="6" fill="#fff" stroke="none"/>
+  <circle cx="570" cy="355" r="6" fill="#fff" stroke="none"/>
+  <ellipse cx="525" cy="412" rx="56" ry="36" fill="#fff" stroke-width="7"/>
+  <ellipse cx="525" cy="396" rx="19" ry="13" fill="#2b2b2b"/>
+  <path d="M507 418 Q516 430 525 418 Q534 430 543 418" stroke-width="6"/>
+  <!-- Pfoten auf dem Fensterrand (fest) -->
+  <ellipse cx="462" cy="462" rx="34" ry="20" fill="#fff"/>
+  <ellipse cx="588" cy="462" rx="34" ry="20" fill="#fff"/>
+</g>
+</svg>

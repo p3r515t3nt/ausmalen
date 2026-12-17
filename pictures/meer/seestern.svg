@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#c5ecf7">
+<title>Seestern</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sandboden -->
+  <path d="M-20 610 Q200 570 400 600 Q600 630 820 590 L820 820 L-20 820 Z" fill="#fff" data-c="#ffe0a3"/>
+  <!-- Stein -->
+  <ellipse cx="140" cy="716" rx="98" ry="58" fill="#fff" data-c="#b0bec5"/>
+  <!-- Seestern -->
+  <path d="M321 201 L364 108 Q390 50 416 108 L459 201 Q478 244 525 249 L626 260 Q690 268 643 311 L567 380 Q533 411 542 457 L562 557 Q575 620 520 588 L431 538 Q390 515 349 538 L260 588 Q205 620 218 557 L238 457 Q247 411 213 380 L137 311 Q90 268 154 260 L255 249 Q302 244 321 201 Z" fill="#fff" data-c="#ff8a65"/>
+  <!-- Muschel -->
+  <path d="M668 772 L582 704 Q548 648 598 618 Q632 590 668 612 Q704 590 738 618 Q788 648 754 704 Z" fill="#fff" data-c="#f8a5c8"/>
+  <path d="M668 766 L612 640" stroke-width="7"/>
+  <path d="M668 766 L668 622" stroke-width="7"/>
+  <path d="M668 766 L724 640" stroke-width="7"/>
+  <!-- Punkte auf den Armen (fest) -->
+  <circle cx="390" cy="140" r="13" stroke-width="7"/>
+  <circle cx="390" cy="200" r="13" stroke-width="7"/>
+  <circle cx="590" cy="290" r="13" stroke-width="7"/>
+  <circle cx="190" cy="290" r="13" stroke-width="7"/>
+  <circle cx="518" cy="545" r="13" stroke-width="7"/>
+  <circle cx="262" cy="545" r="13" stroke-width="7"/>
+  <!-- Augen (fest) -->
+  <circle cx="335" cy="345" r="44" fill="#fff"/>
+  <circle cx="445" cy="345" r="44" fill="#fff"/>
+  <circle cx="341" cy="351" r="22" fill="#2b2b2b"/>
+  <circle cx="439" cy="351" r="22" fill="#2b2b2b"/>
+  <circle cx="349" cy="343" r="8" fill="#fff" stroke="none"/>
+  <circle cx="447" cy="343" r="8" fill="#fff" stroke="none"/>
+  <!-- Mund und Wangen -->
+  <path d="M340 425 Q390 475 440 425"/>
+  <path d="M278 408 q18 12 36 0" stroke-width="7"/>
+  <path d="M466 408 q18 12 36 0" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f0fb">
+<title>Mütze</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Schneeflocken (fest) -->
+  <path d="M92 150 L92 210 M66 165 L118 195 M66 195 L118 165" stroke-width="7"/>
+  <path d="M708 150 L708 210 M682 165 L734 195 M682 195 L734 165" stroke-width="7"/>
+  <!-- Bommel -->
+  <path d="M400.0 35.0 A22 22 0 0 1 441.1 48.4 A22 22 0 0 1 466.6 83.4 A22 22 0 0 1 466.6 126.6 A22 22 0 0 1 441.1 161.6 A22 22 0 0 1 400.0 175.0 A22 22 0 0 1 358.9 161.6 A22 22 0 0 1 333.4 126.6 A22 22 0 0 1 333.4 83.4 A22 22 0 0 1 358.9 48.4 A22 22 0 0 1 400.0 35.0 Z" fill="#fff" data-c="#ffd23f"/>
+  <!-- Mütze mit Streifen -->
+  <path d="M140 450 Q140 165 400 165 Q660 165 660 450 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M154.9 330 Q202.2 165 400 165 Q597.8 165 645.1 330 Q400 354 154.9 330 Z" fill="#fff" data-c="#42a5f5"/>
+  <path d="M197.5 245 Q262.3 165 400 165 Q537.7 165 602.5 245 Q400 269 197.5 245 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Krempe -->
+  <rect x="105" y="425" width="590" height="118" rx="40" fill="#fff" data-c="#ffd23f"/>
+  <line x1="180" y1="452" x2="180" y2="516" stroke-width="7"/>
+  <line x1="235" y1="452" x2="235" y2="516" stroke-width="7"/>
+  <line x1="290" y1="452" x2="290" y2="516" stroke-width="7"/>
+  <line x1="345" y1="452" x2="345" y2="516" stroke-width="7"/>
+  <line x1="400" y1="452" x2="400" y2="516" stroke-width="7"/>
+  <line x1="455" y1="452" x2="455" y2="516" stroke-width="7"/>
+  <line x1="510" y1="452" x2="510" y2="516" stroke-width="7"/>
+  <line x1="565" y1="452" x2="565" y2="516" stroke-width="7"/>
+  <line x1="620" y1="452" x2="620" y2="516" stroke-width="7"/>
+  <!-- Handschuhe -->
+  <g transform="translate(0 -12) rotate(-8 240 680)">
+    <path d="M175 712 L175 650 Q175 585 240 585 Q305 585 305 650 Q350 632 358 668 Q362 708 305 712 Z" fill="#fff" data-c="#42a5f5"/>
+    <rect x="160" y="700" width="160" height="64" rx="20" fill="#fff" data-c="#ffd23f"/>
+  </g>
+  <g transform="translate(0 -12) rotate(8 560 680)">
+    <path d="M625 712 L625 650 Q625 585 560 585 Q495 585 495 650 Q450 632 442 668 Q438 708 495 712 Z" fill="#fff" data-c="#42a5f5"/>
+    <rect x="480" y="700" width="160" height="64" rx="20" fill="#fff" data-c="#ffd23f"/>
+  </g>
+</g>
+</svg>

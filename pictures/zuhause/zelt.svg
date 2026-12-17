@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d3dcf8">
+<title>Zelt</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Mond -->
+  <path d="M697.5 67.7 A95 95 0 1 0 732.3 197.5 A80 80 0 0 1 697.5 67.7 Z" fill="#fff" data-c="#fff176"/>
+  <path d="M596 142 q14 12 28 0" stroke-width="7"/>
+  <path d="M600 182 q18 16 36 2" stroke-width="7"/>
+  <!-- Sterne (fest) -->
+  <polygon points="470,67 477.1,85.3 496.6,86.3 481.4,98.7 486.5,117.7 470,107 453.5,117.7 458.6,98.7 443.4,86.3 462.9,85.3" stroke-width="7"/>
+  <polygon points="735,302 742.1,320.3 761.6,321.3 746.4,333.7 751.5,352.7 735,342 718.5,352.7 723.6,333.7 708.4,321.3 727.9,320.3" stroke-width="7"/>
+  <!-- Wiese -->
+  <ellipse cx="400" cy="830" rx="700" ry="190" fill="#fff" data-c="#7ed957"/>
+  <!-- Tanne -->
+  <rect x="86" y="440" width="104" height="240" fill="#fff" data-c="#8d5a3b"/>
+  <path d="M155 35 L228 168 L196 168 L246 305 L214 305 L285 470 L25 470 L96 305 L64 305 L114 168 L82 168 Z" fill="#fff" data-c="#2e9e4f"/>
+  <!-- Zelt -->
+  <line x1="350" y1="150" x2="328" y2="108"/>
+  <line x1="350" y1="150" x2="372" y2="108"/>
+  <path d="M350 150 L70 690 L350 690 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M350 150 L630 690 L350 690 Z" fill="#fff" data-c="#ffd23f"/>
+  <path d="M350 340 L258 690 L442 690 Z" fill="#fff" data-c="#6d4c41"/>
+  <!-- Lagerfeuer -->
+  <path d="M665 440 C690 515 755 550 755 632 C755 690 715 722 665 722 C615 722 575 690 575 632 C575 595 596 578 612 545 C622 572 640 572 643 550 C645 510 652 480 665 440 Z" fill="#fff" data-c="#ff7043"/>
+  <path d="M665 560 C685 600 718 620 718 662 C718 695 695 714 665 714 C635 714 612 695 612 662 C612 620 650 600 665 560 Z" fill="#fff" data-c="#ffd23f"/>
+  <rect x="550" y="695" width="222" height="58" rx="29" fill="#fff" data-c="#8d5a3b"/>
+  <ellipse cx="742" cy="724" rx="14" ry="19" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Bus</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Straße -->
+  <path d="M-20 700 Q400 676 820 700 L820 820 L-20 820 Z" fill="#fff" data-c="#b0bec5"/>
+  <!-- Sonne -->
+  <circle cx="672" cy="100" r="56" fill="#fff" data-c="#ffd54f"/>
+  <line x1="672" y1="28" x2="672" y2="8" transform="rotate(45 672 100)"/>
+  <line x1="672" y1="28" x2="672" y2="8" transform="rotate(90 672 100)"/>
+  <line x1="672" y1="28" x2="672" y2="8" transform="rotate(225 672 100)"/>
+  <line x1="672" y1="28" x2="672" y2="8" transform="rotate(270 672 100)"/>
+  <line x1="672" y1="28" x2="672" y2="8" transform="rotate(315 672 100)"/>
+  <!-- Wolke -->
+  <path d="M130 165 Q90 165 90 130 Q90 95 130 95 Q135 45 190 50 Q230 35 250 80 Q310 75 310 125 Q310 165 270 165 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Karosserie -->
+  <path d="M130 200 L715 200 Q760 200 760 245 L760 600 Q760 645 715 645 L85 645 Q40 645 40 600 L40 305 Q40 200 130 200 Z" fill="#fff" data-c="#ffca28"/>
+  <path d="M45 445 L755 445"/>
+  <!-- Frontscheibe -->
+  <rect x="78" y="252" width="94" height="158" rx="24" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Fenster -->
+  <rect x="196" y="252" width="118" height="140" rx="18" fill="#fff" data-c="#81d4fa"/>
+  <rect x="334" y="252" width="118" height="140" rx="18" fill="#fff" data-c="#81d4fa"/>
+  <rect x="472" y="252" width="118" height="140" rx="18" fill="#fff" data-c="#81d4fa"/>
+  <rect x="610" y="252" width="118" height="140" rx="18" fill="#fff" data-c="#81d4fa"/>
+  <!-- Räder -->
+  <circle cx="200" cy="645" r="80" fill="#fff" data-c="#455a64"/>
+  <circle cx="600" cy="645" r="80" fill="#fff" data-c="#455a64"/>
+  <circle cx="200" cy="645" r="32" fill="#fff"/>
+  <circle cx="600" cy="645" r="32" fill="#fff"/>
+  <!-- Scheinwerfer (fest) -->
+  <ellipse cx="68" cy="520" rx="15" ry="22" fill="#fff"/>
+  <!-- Gesicht -->
+  <circle cx="345" cy="506" r="32" fill="#fff" stroke-width="7"/>
+  <circle cx="455" cy="506" r="32" fill="#fff" stroke-width="7"/>
+  <circle cx="341" cy="509" r="17" fill="#2b2b2b" stroke="none"/>
+  <circle cx="451" cy="509" r="17" fill="#2b2b2b" stroke="none"/>
+  <circle cx="347" cy="502" r="6" fill="#fff" stroke="none"/>
+  <circle cx="457" cy="502" r="6" fill="#fff" stroke="none"/>
+  <path d="M370 556 Q400 588 430 556"/>
+</g>
+</svg>

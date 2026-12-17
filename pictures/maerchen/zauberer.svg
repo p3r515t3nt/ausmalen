@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dbe9ff">
+<title>Zauberer</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Stab mit Kugel -->
+  <rect x="104" y="210" width="56" height="555" rx="26" fill="#fff" data-c="#a9713c"/>
+  <circle cx="132" cy="160" r="64" fill="#fff" data-c="#4dd0e1"/>
+  <path d="M100 150 Q106 128 126 122" stroke-width="7"/>
+  <!-- Robe -->
+  <path d="M330 430 C255 525 205 650 195 742 Q430 778 665 742 C655 650 605 525 530 430 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Ärmel -->
+  <circle cx="134" cy="548" r="54" fill="#fff" data-c="#ffe0bd"/>
+  <circle cx="652" cy="668" r="52" fill="#fff" data-c="#ffe0bd"/>
+  <path d="M350 434 Q250 440 172 482 Q158 548 180 614 Q280 590 368 526 Z" fill="#fff" data-c="#1e88e5"/>
+  <path d="M510 434 Q620 450 674 540 Q692 590 690 626 Q640 644 588 640 Q530 590 495 530 Z" fill="#fff" data-c="#1e88e5"/>
+  <!-- Schuhe -->
+  <path d="M420 752 C420 722 372 712 336 720 C310 726 288 734 258 712 C244 742 262 784 330 784 L392 784 C412 784 420 772 420 752 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M440 752 C440 722 488 712 524 720 C550 726 572 734 602 712 C616 742 598 784 530 784 L468 784 C448 784 440 772 440 752 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Kopf -->
+  <circle cx="430" cy="348" r="125" fill="#fff" data-c="#ffe0bd"/>
+  <!-- Bart -->
+  <path d="M315 378 C285 480 350 605 430 665 C510 605 575 480 545 378 C515 408 470 398 430 413 C390 398 345 408 315 378 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M406 438 Q430 460 454 438" stroke-width="7"/>
+  <!-- Gesicht (fest) -->
+  <circle cx="378" cy="344" r="30" fill="#fff"/>
+  <circle cx="482" cy="344" r="30" fill="#fff"/>
+  <circle cx="383" cy="347" r="16" fill="#2b2b2b"/>
+  <circle cx="389" cy="341" r="6" fill="#fff" stroke="none"/>
+  <circle cx="477" cy="347" r="16" fill="#2b2b2b"/>
+  <circle cx="483" cy="341" r="6" fill="#fff" stroke="none"/>
+  <path d="M410 368 Q430 404 450 368" stroke-width="8"/>
+  <!-- Hut -->
+  <path d="M236 268 C310 190 400 90 472 22 C520 100 580 190 624 268 Z" fill="#fff" data-c="#7e57c2"/>
+  <ellipse cx="430" cy="268" rx="222" ry="38" fill="#fff" data-c="#5e35b1"/>
+  <polygon points="452,88 473,136 525,141 486,175 497,226 452,200 407,226 418,175 379,141 431,136" fill="#fff" data-c="#ffd54f"/>
+</g>
+</svg>

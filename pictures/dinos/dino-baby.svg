@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff0d9">
+<title>Dino-Baby</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="805" rx="470" ry="92" fill="#fff" data-c="#aed581"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="500" rx="150" ry="135" fill="#fff" data-c="#7ed957"/>
+  <!-- Eierschale -->
+  <path d="M168 520 L212 468 L258 524 L306 470 L353 526 L400 472 L447 526 L494 470 L542 524 L588 468 L632 520 C660 640 590 762 400 762 C210 762 140 640 168 520 Z" fill="#fff" data-c="#fff3c4"/>
+  <!-- Punkte auf der Schale -->
+  <circle cx="262" cy="628" r="50" fill="#fff" data-c="#4fc3f7"/>
+  <circle cx="400" cy="676" r="50" fill="#fff" data-c="#ff8a65"/>
+  <circle cx="538" cy="628" r="50" fill="#fff" data-c="#ba68c8"/>
+  <!-- Ärmchen -->
+  <ellipse cx="232" cy="498" rx="78" ry="42" transform="rotate(-28 232 498)" fill="#fff" data-c="#4caf50"/>
+  <ellipse cx="568" cy="498" rx="78" ry="42" transform="rotate(28 568 498)" fill="#fff" data-c="#4caf50"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="290" rx="196" ry="166" fill="#fff" data-c="#7ed957"/>
+  <!-- Schnauze -->
+  <ellipse cx="400" cy="372" rx="112" ry="68" fill="#fff" data-c="#c5f08a"/>
+  <!-- Schalenhut -->
+  <path d="M262 168 C262 28 538 28 538 168 L500 132 L466 170 L432 132 L400 170 L366 132 L332 170 L298 132 Z" transform="rotate(-10 400 110)" fill="#fff" data-c="#fff3c4"/>
+  <!-- Augen -->
+  <circle cx="312" cy="262" r="48" fill="#fff"/>
+  <circle cx="488" cy="262" r="48" fill="#fff"/>
+  <circle cx="320" cy="268" r="26" fill="#2b2b2b"/>
+  <circle cx="480" cy="268" r="26" fill="#2b2b2b"/>
+  <circle cx="330" cy="258" r="9" fill="#fff" stroke="none"/>
+  <circle cx="490" cy="258" r="9" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M352 384 Q400 420 448 384"/>
+  <circle cx="378" cy="344" r="6" fill="#2b2b2b"/>
+  <circle cx="422" cy="344" r="6" fill="#2b2b2b"/>
+  <path d="M224 352 q20 12 40 0" stroke-width="7"/>
+  <path d="M536 352 q20 12 40 0" stroke-width="7"/>
+</g>
+</svg>

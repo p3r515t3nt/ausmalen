@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e8f5e9">
+<title>Muffin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Förmchen -->
+  <polygon points="160,520 256,520 297,765 228,765" fill="#fff" data-c="#4fc3f7"/>
+  <polygon points="256,520 352,520 366,765 297,765" fill="#fff" data-c="#b3e5fc"/>
+  <polygon points="352,520 448,520 434,765 366,765" fill="#fff" data-c="#4fc3f7"/>
+  <polygon points="448,520 544,520 503,765 434,765" fill="#fff" data-c="#b3e5fc"/>
+  <polygon points="544,520 640,520 572,765 503,765" fill="#fff" data-c="#4fc3f7"/>
+  <!-- Teig -->
+  <path d="M132 492 C120 350 680 350 668 492 Q672 545 615 540 Q562 568 508 540 Q454 568 400 540 Q346 568 292 540 Q238 568 185 540 Q128 545 132 492 Z" fill="#fff" data-c="#c68642"/>
+  <!-- Sahne -->
+  <ellipse cx="400" cy="375" rx="225" ry="72" fill="#fff" data-c="#fff3e0"/>
+  <ellipse cx="400" cy="285" rx="170" ry="66" fill="#fff" data-c="#ffd0e0"/>
+  <ellipse cx="400" cy="200" rx="112" ry="58" fill="#fff" data-c="#fff3e0"/>
+  <path d="M285 362 Q300 394 280 424" stroke-width="7"/>
+  <path d="M395 368 Q412 402 392 436" stroke-width="7"/>
+  <path d="M505 362 Q522 394 502 424" stroke-width="7"/>
+  <path d="M330 272 Q344 302 328 334" stroke-width="7"/>
+  <path d="M450 272 Q464 302 448 334" stroke-width="7"/>
+  <path d="M396 172 Q410 204 394 240" stroke-width="7"/>
+  <!-- Kirsche -->
+  <path d="M402 54 Q412 28 440 22"/>
+  <circle cx="400" cy="102" r="52" fill="#fff" data-c="#e53935"/>
+  <path d="M370 96 Q374 76 392 70" stroke-width="7"/>
+  <!-- Gesicht -->
+  <circle cx="330" cy="495" r="30" fill="#fff"/>
+  <circle cx="470" cy="495" r="30" fill="#fff"/>
+  <circle cx="335" cy="499" r="16" fill="#2b2b2b"/>
+  <circle cx="465" cy="499" r="16" fill="#2b2b2b"/>
+  <circle cx="341" cy="493" r="6" fill="#fff" stroke="none"/>
+  <circle cx="471" cy="493" r="6" fill="#fff" stroke="none"/>
+  <path d="M378 520 Q400 542 422 520" stroke-width="8"/>
+</g>
+</svg>

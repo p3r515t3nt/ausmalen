@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f1ff">
+<title>Apfelbaum</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="840" rx="580" ry="140" fill="#fff" data-c="#8bd94a"/>
+  <!-- Stamm -->
+  <path d="M342 480 L458 480 C458 600 474 690 512 756 L288 756 C326 690 342 600 342 480 Z" fill="#fff" data-c="#a0612e"/>
+  <path d="M388 600 Q400 640 392 690" stroke-width="7"/>
+  <!-- Baumkrone -->
+  <path d="M400 82 A118 118 0 0 1 590 134 A100 100 0 0 1 692 265 A92 92 0 0 1 656 415 A110 110 0 0 1 501 513 A121 121 0 0 1 299 513 A110 110 0 0 1 144 415 A92 92 0 0 1 108 265 A100 100 0 0 1 210 134 A118 118 0 0 1 400 82 Z" fill="#fff" data-c="#4caf50"/>
+  <!-- Äpfel -->
+  <circle cx="246" cy="262" r="52" fill="#fff" data-c="#e53935"/>
+  <path d="M246 222 Q250 204 260 196"/>
+  <circle cx="404" cy="168" r="52" fill="#fff" data-c="#e53935"/>
+  <path d="M404 128 Q408 110 418 102"/>
+  <circle cx="552" cy="250" r="52" fill="#fff" data-c="#e53935"/>
+  <path d="M552 210 Q556 192 566 184"/>
+  <circle cx="322" cy="410" r="52" fill="#fff" data-c="#e53935"/>
+  <path d="M322 370 Q326 352 336 344"/>
+  <circle cx="486" cy="400" r="52" fill="#fff" data-c="#e53935"/>
+  <path d="M486 360 Q490 342 500 334"/>
+  <!-- Apfel im Gras -->
+  <circle cx="652" cy="722" r="52" fill="#fff" data-c="#e53935"/>
+  <path d="M652 682 Q656 664 666 656"/>
+</g>
+</svg>

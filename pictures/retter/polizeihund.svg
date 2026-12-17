@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f2fd">
+<title>Polizeihund</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="750" rx="395" ry="62" fill="#fff" data-c="#c5e1a5"/>
+  <!-- Schwanz -->
+  <ellipse cx="170" cy="555" rx="40" ry="88" transform="rotate(-28 170 555)" fill="#fff" data-c="#78909c"/>
+  <!-- Körper -->
+  <path d="M330 420 C230 450 165 550 175 650 C182 728 250 748 350 748 L540 748 C556 700 556 600 550 540 C545 480 535 440 520 420 Z" fill="#fff" data-c="#90a4ae"/>
+  <!-- Hinterbein und Pfote -->
+  <ellipse cx="278" cy="658" rx="112" ry="90" fill="#fff" data-c="#78909c"/>
+  <ellipse cx="322" cy="737" rx="88" ry="31" fill="#fff" data-c="#eceff1"/>
+  <!-- Vorderbeine -->
+  <rect x="505" y="500" width="70" height="250" rx="35" fill="#fff" data-c="#cfd8dc"/>
+  <rect x="424" y="500" width="74" height="250" rx="37" fill="#fff" data-c="#eceff1"/>
+  <!-- Kopf -->
+  <ellipse cx="430" cy="320" rx="178" ry="150" fill="#fff" data-c="#90a4ae"/>
+  <!-- Ohren -->
+  <path d="M290 205 C225 195 195 255 212 330 C222 356 252 350 266 322 C282 290 300 250 290 205 Z" fill="#fff" data-c="#607d8b"/>
+  <path d="M570 205 C635 195 665 255 648 330 C638 356 608 350 594 322 C578 290 560 250 570 205 Z" fill="#fff" data-c="#607d8b"/>
+  <!-- Bart -->
+  <path d="M300 350 C312 322 548 322 560 350 C592 432 545 508 430 508 C315 508 268 432 300 350 Z" fill="#fff" data-c="#eceff1"/>
+  <path d="M380 474 l0 20" stroke-width="7"/>
+  <path d="M430 482 l0 20" stroke-width="7"/>
+  <path d="M480 474 l0 20" stroke-width="7"/>
+  <!-- Mütze -->
+  <path d="M272 180 L226 142 Q210 100 290 84 Q430 58 570 84 Q650 100 634 142 L588 180 Z" fill="#fff" data-c="#3f6fd1"/>
+  <path d="M270 172 L590 172 L586 218 Q430 196 274 218 Z" fill="#fff" data-c="#26418f"/>
+  <path d="M292 212 Q430 190 568 212 Q596 248 562 264 Q430 232 298 264 Q264 248 292 212 Z" fill="#fff" data-c="#455a64"/>
+  <!-- Augen (fest) -->
+  <circle cx="368" cy="302" r="36" fill="#fff"/>
+  <circle cx="492" cy="302" r="36" fill="#fff"/>
+  <circle cx="374" cy="306" r="19" fill="#2b2b2b"/>
+  <circle cx="486" cy="306" r="19" fill="#2b2b2b"/>
+  <circle cx="381" cy="299" r="7" fill="#fff" stroke="none"/>
+  <circle cx="493" cy="299" r="7" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="430" cy="368" rx="28" ry="19" fill="#2b2b2b"/>
+  <path d="M430 387 L430 404" stroke-width="7"/>
+  <path d="M398 404 Q414 424 430 404 Q446 424 462 404" stroke-width="7"/>
+</g>
+</svg>

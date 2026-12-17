@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cdeffd">
+<title>Auto</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <path d="M-20 668 Q400 628 820 668 L820 820 L-20 820 Z" fill="#fff" data-c="#8bc34a"/>
+  <!-- Karosserie -->
+  <path d="M110 612 Q45 612 45 547 L45 480 Q45 400 130 388 L205 378 Q245 138 410 138 Q575 138 615 378 L680 392 Q755 405 755 480 L755 547 Q755 612 690 612 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Fenster -->
+  <path d="M256 372 Q268 205 392 178 L392 372 Z" fill="#fff" data-c="#b3e5fc"/>
+  <path d="M564 372 Q552 205 428 178 L428 372 Z" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Räder -->
+  <circle cx="215" cy="612" r="88" fill="#fff" data-c="#546e7a"/>
+  <circle cx="585" cy="612" r="88" fill="#fff" data-c="#546e7a"/>
+  <!-- Radkappen (fest) -->
+  <circle cx="215" cy="612" r="36" fill="#fff"/>
+  <circle cx="585" cy="612" r="36" fill="#fff"/>
+  <!-- Scheinwerfer (fest) -->
+  <ellipse cx="727" cy="468" rx="16" ry="24" fill="#fff"/>
+  <!-- Gesicht -->
+  <circle cx="348" cy="462" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="462" cy="462" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="352" cy="465" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="466" cy="465" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="358" cy="458" r="6" fill="#fff" stroke="none"/>
+  <circle cx="472" cy="458" r="6" fill="#fff" stroke="none"/>
+  <path d="M376 516 Q405 548 434 516"/>
+</g>
+</svg>

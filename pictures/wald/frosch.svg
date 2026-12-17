@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cdeffd">
+<title>Frosch</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Seerosenblatt -->
+  <ellipse cx="400" cy="672" rx="372" ry="92" fill="#fff" data-c="#3fa34d"/>
+  <!-- Hinterbeine -->
+  <ellipse cx="196" cy="572" rx="118" ry="92" fill="#fff" data-c="#4caf50"/>
+  <ellipse cx="604" cy="572" rx="118" ry="92" fill="#fff" data-c="#4caf50"/>
+  <!-- Körper und Bauch -->
+  <ellipse cx="400" cy="520" rx="200" ry="160" fill="#fff" data-c="#7ed957"/>
+  <ellipse cx="400" cy="566" rx="122" ry="104" fill="#fff" data-c="#fff59d"/>
+  <!-- Füße -->
+  <path d="M128 676 Q112 622 166 628 Q190 592 226 628 Q284 622 270 676 Z" fill="#fff" data-c="#ffb74d"/>
+  <path d="M530 676 Q516 622 574 628 Q610 592 634 628 Q688 622 672 676 Z" fill="#fff" data-c="#ffb74d"/>
+  <!-- Augenhügel (hinter dem Kopf) -->
+  <circle cx="268" cy="196" r="92" fill="#fff" data-c="#7ed957"/>
+  <circle cx="532" cy="196" r="92" fill="#fff" data-c="#7ed957"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="330" rx="256" ry="158" fill="#fff" data-c="#7ed957"/>
+  <!-- Augen (fest, nicht ausmalbar) -->
+  <circle cx="268" cy="200" r="54" fill="#fff"/>
+  <circle cx="532" cy="200" r="54" fill="#fff"/>
+  <circle cx="278" cy="206" r="27" fill="#2b2b2b"/>
+  <circle cx="522" cy="206" r="27" fill="#2b2b2b"/>
+  <circle cx="288" cy="196" r="9" fill="#fff" stroke="none"/>
+  <circle cx="532" cy="196" r="9" fill="#fff" stroke="none"/>
+  <!-- Gesicht (feste Linien) -->
+  <path d="M286 372 Q400 462 514 372"/>
+  <path d="M372 306 q6 -8 12 0"/>
+  <path d="M416 306 q6 -8 12 0"/>
+  <path d="M190 336 q22 14 44 0" stroke-width="7"/>
+  <path d="M566 336 q22 14 44 0" stroke-width="7"/>
+</g>
+</svg>

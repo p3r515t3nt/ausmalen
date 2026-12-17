@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f1ff">
+<title>Pinguin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Flügel -->
+  <ellipse cx="172" cy="470" rx="62" ry="160" transform="rotate(24 172 470)" fill="#fff" data-c="#3d4a63"/>
+  <ellipse cx="628" cy="470" rx="62" ry="160" transform="rotate(-24 628 470)" fill="#fff" data-c="#3d4a63"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="410" rx="240" ry="330" fill="#fff" data-c="#4f5d7a"/>
+  <!-- Gesicht und Bauch -->
+  <path d="M400 222 C350 150 226 178 236 292 C196 400 214 580 282 652 C340 706 460 706 518 652 C586 580 604 400 564 292 C574 178 450 150 400 222 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Füße -->
+  <ellipse cx="296" cy="742" rx="96" ry="40" fill="#fff" data-c="#ff9f1c"/>
+  <ellipse cx="504" cy="742" rx="96" ry="40" fill="#fff" data-c="#ff9f1c"/>
+  <!-- Schnabel -->
+  <path d="M334 352 Q400 318 466 352 Q436 420 400 430 Q364 420 334 352 Z" fill="#fff" data-c="#ffb703"/>
+  <!-- Augen -->
+  <circle cx="316" cy="286" r="38" fill="#fff"/>
+  <circle cx="484" cy="286" r="38" fill="#fff"/>
+  <circle cx="322" cy="290" r="21" fill="#2b2b2b"/>
+  <circle cx="478" cy="290" r="21" fill="#2b2b2b"/>
+  <circle cx="330" cy="282" r="8" fill="#fff" stroke="none"/>
+  <circle cx="486" cy="282" r="8" fill="#fff" stroke="none"/>
+  <!-- Wangen -->
+  <path d="M252 366 q22 14 44 0" stroke-width="7"/>
+  <path d="M504 366 q22 14 44 0" stroke-width="7"/>
+</g>
+</svg>

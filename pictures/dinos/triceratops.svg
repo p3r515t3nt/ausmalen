@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3d6">
+<title>Triceratops</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="795" rx="470" ry="98" fill="#fff" data-c="#aed581"/>
+  <!-- Schwanz -->
+  <path d="M650 400 C736 404 792 470 780 560 C777 582 758 584 746 572 C712 540 680 556 650 566 Z" fill="#fff" data-c="#64b5f6"/>
+  <!-- hintere Beine (rundlich, mit Fuß) -->
+  <path d="M326 572 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#3f8fd6"/>
+  <path d="M542 572 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#3f8fd6"/>
+  <!-- Körper -->
+  <ellipse cx="500" cy="480" rx="222" ry="160" fill="#fff" data-c="#64b5f6"/>
+  <!-- vordere Beine -->
+  <path d="M396 580 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#64b5f6"/>
+  <path d="M616 580 c0 -70 104 -70 104 0 c0 50 -10 80 -8 118 q6 52 -26 52 l-68 0 q-30 0 -30 -28 q0 -24 30 -28 c4 -40 -2 -70 -2 -114 Z" fill="#fff" data-c="#64b5f6"/>
+  <!-- Nackenschild -->
+  <path d="M183.6 245.9 A60 60 0 0 1 247.1 158.4 A60 60 0 0 1 350 125 A60 60 0 0 1 452.9 158.4 A60 60 0 0 1 516.4 245.9 A60 60 0 0 1 516.4 354.1 A60 60 0 0 1 452.9 441.6 A60 60 0 0 1 350 475 A60 60 0 0 1 247.1 441.6 A60 60 0 0 1 183.6 354.1 A60 60 0 0 1 183.6 245.9 Z" fill="#fff" data-c="#ffb74d"/>
+  <!-- hinteres Horn -->
+  <path d="M296 330 C290 262 274 216 250 176 C318 194 368 246 392 360 Z" fill="#fff" data-c="#fff3c4"/>
+  <!-- Kopf -->
+  <path d="M400 420 C400 330 330 285 250 292 C165 300 95 360 58 440 C44 474 56 500 82 512 C140 540 220 556 300 536 C370 518 400 478 400 420 Z" fill="#fff" data-c="#64b5f6"/>
+  <!-- vorderes Horn -->
+  <path d="M210 334 C204 272 190 228 164 190 C232 204 286 246 306 306 Q254 304 210 334 Z" fill="#fff" data-c="#fff3c4"/>
+  <!-- Nasenhorn -->
+  <path d="M76 430 C78 372 68 332 50 292 C116 322 160 354 182 388 Q126 396 76 430 Z" fill="#fff" data-c="#fff3c4"/>
+  <!-- Auge -->
+  <circle cx="264" cy="402" r="42" fill="#fff"/>
+  <circle cx="253" cy="407" r="22" fill="#2b2b2b"/>
+  <circle cx="244" cy="398" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M92 484 Q150 514 220 490"/>
+  <circle cx="92" cy="452" r="6" fill="#2b2b2b"/>
+  <path d="M300 470 q22 12 44 0" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M394 748 v-20" stroke-width="7"/>
+  <path d="M424 748 v-20" stroke-width="7"/>
+  <path d="M614 748 v-20" stroke-width="7"/>
+  <path d="M644 748 v-20" stroke-width="7"/>
+</g>
+</svg>

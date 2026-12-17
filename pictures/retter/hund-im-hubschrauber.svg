@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#c9ecff">
+<title>Hund im Hubschrauber</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolken -->
+  <path d="M40 650 Q0 650 5 610 Q5 570 50 575 Q70 525 130 540 Q180 515 205 570 Q260 570 255 615 Q255 650 220 650 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M600 695 Q560 695 565 655 Q565 615 610 620 Q630 570 690 585 Q740 560 765 615 Q820 615 815 660 Q815 695 780 695 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Heckausleger -->
+  <path d="M260 372 L72 300 Q40 292 42 326 L46 372 L260 486 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- Heckrotor -->
+  <circle cx="62" cy="300" r="52" fill="#fff" data-c="#ef5350"/>
+  <path d="M62 262 L62 338" stroke-width="7"/>
+  <path d="M24 300 L100 300" stroke-width="7"/>
+  <!-- Rotor -->
+  <rect x="428" y="170" width="24" height="56" fill="#2b2b2b"/>
+  <ellipse cx="440" cy="160" rx="330" ry="26" fill="#fff" data-c="#90a4ae"/>
+  <circle cx="440" cy="160" r="15" fill="#2b2b2b"/>
+  <!-- Kufen -->
+  <path d="M340 626 L318 692"/>
+  <path d="M540 626 L562 692"/>
+  <rect x="240" y="688" width="420" height="36" rx="18" fill="#fff" data-c="#78909c"/>
+  <!-- Rumpf -->
+  <ellipse cx="440" cy="430" rx="270" ry="210" fill="#fff" data-c="#ffca28"/>
+  <path d="M185 500 L695 500 A270 210 0 0 1 185 500 Z" fill="#fff" data-c="#26a69a"/>
+  <!-- Fenster -->
+  <ellipse cx="505" cy="372" rx="170" ry="122" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Hund: Kopf -->
+  <ellipse cx="505" cy="386" rx="102" ry="90" fill="#fff" data-c="#bca08a"/>
+  <!-- Schlappohren -->
+  <ellipse cx="410" cy="398" rx="36" ry="74" transform="rotate(14 410 398)" fill="#fff" data-c="#6d4c41"/>
+  <ellipse cx="600" cy="398" rx="36" ry="74" transform="rotate(-14 600 398)" fill="#fff" data-c="#6d4c41"/>
+  <!-- Kopfhörerbügel (fest) -->
+  <path d="M428 330 Q505 262 582 330" stroke-width="8"/>
+  <!-- Gesicht (fest) -->
+  <circle cx="470" cy="376" r="28" fill="#fff"/>
+  <circle cx="540" cy="376" r="28" fill="#fff"/>
+  <circle cx="475" cy="379" r="15" fill="#2b2b2b"/>
+  <circle cx="535" cy="379" r="15" fill="#2b2b2b"/>
+  <circle cx="480" cy="373" r="5" fill="#fff" stroke="none"/>
+  <circle cx="540" cy="373" r="5" fill="#fff" stroke="none"/>
+  <ellipse cx="505" cy="428" rx="46" ry="31" fill="#fff" stroke-width="7"/>
+  <ellipse cx="505" cy="414" rx="16" ry="11" fill="#2b2b2b"/>
+  <path d="M490 434 Q497.500 444 505 434 Q512.500 444 520 434" stroke-width="6"/>
+</g>
+</svg>

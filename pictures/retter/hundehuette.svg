@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f1ff">
+<title>Hundehütte</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="752" rx="398" ry="62" fill="#fff" data-c="#8bd450"/>
+  <!-- Wand -->
+  <rect x="150" y="330" width="500" height="402" rx="20" fill="#fff" data-c="#ffcc80"/>
+  <!-- Dach -->
+  <path d="M370 85 Q400 55 430 85 L715 335 Q740 370 700 372 L100 372 Q60 370 85 335 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Eingang -->
+  <path d="M265 732 L265 540 A135 135 0 0 1 535 540 L535 732 Z" fill="#fff" data-c="#6d4c41"/>
+  <!-- Hund -->
+  <ellipse cx="400" cy="600" rx="140" ry="120" fill="#fff" data-c="#e0a96d"/>
+  <ellipse cx="262" cy="612" rx="42" ry="86" transform="rotate(12 262 612)" fill="#fff" data-c="#a9682c"/>
+  <ellipse cx="538" cy="612" rx="42" ry="86" transform="rotate(-12 538 612)" fill="#fff" data-c="#a9682c"/>
+  <!-- Gesicht (fest) -->
+  <circle cx="348" cy="585" r="34" fill="#fff"/>
+  <circle cx="452" cy="585" r="34" fill="#fff"/>
+  <circle cx="354" cy="589" r="18" fill="#2b2b2b"/>
+  <circle cx="446" cy="589" r="18" fill="#2b2b2b"/>
+  <circle cx="360" cy="582" r="6" fill="#fff" stroke="none"/>
+  <circle cx="452" cy="582" r="6" fill="#fff" stroke="none"/>
+  <ellipse cx="400" cy="640" rx="25" ry="17" fill="#2b2b2b"/>
+  <path d="M400 657 L400 670" stroke-width="7"/>
+  <path d="M372 670 Q386 688 400 670 Q414 688 428 670" stroke-width="7"/>
+  <!-- Pfoten (fest) -->
+  <ellipse cx="340" cy="728" rx="46" ry="24" fill="#fff"/>
+  <ellipse cx="460" cy="728" rx="46" ry="24" fill="#fff"/>
+</g>
+</svg>

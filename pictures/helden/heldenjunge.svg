@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3ff">
+<title>Heldenjunge</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="754" rx="372" ry="42" fill="#fff" data-c="#8bd450"/>
+  <!-- Umhang -->
+  <path d="M300 380 Q190 480 120 688 Q180 722 236 690 Q290 724 344 692 L456 692 Q510 724 564 690 Q620 722 680 688 Q610 480 500 380 Z" fill="#fff" data-c="#ff9f1c"/>
+  <!-- Beine -->
+  <rect x="298" y="570" width="96" height="150" rx="26" fill="#fff" data-c="#2ec4b6"/>
+  <rect x="406" y="570" width="96" height="150" rx="26" fill="#fff" data-c="#2ec4b6"/>
+  <!-- Stiefel -->
+  <rect x="268" y="684" width="128" height="74" rx="34" fill="#fff" data-c="#7b5cd6"/>
+  <rect x="404" y="684" width="128" height="74" rx="34" fill="#fff" data-c="#7b5cd6"/>
+  <!-- Körper -->
+  <rect x="285" y="372" width="230" height="246" rx="60" fill="#fff" data-c="#2ec4b6"/>
+  <!-- Gürtel -->
+  <rect x="285" y="544" width="230" height="46" rx="12" fill="#fff" data-c="#7b5cd6"/>
+  <circle cx="400" cy="567" r="15" fill="#fff" stroke-width="7"/>
+  <!-- Stern -->
+  <polygon points="400,400 419,439 463,446 431,476 439,519 400,499 361,519 369,476 337,446 381,439" fill="#fff" data-c="#ffd93b"/>
+  <!-- Arme, Hände in den Hüften -->
+  <path d="M318 386 Q205 384 148 474 Q130 510 160 530 L246 578 Q290 598 306 562 Q314 530 284 520 L212 494 Q226 464 300 454 Q318 422 318 386 Z" fill="#fff" data-c="#1fa398"/>
+  <path d="M482 386 Q595 384 652 474 Q670 510 640 530 L554 578 Q510 598 494 562 Q486 530 516 520 L588 494 Q574 464 500 454 Q482 422 482 386 Z" fill="#fff" data-c="#1fa398"/>
+  <path d="M234 570 L256 512" stroke-width="7"/>
+  <path d="M566 570 L544 512" stroke-width="7"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="232" r="150" fill="#fff" data-c="#ffdcb8"/>
+  <!-- Haare -->
+  <path d="M248 226 Q232 64 372 62 Q376 30 416 22 Q408 46 426 62 Q568 64 552 226 Q540 170 500 150 Q450 178 400 148 Q350 178 300 150 Q260 170 248 226 Z" fill="#fff" data-c="#8d5a2b"/>
+  <!-- Augenmaske -->
+  <path d="M256 238 Q256 198 300 196 L500 196 Q544 198 544 238 Q544 284 490 284 Q440 284 400 260 Q360 284 310 284 Q256 284 256 238 Z" fill="#fff" data-c="#7b5cd6"/>
+  <!-- Augen (fest) -->
+  <circle cx="338" cy="240" r="35" fill="#fff"/>
+  <circle cx="462" cy="240" r="35" fill="#fff"/>
+  <circle cx="344" cy="244" r="19" fill="#2b2b2b"/>
+  <circle cx="456" cy="244" r="19" fill="#2b2b2b"/>
+  <circle cx="351" cy="237" r="7" fill="#fff" stroke="none"/>
+  <circle cx="463" cy="237" r="7" fill="#fff" stroke="none"/>
+  <!-- Mund -->
+  <path d="M358 314 Q400 352 442 314" stroke-width="8"/>
+  <path d="M286 318 q16 10 32 0" stroke-width="6"/>
+  <path d="M482 318 q16 10 32 0" stroke-width="6"/>
+</g>
+</svg>

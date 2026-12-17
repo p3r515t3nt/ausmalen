@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff0d9">
+<title>Spinosaurus</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="108" cy="104" r="62" fill="#fff" data-c="#ffd54f"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="800" rx="470" ry="98" fill="#fff" data-c="#f0d9a0"/>
+  <!-- Teich mit Fisch -->
+  <ellipse cx="120" cy="745" rx="185" ry="62" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M222 742 C194 702 116 702 84 730 L48 706 L48 778 L84 754 C116 782 194 782 222 742 Z" fill="#fff" data-c="#ffee58"/>
+  <circle cx="184" cy="736" r="7" fill="#2b2b2b"/>
+  <!-- Rückensegel -->
+  <path d="M480 450 L285 420 A160 160 0 0 1 322 249.5 Z" fill="#fff" data-c="#ffa726"/>
+  <path d="M480 450 L322 249.5 A130 130 0 0 1 420 144 Z" fill="#fff" data-c="#ffd54f"/>
+  <path d="M480 450 L420 144 A110 110 0 0 1 540 144 Z" fill="#fff" data-c="#ffa726"/>
+  <path d="M480 450 L540 144 A130 130 0 0 1 638 249.5 Z" fill="#fff" data-c="#ffd54f"/>
+  <path d="M480 450 L638 249.5 A160 160 0 0 1 675 420 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- Schwanz -->
+  <path d="M610 420 C676 424 724 410 748 366 C758 348 776 356 772 376 C760 460 716 536 600 560 Z" fill="#fff" data-c="#f2705e"/>
+  <!-- hinteres Bein -->
+  <path d="M378 546 c0 -84 124 -84 124 0 c0 60 -12 96 -10 136 q8 60 -30 60 l-80 0 q-36 0 -36 -32 q0 -28 36 -32 c4 -46 -4 -80 -4 -132 Z" fill="#fff" data-c="#d9534a"/>
+  <!-- Hals -->
+  <path d="M196 380 C210 440 250 496 310 530 L420 440 C350 420 300 370 292 310 Z" fill="#fff" data-c="#f2705e"/>
+  <!-- Körper -->
+  <ellipse cx="470" cy="480" rx="200" ry="118" fill="#fff" data-c="#f2705e"/>
+  <!-- vorderes Bein -->
+  <path d="M462 554 c0 -84 124 -84 124 0 c0 60 -12 96 -10 136 q8 60 -30 60 l-80 0 q-36 0 -36 -32 q0 -28 36 -32 c4 -46 -4 -80 -4 -132 Z" fill="#fff" data-c="#f2705e"/>
+  <!-- Ärmchen -->
+  <path d="M330 452 C356 462 362 496 340 512 C316 530 290 548 268 566 Q250 576 240 560 Q232 544 246 532 C272 510 296 484 310 462 Q318 450 330 452 Z" fill="#fff" data-c="#d9534a"/>
+  <!-- Kopf -->
+  <path d="M290 325 C290 252 232 222 180 232 C130 240 80 274 40 300 C16 316 18 348 44 358 C100 380 170 398 222 396 C266 392 290 366 290 325 Z" fill="#fff" data-c="#f2705e"/>
+  <!-- Auge -->
+  <circle cx="214" cy="286" r="40" fill="#fff"/>
+  <circle cx="203" cy="291" r="21" fill="#2b2b2b"/>
+  <circle cx="194" cy="282" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M48 336 Q120 370 202 356"/>
+  <circle cx="54" cy="312" r="6" fill="#2b2b2b"/>
+  <path d="M236 350 q18 10 36 0" stroke-width="7"/>
+  <!-- Finger und Zehen -->
+  <path d="M256 566 l12 -14" stroke-width="6"/>
+  <path d="M458 748 v-22" stroke-width="7"/>
+  <path d="M492 748 v-22" stroke-width="7"/>
+</g>
+</svg>

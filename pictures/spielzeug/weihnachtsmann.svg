@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9ecff">
+<title>Weihnachtsmann</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sack -->
+  <path d="M585 318 C540 350 468 430 470 540 C472 640 550 690 640 682 C720 675 772 600 765 500 C760 420 715 355 690 318 C708 300 716 280 708 262 C668 282 610 280 568 262 C560 282 566 302 585 318 Z" fill="#fff" data-c="#b9783a"/>
+  <path d="M585 318 Q638 334 690 318"/>
+  <!-- Stiefel -->
+  <ellipse cx="270" cy="730" rx="82" ry="42" fill="#fff" data-c="#424b5a"/>
+  <ellipse cx="430" cy="730" rx="82" ry="42" fill="#fff" data-c="#424b5a"/>
+  <!-- Arme und Handschuhe -->
+  <ellipse cx="170" cy="560" rx="56" ry="100" transform="rotate(28 170 560)" fill="#fff" data-c="#d32f2f"/>
+  <ellipse cx="530" cy="560" rx="56" ry="100" transform="rotate(-28 530 560)" fill="#fff" data-c="#d32f2f"/>
+  <circle cx="128" cy="650" r="50" fill="#fff" data-c="#2e9e4f"/>
+  <circle cx="572" cy="650" r="50" fill="#fff" data-c="#2e9e4f"/>
+  <!-- Bauch mit Gürtel -->
+  <ellipse cx="350" cy="590" rx="185" ry="138" fill="#fff" data-c="#e53935"/>
+  <path d="M165.5 600 L534.5 600 A185 138 0 0 1 516.6 650 L183.4 650 A185 138 0 0 1 165.5 600 Z" fill="#fff" data-c="#424b5a"/>
+  <rect x="300" y="585" width="100" height="80" rx="10" fill="#fff" data-c="#ffd93b"/>
+  <!-- Gesicht -->
+  <circle cx="350" cy="330" r="150" fill="#fff" data-c="#ffd9b3"/>
+  <!-- Bart -->
+  <path d="M195 325 Q165 395 215 430 Q190 500 270 515 Q290 572 350 566 Q410 572 430 515 Q510 500 485 430 Q535 395 505 325 Q430 385 350 385 Q270 385 195 325 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M350 400 C322 372 255 372 235 410 C272 442 328 436 350 408 C372 436 428 442 465 410 C445 372 378 372 350 400 Z"/>
+  <path d="M328 456 Q350 476 372 456" stroke-width="8"/>
+  <circle cx="350" cy="384" r="49" fill="#fff" data-c="#ff9e8a"/>
+  <!-- Augen -->
+  <circle cx="295" cy="294" r="28" fill="#fff"/>
+  <circle cx="405" cy="294" r="28" fill="#fff"/>
+  <circle cx="299" cy="297" r="16" fill="#2b2b2b"/>
+  <circle cx="401" cy="297" r="16" fill="#2b2b2b"/>
+  <circle cx="305" cy="291" r="6" fill="#fff" stroke="none"/>
+  <circle cx="407" cy="291" r="6" fill="#fff" stroke="none"/>
+  <!-- Mütze -->
+  <path d="M505 230 C500 120 430 45 340 42 C240 40 150 90 100 195 C150 165 190 180 205 230 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M185 205 Q350 150 515 205 Q532 232 515 262 Q350 208 185 262 Q168 232 185 205 Z" fill="#fff" data-c="#f4f7fb"/>
+  <circle cx="100" cy="205" r="48" fill="#fff" data-c="#f4f7fb"/>
+</g>
+</svg>

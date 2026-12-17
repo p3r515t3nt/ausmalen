@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cdeffd">
+<title>Sonnenblume</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne in der Ecke -->
+  <circle cx="800" cy="0" r="150" fill="#fff" data-c="#fff176"/>
+  <!-- Wolke -->
+  <path d="M43 134 Q9 134 14 104 Q19 75 51 80 Q68 43 104 57 Q140 40 157 80 Q194 77 194 109 Q194 134 165 134 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Blätter -->
+  <path d="M392 640 C330 520 200 480 80 520 C120 650 270 700 392 660 Z" fill="#fff" data-c="#4caf50"/>
+  <path d="M408 590 C470 470 600 430 720 470 C680 600 530 650 408 610 Z" fill="#fff" data-c="#4caf50"/>
+  <path d="M370 640 Q240 580 130 545"/>
+  <path d="M430 590 Q560 530 670 495"/>
+  <!-- Stiel -->
+  <rect x="370" y="430" width="60" height="330" fill="#fff" data-c="#2e9e58"/>
+  <!-- Wiese (vor dem Stiel, damit er aus dem Boden wächst) -->
+  <ellipse cx="400" cy="815" rx="560" ry="125" fill="#fff" data-c="#8bd94a"/>
+  <!-- Blütenblätter hinten -->
+  <path d="M400 142 C403 88 445 58 477 56 C501 76 517 125 488 171 C522 129 574 129 601 146 C609 177 593 226 543 246 C595 232 636 262 648 292 C636 322 595 352 543 338 C593 358 609 407 601 438 C574 455 522 455 488 413 C517 459 501 508 477 528 C445 526 403 496 400 442 C397 496 355 526 323 528 C299 508 283 459 312 413 C278 455 226 455 199 438 C191 407 207 358 257 338 C205 352 164 322 152 292 C164 262 205 232 257 246 C207 226 191 177 199 146 C226 129 278 129 312 171 C283 125 299 76 323 56 C355 58 397 88 400 142 Z" fill="#fff" data-c="#ff9800"/>
+  <!-- Blütenblätter vorne -->
+  <path d="M356 157 C340 96 369 49 400 36 C431 49 460 96 444 157 C466 98 518 78 550 85 C567 114 564 169 515 209 C567 174 621 188 643 213 C640 246 605 289 542 292 C605 295 640 338 643 371 C621 396 567 410 515 375 C564 415 567 470 550 499 C518 506 466 486 444 427 C460 488 431 535 400 548 C369 535 340 488 356 427 C334 486 282 506 250 499 C233 470 236 415 285 375 C233 410 179 396 157 371 C160 338 195 295 258 292 C195 289 160 246 157 213 C179 188 233 174 285 209 C236 169 233 114 250 85 C282 78 334 98 356 157 Z" fill="#fff" data-c="#ffd23f"/>
+  <!-- Mitte mit Gesicht -->
+  <circle cx="400" cy="292" r="130" fill="#fff" data-c="#a0612e"/>
+  <circle cx="352" cy="272" r="32" fill="#fff"/>
+  <circle cx="356" cy="275" r="17" fill="#2b2b2b"/>
+  <circle cx="363" cy="268" r="5" fill="#fff" stroke="none"/>
+  <circle cx="448" cy="272" r="32" fill="#fff"/>
+  <circle cx="444" cy="275" r="17" fill="#2b2b2b"/>
+  <circle cx="451" cy="268" r="5" fill="#fff" stroke="none"/>
+  <path d="M348 330 Q400 382 452 330"/>
+  <path d="M296 322 q16 12 32 0" stroke-width="7"/>
+  <path d="M472 322 q16 12 32 0" stroke-width="7"/>
+</g>
+</svg>

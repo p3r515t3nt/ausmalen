@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e1f5fe">
+<title>Eis</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Waffelröllchen -->
+  <g transform="translate(606 176) rotate(28)">
+    <rect x="-30" y="-116" width="60" height="232" rx="14" fill="#fff" data-c="#e0a868"/>
+    <path d="M-28 -70 L28 -92" stroke-width="7"/>
+    <path d="M-28 -30 L28 -52" stroke-width="7"/>
+    <path d="M-28 10 L28 -12" stroke-width="7"/>
+  </g>
+  <!-- Fächerwaffel -->
+  <path d="M290 290 L110 164 A220 220 0 0 1 233 78 Z" fill="#fff" data-c="#e0a868"/>
+  <path d="M216 208 L143 127" stroke-width="7"/>
+  <path d="M238 193 L187 96" stroke-width="7"/>
+  <!-- Waffel -->
+  <path d="M246 498 L554 498 L412 776 Q400 800 388 776 Z" fill="#fff" data-c="#f2c46d"/>
+  <path d="M307.6 505 L430.8 739.6" stroke-width="7"/>
+  <path d="M369.2 505 L461.6 679.2" stroke-width="7"/>
+  <path d="M430.8 505 L492.4 618.8" stroke-width="7"/>
+  <path d="M492.4 505 L523.2 558.4" stroke-width="7"/>
+  <path d="M492.4 505 L369.2 739.6" stroke-width="7"/>
+  <path d="M430.8 505 L338.4 679.2" stroke-width="7"/>
+  <path d="M369.2 505 L307.6 618.8" stroke-width="7"/>
+  <path d="M307.6 505 L276.8 558.4" stroke-width="7"/>
+  <rect x="212" y="440" width="376" height="68" rx="22" fill="#fff" data-c="#d9964a"/>
+  <!-- untere Kugeln -->
+  <path d="M150 385 A140 140 0 0 1 430 385 Q432 440 392 436 Q362 474 326 440 Q290 474 254 440 Q218 474 188 436 Q148 440 150 385 Z" fill="#fff" data-c="#f48fb1"/>
+  <path d="M370 385 A140 140 0 0 1 650 385 Q652 440 612 436 Q582 474 546 440 Q510 474 474 440 Q438 474 408 436 Q368 440 370 385 Z" fill="#fff" data-c="#a1764f"/>
+  <!-- Kirsche -->
+  <!-- obere Kugel -->
+  <path d="M258 236 A142 142 0 0 1 542 236 Q544 294 503 290 Q470 328 435 294 Q400 328 365 294 Q330 328 297 290 Q256 294 258 236 Z" fill="#fff" data-c="#fff3c4"/>
+  <!-- Kirsche -->
+  <path d="M404 36 Q414 16 438 14"/>
+  <circle cx="400" cy="86" r="52" fill="#fff" data-c="#e53935"/>
+  <path d="M372 80 Q376 62 392 56" stroke-width="7"/>
+  <!-- Streusel -->
+  <path d="M196 350 l20 -12" stroke-width="8"/>
+  <path d="M236 400 l22 8" stroke-width="8"/>
+  <path d="M300 362 l6 22" stroke-width="8"/>
+  <path d="M560 356 l20 12" stroke-width="8"/>
+  <path d="M520 402 l22 -8" stroke-width="8"/>
+  <path d="M606 400 l-8 -22" stroke-width="8"/>
+  <!-- Gesicht -->
+  <circle cx="352" cy="232" r="32" fill="#fff"/>
+  <circle cx="448" cy="232" r="32" fill="#fff"/>
+  <circle cx="357" cy="237" r="17" fill="#2b2b2b"/>
+  <circle cx="443" cy="237" r="17" fill="#2b2b2b"/>
+  <circle cx="364" cy="230" r="6" fill="#fff" stroke="none"/>
+  <circle cx="450" cy="230" r="6" fill="#fff" stroke="none"/>
+  <path d="M377 274 Q400 296 423 274" stroke-width="8"/>
+</g>
+</svg>

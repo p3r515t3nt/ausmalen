@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#c2ebfb">
+<title>Hai</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sandboden -->
+  <path d="M-20 752 Q200 716 400 746 Q600 776 820 736 L820 820 L-20 820 Z" fill="#fff" data-c="#ffe0a3"/>
+  <!-- kleiner Fisch -->
+  <path d="M52 132 Q104 70 186 104 Q226 120 252 92 Q244 138 262 180 Q226 158 190 168 Q102 198 52 132 Z" fill="#fff" data-c="#ffca28"/>
+  <circle cx="98" cy="128" r="9" fill="#2b2b2b" stroke="none"/>
+  <!-- Schwanzflosse -->
+  <path d="M610 395 Q700 300 762 170 Q792 300 716 398 Q772 480 748 612 Q680 520 610 420 Z" fill="#fff" data-c="#6d8aa3"/>
+  <!-- Rückenflosse -->
+  <path d="M345 250 Q395 110 492 68 Q505 170 560 305 Z" fill="#fff" data-c="#6d8aa3"/>
+  <!-- Brustflosse hinten -->
+  <path d="M280 560 Q350 600 400 706 Q300 690 232 590 Z" fill="#fff" data-c="#5b7890"/>
+  <!-- Körper -->
+  <path d="M55 410 C55 270 230 205 400 218 C530 228 610 320 670 395 C610 480 520 590 380 602 C200 614 55 545 55 410 Z" fill="#fff" data-c="#8fa9c0"/>
+  <!-- Bauch -->
+  <path d="M670 395 C610 480 520 590 380 602 C200 614 55 545 55 410 C200 478 450 478 670 395 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Mund -->
+  <path d="M125 478 Q240 520 360 478 Q330 572 240 572 Q150 566 125 478 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Zähne (fest) -->
+  <path d="M150 487 L172 518 L196 498 L220 528 L244 502 L268 528 L292 498 L316 518 L338 487 Q244 518 150 487 Z" fill="#fff" stroke-width="7"/>
+  <!-- Brustflosse -->
+  <path d="M395 500 Q480 520 525 650 Q430 640 372 572 Z" fill="#fff" data-c="#6d8aa3"/>
+  <!-- Kiemen (fest) -->
+  <path d="M440 330 Q425 380 440 430" stroke-width="7"/>
+  <path d="M475 335 Q460 380 475 425" stroke-width="7"/>
+  <path d="M510 342 Q496 380 510 418" stroke-width="7"/>
+  <!-- Auge (fest) -->
+  <circle cx="188" cy="352" r="48" fill="#fff"/>
+  <circle cx="180" cy="358" r="24" fill="#2b2b2b"/>
+  <circle cx="189" cy="349" r="9" fill="#fff" stroke="none"/>
+  <!-- Wange -->
+  <path d="M262 420 q20 12 40 0" stroke-width="7"/>
+  <!-- Luftblasen (fest) -->
+  <circle cx="60" cy="270" r="22" stroke-width="7"/>
+  <circle cx="100" cy="222" r="14" stroke-width="7"/>
+</g>
+</svg>

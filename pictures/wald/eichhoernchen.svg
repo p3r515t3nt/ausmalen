@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6d5">
+<title>Eichhörnchen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="750" rx="392" ry="66" fill="#fff" data-c="#8bd450"/>
+  <!-- Buschiger Schwanz -->
+  <path d="M430 700 C580 750 750 690 756 520 C760 400 770 260 700 165 C640 85 510 100 496 190 C488 240 530 280 580 262 C550 330 600 400 570 480 C550 540 480 590 430 620 Z" fill="#fff" data-c="#e8701a"/>
+  <path d="M690 250 C720 330 715 420 690 500" stroke-width="7"/>
+  <!-- Körper -->
+  <ellipse cx="380" cy="545" rx="135" ry="165" fill="#fff" data-c="#f59342"/>
+  <!-- Bauch -->
+  <ellipse cx="345" cy="575" rx="80" ry="118" fill="#fff" data-c="#ffe9c4"/>
+  <!-- Hinterbein -->
+  <circle cx="440" cy="630" r="86" fill="#fff" data-c="#e8701a"/>
+  <ellipse cx="350" cy="708" rx="98" ry="35" fill="#fff" data-c="#c9591a"/>
+  <!-- Eichel -->
+  <path d="M124 500 C120 580 160 640 190 648 C220 640 260 580 256 500 Z" fill="#fff" data-c="#d9a05b"/>
+  <path d="M108 512 C104 452 150 432 190 432 C230 432 276 452 272 512 Q190 536 108 512 Z" fill="#fff" data-c="#7b4b2a"/>
+  <path d="M190 432 L194 408"/>
+  <path d="M150 452 L178 500 M196 446 L224 494 M236 462 L250 488" stroke-width="6"/>
+  <!-- Arm -->
+  <ellipse cx="302" cy="528" rx="82" ry="38" transform="rotate(-30 302 528)" fill="#fff" data-c="#e8701a"/>
+  <!-- Ohren -->
+  <path d="M174 232 C150 150 160 75 180 35 C225 60 265 110 284 165 Z" fill="#fff" data-c="#e8701a"/>
+  <path d="M326 165 C345 110 380 60 425 35 C445 75 454 150 430 236 Z" fill="#fff" data-c="#e8701a"/>
+  <!-- Kopf -->
+  <ellipse cx="300" cy="280" rx="160" ry="140" fill="#fff" data-c="#f59342"/>
+  <!-- Schnauze -->
+  <ellipse cx="285" cy="350" rx="76" ry="50" fill="#fff" data-c="#ffe9c4"/>
+  <!-- Augen (fest) -->
+  <circle cx="225" cy="268" r="40" fill="#fff"/>
+  <circle cx="350" cy="268" r="40" fill="#fff"/>
+  <circle cx="219" cy="272" r="22" fill="#2b2b2b"/>
+  <circle cx="344" cy="272" r="22" fill="#2b2b2b"/>
+  <circle cx="227" cy="263" r="8" fill="#fff" stroke="none"/>
+  <circle cx="352" cy="263" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase, Mund und Zähnchen (fest) -->
+  <ellipse cx="285" cy="326" rx="20" ry="14" fill="#2b2b2b"/>
+  <rect x="274" y="356" width="22" height="20" rx="4" fill="#fff" stroke-width="6"/>
+  <path d="M285 340 L285 354" stroke-width="7"/>
+  <path d="M258 352 Q272 366 285 354 Q298 366 312 352" stroke-width="7"/>
+</g>
+</svg>

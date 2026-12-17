@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f3ff">
+<title>Delfin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="105" cy="110" r="78" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wolke -->
+  <path d="M572 142 Q534 142 538 110 Q544 80 584 84 Q600 46 648 58 Q692 48 706 86 Q748 86 746 116 Q744 142 710 142 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- hintere Welle -->
+  <path d="M-20 660 Q40 610 100 660 Q160 710 220 660 Q280 610 340 660 Q400 710 460 660 Q520 610 580 660 Q640 710 700 660 Q760 610 830 660 L830 830 L-20 830 Z" fill="#fff" data-c="#4fc3f7"/>
+  <!-- Rückenflosse -->
+  <path d="M452 205 Q402 110 300 68 Q336 160 288 262 Z" fill="#fff" data-c="#3f7fbf"/>
+  <!-- Körper -->
+  <path d="M140 585 C120 400 250 190 470 180 C600 175 700 250 722 350 Q732 386 770 400 Q802 416 790 440 Q780 462 740 460 C690 462 650 450 610 420 C520 350 400 330 320 420 C270 480 240 550 230 610 Z" fill="#fff" data-c="#5c9bd6"/>
+  <!-- Bauch mit Unterkiefer -->
+  <path d="M790 440 Q780 462 740 460 C690 462 650 450 610 420 C520 350 400 330 320 420 C370 280 530 262 616 334 C656 366 706 418 790 440 Z" fill="#fff" data-c="#e3f2fd"/>
+  <!-- Schwanzflosse -->
+  <path d="M118 558 C90 532 56 538 28 568 C60 615 105 634 150 642 C180 692 236 716 310 708 C316 660 290 620 250 598 C222 584 150 576 118 558 Z" fill="#fff" data-c="#3f7fbf"/>
+  <!-- Brustflosse -->
+  <path d="M592 396 C606 456 578 524 500 574 C486 510 502 440 530 376 Q562 364 592 396 Z" fill="#fff" data-c="#3f7fbf"/>
+  <!-- vordere Welle -->
+  <path d="M-20 730 Q30 680 80 730 Q130 780 180 730 Q230 680 280 730 Q330 780 380 730 Q430 680 480 730 Q530 780 580 730 Q630 680 680 730 Q730 780 780 730 Q805 705 830 730 L830 830 L-20 830 Z" fill="#fff" data-c="#0288d1"/>
+  <!-- Auge (fest) -->
+  <circle cx="652" cy="306" r="32" fill="#fff"/>
+  <circle cx="658" cy="311" r="16" fill="#2b2b2b"/>
+  <circle cx="664" cy="304" r="6" fill="#fff" stroke="none"/>
+</g>
+</svg>

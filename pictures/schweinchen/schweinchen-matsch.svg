@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e0f4d4">
+<title>Schweinchen im Matsch</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="676" cy="118" r="78" fill="#fff" data-c="#ffd54f"/>
+  <!-- Matschkuhle hinten -->
+  <ellipse cx="400" cy="596" rx="392" ry="176" fill="#fff" data-c="#b0855a"/>
+  <!-- Ringelschwanz (fest) -->
+  <path d="M690 420 Q740 400 736 356 Q728 320 696 326 Q672 336 682 362 Q696 382 720 366"/>
+  <!-- Körper -->
+  <ellipse cx="490" cy="470" rx="218" ry="150" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Matschflecken auf dem Rücken (fest) -->
+  <path d="M560 372 Q590 350 618 374 Q640 400 610 416 Q572 422 560 372 Z" stroke-width="7"/>
+  <!-- Ohren -->
+  <path d="M144 337 Q79 244 121 188 Q220 191 285 265 Z" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M492 337 Q557 244 515 188 Q416 191 351 265 Z" fill="#fff" data-c="#f7a1bc"/>
+  <!-- Kopf -->
+  <ellipse cx="318" cy="388" rx="194" ry="161" fill="#fff" data-c="#ffc2d1"/>
+  <!-- Gesicht -->
+  <ellipse cx="318" cy="427" rx="84" ry="59" fill="#fff" data-c="#ff8fab"/>
+  <ellipse cx="288" cy="427" rx="12" ry="20" fill="#2b2b2b"/>
+  <ellipse cx="348" cy="427" rx="12" ry="20" fill="#2b2b2b"/>
+  <circle cx="221" cy="345" r="34" fill="#fff"/>
+  <circle cx="225" cy="350" r="19" fill="#2b2b2b"/>
+  <circle cx="232" cy="344" r="7" fill="#fff" stroke="none"/>
+  <circle cx="415" cy="345" r="34" fill="#fff"/>
+  <circle cx="411" cy="350" r="19" fill="#2b2b2b"/>
+  <circle cx="417" cy="344" r="7" fill="#fff" stroke="none"/>
+  <path d="M277 500 Q318 529 359 500"/>
+  <path d="M149 424 Q167 437 185 424" stroke-width="7"/>
+  <path d="M451 424 Q469 437 487 424" stroke-width="7"/>
+  <!-- Matsch vorne -->
+  <path d="M10 640 Q30 540 120 548 Q170 500 236 540 Q300 520 350 556 Q420 528 470 560 Q540 536 590 566 Q660 540 700 580 Q780 570 792 650 Q780 772 400 772 Q20 772 10 640 Z" fill="#fff" data-c="#8d6748"/>
+  <!-- Vorderfüße -->
+  <ellipse cx="236" cy="592" rx="66" ry="46" fill="#fff" data-c="#f7a1bc"/>
+  <ellipse cx="410" cy="592" rx="66" ry="46" fill="#fff" data-c="#f7a1bc"/>
+  <path d="M236 638 V614" stroke-width="7"/>
+  <path d="M410 638 V614" stroke-width="7"/>
+  <!-- Matschblasen (fest) -->
+  <circle cx="600" cy="680" r="20" stroke-width="7"/>
+  <circle cx="660" cy="646" r="12" stroke-width="7"/>
+  <circle cx="120" cy="676" r="16" stroke-width="7"/>
+</g>
+</svg>

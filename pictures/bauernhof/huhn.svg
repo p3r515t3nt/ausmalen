@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3c9">
+<title>Huhn</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="776" rx="440" ry="84" fill="#fff" data-c="#7ed957"/>
+  <!-- Schwanzfedern -->
+  <path d="M236 480 Q92 456 58 332 Q88 296 132 320 Q110 236 172 216 Q214 228 224 280 Q246 216 304 238 Q336 330 304 424 Z" fill="#fff" data-c="#a85a2a"/>
+  <!-- Füße -->
+  <path d="M270 628 V692 Q232 696 226 734 H372 Q366 696 328 692 V628 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M418 628 V692 Q386 696 380 734 H522 Q516 696 476 692 V628 Z" fill="#fff" data-c="#ff9800"/>
+  <!-- Körper -->
+  <ellipse cx="372" cy="478" rx="218" ry="178" fill="#fff" data-c="#e8a05c"/>
+  <!-- Flügel -->
+  <path d="M250 440 Q360 372 470 452 Q456 584 332 594 Q232 566 250 440 Z" fill="#fff" data-c="#c97a3a"/>
+  <path d="M306 520 q22 26 46 0 q22 26 46 0" stroke-width="7"/>
+  <!-- Kamm -->
+  <path d="M444 196 Q416 108 470 98 Q482 52 532 66 Q576 44 596 92 Q650 100 624 180 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Schnabel -->
+  <path d="M620 196 Q708 218 750 274 Q708 322 620 342 Z" fill="#fff" data-c="#ffc107"/>
+  <!-- Kopf -->
+  <circle cx="524" cy="264" r="122" fill="#fff" data-c="#e8a05c"/>
+  <!-- Kehllappen -->
+  <ellipse cx="616" cy="370" rx="42" ry="58" fill="#fff" data-c="#e53935"/>
+  <!-- Auge -->
+  <circle cx="562" cy="238" r="36" fill="#fff"/>
+  <circle cx="570" cy="243" r="20" fill="#2b2b2b"/>
+  <circle cx="577" cy="236" r="7" fill="#fff" stroke="none"/>
+  <path d="M656 274 H728" stroke-width="7"/>
+  <!-- Ei -->
+  <ellipse cx="664" cy="640" rx="72" ry="92" fill="#fff" data-c="#fff8e1"/>
+</g>
+</svg>

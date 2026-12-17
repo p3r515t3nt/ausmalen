@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f0ff">
+<title>Stegosaurus</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="795" rx="470" ry="98" fill="#fff" data-c="#aed581"/>
+  <!-- Schwanzstacheln (fest, weiss) -->
+  <path d="M24 352 L28 268 L64 364 Z" fill="#fff"/>
+  <path d="M62 370 L74 294 L100 388 Z" fill="#fff"/>
+  <!-- Rückenplatten -->
+  <path d="M168 258 L236 352 L226 440 L150 440 L116 362 Z" fill="#fff" data-c="#ffd54f"/>
+  <path d="M258 216 L322 314 L308 395 L215 395 L196 320 Z" fill="#fff" data-c="#ff8a65"/>
+  <path d="M368 188 L434 298 L414 385 L318 385 L302 298 Z" fill="#fff" data-c="#ffd54f"/>
+  <path d="M478 216 L538 320 L518 395 L425 395 L414 314 Z" fill="#fff" data-c="#ff8a65"/>
+  <path d="M574 258 L628 360 L602 440 L515 440 L504 350 Z" fill="#fff" data-c="#ffd54f"/>
+  <!-- Schwanz -->
+  <path d="M250 420 C150 420 90 400 40 350 C22 338 12 356 20 374 C50 470 130 560 260 580 Z" fill="#fff" data-c="#4db6ac"/>
+  <!-- hintere Beine -->
+  <path d="M340 572 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#2e9a8f"/>
+  <path d="M532 572 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#2e9a8f"/>
+  <!-- Körper -->
+  <ellipse cx="370" cy="490" rx="250" ry="155" fill="#fff" data-c="#4db6ac"/>
+  <!-- vordere Beine -->
+  <path d="M268 580 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#4db6ac"/>
+  <path d="M604 580 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#4db6ac"/>
+  <!-- Kopf -->
+  <ellipse cx="660" cy="505" rx="114" ry="98" fill="#fff" data-c="#4db6ac"/>
+  <!-- Auge -->
+  <circle cx="672" cy="476" r="40" fill="#fff"/>
+  <circle cx="683" cy="481" r="21" fill="#2b2b2b"/>
+  <circle cx="692" cy="472" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M690 556 Q732 568 756 534"/>
+  <circle cx="752" cy="490" r="6" fill="#2b2b2b"/>
+  <path d="M600 536 q20 12 40 0" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M234 748 v-20" stroke-width="7"/>
+  <path d="M264 748 v-20" stroke-width="7"/>
+  <path d="M570 748 v-20" stroke-width="7"/>
+  <path d="M600 748 v-20" stroke-width="7"/>
+</g>
+</svg>

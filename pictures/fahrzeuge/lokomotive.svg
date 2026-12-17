@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Lokomotive</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Bahndamm -->
+  <rect x="-20" y="708" width="840" height="120" fill="#fff" data-c="#bcaaa4"/>
+  <!-- Dampfwolke -->
+  <path d="M470 150 Q420 150 425 108 Q420 60 480 62 Q510 20 572 45 Q640 25 662 80 Q704 100 672 140 Q640 166 600 150 Q540 176 470 150 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Schornstein -->
+  <path d="M567 345 L577 222 L550 222 L550 186 L662 186 L662 222 L635 222 L645 345 Z" fill="#fff" data-c="#546e7a"/>
+  <!-- Dampfdom -->
+  <path d="M385 345 Q385 248 447 248 Q509 248 509 345 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Schienenräumer -->
+  <polygon points="680,540 790,708 680,708" fill="#fff" data-c="#78909c"/>
+  <!-- Führerhaus -->
+  <rect x="75" y="200" width="265" height="372" rx="16" fill="#fff" data-c="#e53935"/>
+  <rect x="120" y="252" width="175" height="130" rx="16" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Dach -->
+  <rect x="45" y="160" width="325" height="58" rx="22" fill="#fff" data-c="#5d4037"/>
+  <!-- Kessel -->
+  <rect x="310" y="330" width="400" height="242" rx="50" fill="#fff" data-c="#1e88e5"/>
+  <path d="M660 338 L660 564"/>
+  <!-- Räder -->
+  <circle cx="200" cy="618" r="90" fill="#fff" data-c="#ffca28"/>
+  <circle cx="410" cy="618" r="90" fill="#fff" data-c="#ffca28"/>
+  <circle cx="610" cy="648" r="60" fill="#fff" data-c="#ffca28"/>
+  <circle cx="200" cy="618" r="34" fill="#fff"/>
+  <circle cx="410" cy="618" r="34" fill="#fff"/>
+  <circle cx="610" cy="648" r="22" fill="#fff"/>
+  <line x1="200" y1="618" x2="410" y2="618" stroke-width="11"/>
+  <circle cx="200" cy="618" r="9" fill="#2b2b2b"/>
+  <circle cx="410" cy="618" r="9" fill="#2b2b2b"/>
+  <path d="M718 600 L718 708"/>
+  <path d="M752 652 L752 708"/>
+  <!-- Gesicht -->
+  <circle cx="520" cy="424" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="608" cy="424" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="524" cy="427" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="612" cy="427" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="530" cy="420" r="6" fill="#fff" stroke="none"/>
+  <circle cx="618" cy="420" r="6" fill="#fff" stroke="none"/>
+  <path d="M538 472 Q564 499 590 472"/>
+</g>
+</svg>

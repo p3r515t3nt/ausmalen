@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#c9f0fb">
+<title>Krabbe</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sandboden -->
+  <ellipse cx="400" cy="820" rx="560" ry="130" fill="#fff" data-c="#ffe0a3"/>
+  <!-- Beine links -->
+  <path d="M230 470 Q90 470 38 612 Q130 572 240 560 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M215 540 Q100 590 92 732 Q160 662 262 620 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M262 590 Q190 660 210 772 Q258 702 322 640 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Beine rechts -->
+  <path d="M570 470 Q710 470 762 612 Q670 572 560 560 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M585 540 Q700 590 708 732 Q640 662 538 620 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M538 590 Q610 660 590 772 Q542 702 478 640 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Arme -->
+  <path d="M250 420 Q130 430 92 300 L160 285 Q185 360 280 370 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M550 420 Q670 430 708 300 L640 285 Q615 360 520 370 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Scheren -->
+  <path d="M125 225 L80 122 A100 100 0 1 0 170 122 Z" fill="#fff" data-c="#ff7043" transform="rotate(-18 125 215)"/>
+  <path d="M675 225 L630 122 A100 100 0 1 0 720 122 Z" fill="#fff" data-c="#ff7043" transform="rotate(18 675 215)"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="490" rx="250" ry="165" fill="#fff" data-c="#ff5a4d"/>
+  <!-- Augen (fest) -->
+  <circle cx="322" cy="322" r="62" fill="#fff"/>
+  <circle cx="478" cy="322" r="62" fill="#fff"/>
+  <circle cx="330" cy="330" r="30" fill="#2b2b2b"/>
+  <circle cx="470" cy="330" r="30" fill="#2b2b2b"/>
+  <circle cx="341" cy="319" r="10" fill="#fff" stroke="none"/>
+  <circle cx="481" cy="319" r="10" fill="#fff" stroke="none"/>
+  <!-- Mund und Wangen -->
+  <path d="M330 490 Q400 562 470 490"/>
+  <path d="M224 470 q24 15 48 0" stroke-width="7"/>
+  <path d="M528 470 q24 15 48 0" stroke-width="7"/>
+</g>
+</svg>

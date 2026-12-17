@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff6c9">
+<title>Osterei</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Ei: Streifen von oben nach unten übereinander gelegt -->
+  <path d="M130 480 A270 430 0 0 1 670 480 A270 270 0 0 1 130 480 Z" fill="#fff" data-c="#ff7eb6"/>
+  <path d="M195.1 200 Q246.3 252 297.5 210 Q348.8 258 400 214 Q451.2 258 502.5 210 Q553.7 252 604.9 200 A270 430 0 0 1 670 480 A270 270 0 0 1 130 480 A270 430 0 0 1 195.1 200 Z" fill="#fff" data-c="#ffd93b"/>
+  <path d="M144.7 340 Q400 392 655.3 340 A270 430 0 0 1 670 480 A270 270 0 0 1 130 480 A270 430 0 0 1 144.7 340 Z" fill="#fff" data-c="#5bc0eb"/>
+  <path d="M130.7 500 L198 450 L265 525 L332 455 L400 530 L468 455 L535 525 L602 450 L669.3 500 A270 270 0 0 1 130.7 500 Z" fill="#fff" data-c="#7ed957"/>
+  <path d="M163.4 610 Q400 662 636.6 610 A270 270 0 0 1 163.4 610 Z" fill="#fff" data-c="#ab47bc"/>
+  <!-- Gras -->
+  <path d="M-20 820 L-20 738 Q60 690 140 730 Q220 692 300 732 Q400 696 500 732 Q580 692 660 730 Q740 690 820 738 L820 820 Z" fill="#fff" data-c="#57b947"/>
+</g>
+</svg>

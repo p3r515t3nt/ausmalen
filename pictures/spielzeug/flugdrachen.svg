@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#cdeffd">
+<title>Flugdrachen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <path d="M660 50 L660 26 M660 234 L660 258 M568 142 L544 142 M752 142 L774 142 M595 77 L577 59 M725 77 L743 59 M595 207 L577 225 M725 207 L743 225"/>
+  <circle cx="660" cy="142" r="72" fill="#fff" data-c="#ffd93b"/>
+  <!-- Wolke -->
+  <path transform="translate(522 378) scale(0.93)" d="M60 140 C10 140 0 80 50 70 C50 20 120 0 150 40 C190 10 250 40 235 80 C275 90 265 140 220 140 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Schwanz mit drei Schleifen -->
+  <path d="M174 566 C172 622 200 662 255 666 C330 671 370 684 445 680 C520 676 560 660 635 662 C700 664 745 648 766 610"/>
+  <g transform="translate(255 666) rotate(8)">
+    <path d="M0 0 C-34 -14 -62 -42 -60 -66 C-58 -90 -30 -90 0 -82 C30 -90 58 -90 60 -66 C62 -42 34 -14 0 0 C34 14 62 42 60 66 C58 90 30 90 0 82 C-30 90 -58 90 -60 66 C-62 42 -34 14 0 0 Z" fill="#fff" data-c="#ff9f43"/>
+    <circle cx="0" cy="0" r="19" fill="#fff"/>
+  </g>
+  <g transform="translate(445 680) rotate(-5)">
+    <path d="M0 0 C-34 -14 -62 -42 -60 -66 C-58 -90 -30 -90 0 -82 C30 -90 58 -90 60 -66 C62 -42 34 -14 0 0 C34 14 62 42 60 66 C58 90 30 90 0 82 C-30 90 -58 90 -60 66 C-62 42 -34 14 0 0 Z" fill="#fff" data-c="#ab47bc"/>
+    <circle cx="0" cy="0" r="19" fill="#fff"/>
+  </g>
+  <g transform="translate(635 662) rotate(5)">
+    <path d="M0 0 C-34 -14 -62 -42 -60 -66 C-58 -90 -30 -90 0 -82 C30 -90 58 -90 60 -66 C62 -42 34 -14 0 0 C34 14 62 42 60 66 C58 90 30 90 0 82 C-30 90 -58 90 -60 66 C-62 42 -34 14 0 0 Z" fill="#fff" data-c="#ec407a"/>
+    <circle cx="0" cy="0" r="19" fill="#fff"/>
+  </g>
+  <!-- Drachen -->
+  <g transform="translate(305 285) rotate(25)">
+    <path d="M0 -265 L-215 -35 L0 -35 Z" fill="#fff" data-c="#ef5350"/>
+    <path d="M0 -265 L215 -35 L0 -35 Z" fill="#fff" data-c="#ffd93b"/>
+    <path d="M-215 -35 L0 310 L0 -35 Z" fill="#fff" data-c="#42a5f5"/>
+    <path d="M215 -35 L0 310 L0 -35 Z" fill="#fff" data-c="#66bb6a"/>
+    <circle cx="-66" cy="-100" r="38" fill="#fff"/>
+    <circle cx="66" cy="-100" r="38" fill="#fff"/>
+    <circle cx="-61" cy="-96" r="20" fill="#2b2b2b"/>
+    <circle cx="61" cy="-96" r="20" fill="#2b2b2b"/>
+    <circle cx="-54" cy="-104" r="7" fill="#fff" stroke="none"/>
+    <circle cx="68" cy="-104" r="7" fill="#fff" stroke="none"/>
+    <path d="M-82 30 Q0 116 82 30"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fdf0d5">
+<title>Wichtel</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="805" rx="560" ry="130" fill="#fff" data-c="#8bd46a"/>
+  <!-- Pilz -->
+  <path d="M560 722 C572 640 562 590 556 545 L666 545 C660 590 650 640 662 722 Z" fill="#fff" data-c="#fff3e0"/>
+  <path d="M455 548 C455 372 767 372 767 548 Q611 590 455 548 Z" fill="#fff" data-c="#ef5350"/>
+  <circle cx="540" cy="478" r="26" fill="#fff"/>
+  <circle cx="640" cy="452" r="30" fill="#fff"/>
+  <circle cx="708" cy="512" r="22" fill="#fff"/>
+  <!-- Stiefel -->
+  <ellipse cx="210" cy="740" rx="80" ry="44" fill="#fff" data-c="#6d4c41"/>
+  <ellipse cx="350" cy="740" rx="80" ry="44" fill="#fff" data-c="#6d4c41"/>
+  <!-- Jacke -->
+  <path d="M170 470 C140 560 140 660 160 718 L400 718 C420 660 420 560 390 470 Z" fill="#fff" data-c="#42a5f5"/>
+  <path d="M152 668 H408" stroke-width="7"/>
+  <!-- Arme -->
+  <ellipse cx="150" cy="565" rx="40" ry="80" transform="rotate(15 150 565)" fill="#fff" data-c="#1e88e5"/>
+  <ellipse cx="410" cy="565" rx="40" ry="80" transform="rotate(-15 410 565)" fill="#fff" data-c="#1e88e5"/>
+  <!-- Kopf -->
+  <ellipse cx="280" cy="350" rx="135" ry="105" fill="#fff" data-c="#ffe0bd"/>
+  <!-- Bart -->
+  <path d="M160 380 C140 500 220 610 280 645 C340 610 420 500 400 380 C370 410 320 400 280 420 C240 400 190 410 160 380 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Augen (fest) -->
+  <circle cx="212" cy="352" r="25" fill="#fff"/>
+  <circle cx="348" cy="352" r="25" fill="#fff"/>
+  <circle cx="216" cy="355" r="13" fill="#2b2b2b"/>
+  <circle cx="344" cy="355" r="13" fill="#2b2b2b"/>
+  <!-- Nase -->
+  <circle cx="280" cy="402" r="50" fill="#fff" data-c="#ffb59b"/>
+  <!-- Zipfelmütze -->
+  <path d="M130 300 C165 190 225 85 325 35 C395 15 445 55 435 110 C410 85 385 90 372 108 C400 170 425 240 430 300 Q280 340 130 300 Z" fill="#fff" data-c="#e53935"/>
+</g>
+</svg>

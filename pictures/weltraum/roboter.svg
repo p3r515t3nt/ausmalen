@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#ffe9d6">
+<title>Roboter</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Antenne -->
+  <line x1="400" y1="120" x2="400" y2="156"/>
+  <circle cx="400" cy="86" r="50" fill="#fff" data-c="#ef5350"/>
+  <!-- Ohren -->
+  <rect x="150" y="214" width="100" height="122" rx="24" fill="#fff" data-c="#ffb74d"/>
+  <rect x="550" y="214" width="100" height="122" rx="24" fill="#fff" data-c="#ffb74d"/>
+  <!-- Arme -->
+  <rect x="92" y="425" width="190" height="76" rx="38" transform="rotate(22 250 463)" fill="#fff" data-c="#b0bec5"/>
+  <rect x="518" y="425" width="190" height="76" rx="38" transform="rotate(40 550 463)" fill="#fff" data-c="#b0bec5"/>
+  <circle cx="100" cy="400" r="54" fill="#fff" data-c="#ef5350"/>
+  <circle cx="674" cy="568" r="54" fill="#fff" data-c="#ef5350"/>
+  <!-- Beine -->
+  <rect x="278" y="580" width="104" height="140" fill="#fff" data-c="#b0bec5"/>
+  <rect x="418" y="580" width="104" height="140" fill="#fff" data-c="#b0bec5"/>
+  <path d="M278 655 H382"/>
+  <path d="M418 655 H522"/>
+  <!-- Füße -->
+  <rect x="246" y="700" width="146" height="68" rx="30" fill="#fff" data-c="#4fc3f7"/>
+  <rect x="408" y="700" width="146" height="68" rx="30" fill="#fff" data-c="#4fc3f7"/>
+  <!-- Körper -->
+  <rect x="246" y="392" width="308" height="218" rx="38" fill="#fff" data-c="#ffb74d"/>
+  <rect x="286" y="432" width="228" height="140" rx="22" fill="#fff" data-c="#fff59d"/>
+  <circle cx="356" cy="502" r="50" fill="#fff" data-c="#ef5350"/>
+  <path d="M434 474 H486"/>
+  <path d="M434 502 H486"/>
+  <path d="M434 530 H486"/>
+  <!-- Kopf -->
+  <rect x="216" y="152" width="368" height="250" rx="54" fill="#fff" data-c="#4fc3f7"/>
+  <circle cx="320" cy="256" r="52" fill="#fff"/>
+  <circle cx="325" cy="259" r="26" fill="#2b2b2b"/>
+  <circle cx="335.4" cy="248.6" r="8.7" fill="#fff" stroke="none"/>
+  <circle cx="480" cy="256" r="52" fill="#fff"/>
+  <circle cx="475" cy="259" r="26" fill="#2b2b2b"/>
+  <circle cx="485.4" cy="248.6" r="8.7" fill="#fff" stroke="none"/>
+  <path d="M332 338 Q400 390 468 338"/>
+</g>
+</svg>

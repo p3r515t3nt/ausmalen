@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e4f5d4">
+<title>Tiger</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="798" rx="470" ry="84" fill="#fff" data-c="#8bd450"/>
+  <!-- Schwanz -->
+  <path d="M590 746 C704 754 778 700 770 600 L766 520 L708 524 L710 600 C714 652 680 686 600 686 Z" fill="#fff" data-c="#ff9a3c"/>
+  <path d="M769 588 L724 606 L768 628 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M741 698 L712 662 L763 662 Z" fill="#2b2b2b" stroke-width="6"/>
+  <ellipse cx="737" cy="520" rx="43" ry="64" fill="#fff" data-c="#4a3b33"/>
+  <!-- Körper -->
+  <ellipse cx="455" cy="575" rx="195" ry="180" fill="#fff" data-c="#ff9a3c"/>
+  <!-- Streifen (fest) -->
+  <path d="M561 424 L524 499 L598 452 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M629 493 L547 544 L645 535 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M650 584 L551 591 L641 628 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M619 673 L537 639 L588 707 Z" fill="#2b2b2b" stroke-width="6"/>
+  <!-- Hinterpfote -->
+  <ellipse cx="560" cy="742" rx="104" ry="38" fill="#fff" data-c="#ffb866"/>
+  <!-- Vorderbeine -->
+  <rect x="282" y="520" width="76" height="246" rx="34" fill="#fff" data-c="#ffb866"/>
+  <rect x="366" y="520" width="76" height="246" rx="34" fill="#fff" data-c="#ffb866"/>
+  <path d="M308 742 v20 M332 742 v20 M392 742 v20 M416 742 v20" stroke-width="7"/>
+  <!-- Ohren -->
+  <circle cx="204" cy="136" r="60" fill="#fff" data-c="#ff9a3c"/>
+  <circle cx="476" cy="136" r="60" fill="#fff" data-c="#ff9a3c"/>
+  <!-- Kopf -->
+  <ellipse cx="340" cy="270" rx="186" ry="166" fill="#fff" data-c="#ffa64d"/>
+  <!-- Streifen am Kopf (fest) -->
+  <path d="M326 112 L340 176 L354 112 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M270 124 L292 174 L298 115 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M410 124 L388 174 L382 115 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M160 288 L210 304 L166 320 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M520 288 L470 304 L514 320 Z" fill="#2b2b2b" stroke-width="6"/>
+  <!-- Schnauze -->
+  <ellipse cx="340" cy="348" rx="100" ry="66" fill="#fff" data-c="#fff3e0"/>
+  <!-- Augen -->
+  <circle cx="274" cy="258" r="35" fill="#fff"/>
+  <circle cx="406" cy="258" r="35" fill="#fff"/>
+  <circle cx="280" cy="262" r="19" fill="#2b2b2b"/>
+  <circle cx="400" cy="262" r="19" fill="#2b2b2b"/>
+  <circle cx="287" cy="255" r="7" fill="#fff" stroke="none"/>
+  <circle cx="407" cy="255" r="7" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund -->
+  <path d="M318 310 Q340 302 362 310 Q358 334 340 340 Q322 334 318 310 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M340 342 V358" stroke-width="7"/>
+  <path d="M292 362 Q318 386 340 358 Q362 386 388 362" stroke-width="7"/>
+</g>
+</svg>

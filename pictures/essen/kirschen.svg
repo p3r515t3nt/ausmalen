@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f2fd">
+<title>Kirschen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Stiele -->
+  <path d="M378 96 C300 160 238 270 212 410 L262 414 C286 286 340 190 424 122 Z" fill="#fff" data-c="#7cb342"/>
+  <path d="M392 110 C470 170 540 280 544 425 L594 420 C592 262 522 142 440 82 Z" fill="#fff" data-c="#7cb342"/>
+  <!-- Blätter -->
+  <path d="M446 92 C500 -8 650 -8 752 74 C682 172 540 172 446 92 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M374 92 C320 -8 170 -8 68 74 C138 172 280 172 374 92 Z" fill="#fff" data-c="#2e7d32"/>
+  <path d="M480 90 Q600 60 720 76" stroke-width="7"/>
+  <path d="M340 90 Q220 60 100 76" stroke-width="7"/>
+  <!-- Ast-Knubbel -->
+  <ellipse cx="410" cy="94" rx="58" ry="42" fill="#fff" data-c="#8d5a2b"/>
+  <!-- Kirschen -->
+  <circle cx="235" cy="565" r="180" fill="#fff" data-c="#e53935"/>
+  <circle cx="565" cy="580" r="180" fill="#fff" data-c="#c62828"/>
+  <!-- Mulden und Glanz -->
+  <path d="M202 404 Q237 428 272 404" stroke-width="7"/>
+  <path d="M534 418 Q569 442 604 418" stroke-width="7"/>
+  <path d="M92 540 Q98 470 142 432"/>
+  <path d="M700 520 Q690 470 660 440"/>
+  <!-- Gesichter -->
+  <circle cx="175" cy="560" r="36" fill="#fff"/>
+  <circle cx="295" cy="560" r="36" fill="#fff"/>
+  <circle cx="182" cy="565" r="19" fill="#2b2b2b"/>
+  <circle cx="302" cy="565" r="19" fill="#2b2b2b"/>
+  <circle cx="189" cy="558" r="7" fill="#fff" stroke="none"/>
+  <circle cx="309" cy="558" r="7" fill="#fff" stroke="none"/>
+  <path d="M203 632 Q235 664 267 632"/>
+  <circle cx="507" cy="578" r="36" fill="#fff"/>
+  <circle cx="627" cy="578" r="36" fill="#fff"/>
+  <circle cx="500" cy="583" r="19" fill="#2b2b2b"/>
+  <circle cx="620" cy="583" r="19" fill="#2b2b2b"/>
+  <circle cx="507" cy="576" r="7" fill="#fff" stroke="none"/>
+  <circle cx="627" cy="576" r="7" fill="#fff" stroke="none"/>
+  <path d="M535 650 Q567 682 599 650"/>
+</g>
+</svg>

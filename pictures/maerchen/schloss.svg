@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6efff">
+<title>Schloss</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Hügel -->
+  <ellipse cx="400" cy="810" rx="560" ry="150" fill="#fff" data-c="#8bd46a"/>
+  <!-- Mittelturm -->
+  <rect x="315" y="245" width="170" height="200" fill="#fff" data-c="#e1d5f7"/>
+  <path d="M280 255 L400 115 L520 255 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Fahne -->
+  <line x1="400" y1="115" x2="400" y2="30"/>
+  <path d="M400 34 Q438 20 468 40 Q498 58 528 40 V108 Q498 126 468 108 Q438 90 400 102 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Seitentürme -->
+  <rect x="80" y="320" width="190" height="400" fill="#fff" data-c="#ffd9e6"/>
+  <rect x="530" y="320" width="190" height="400" fill="#fff" data-c="#ffd9e6"/>
+  <path d="M48 328 L175 125 L302 328 Z" fill="#fff" data-c="#7e57c2"/>
+  <path d="M498 328 L625 125 L752 328 Z" fill="#fff" data-c="#7e57c2"/>
+  <!-- Mauer mit Zinnen -->
+  <path d="M250 720 V385 h60 v42 h60 v-42 h60 v42 h60 v-42 h60 V720 Z" fill="#fff" data-c="#ffe9b0"/>
+  <!-- Tor -->
+  <path d="M335 720 V585 A65 65 0 0 1 465 585 V720 Z" fill="#fff" data-c="#a9713c"/>
+  <path d="M400 522 V720" stroke-width="7"/>
+  <circle cx="382" cy="630" r="7" fill="#2b2b2b"/>
+  <circle cx="418" cy="630" r="7" fill="#2b2b2b"/>
+  <!-- Fenster -->
+  <path d="M140 525 V448 A35 35 0 0 1 210 448 V525 Z" fill="#fff" data-c="#81d4fa"/>
+  <path d="M590 525 V448 A35 35 0 0 1 660 448 V525 Z" fill="#fff" data-c="#81d4fa"/>
+  <circle cx="400" cy="322" r="49" fill="#fff" data-c="#81d4fa"/>
+  <!-- Steine (feste Linien) -->
+  <path d="M100 620 h44" stroke-width="7"/>
+  <path d="M200 660 h44" stroke-width="7"/>
+  <path d="M556 660 h44" stroke-width="7"/>
+  <path d="M656 620 h44" stroke-width="7"/>
+  <path d="M276 500 h40" stroke-width="7"/>
+  <path d="M484 500 h40" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#ffe9f0">
+<title>Rose</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Blätter -->
+  <path d="M374 718 C316 608 186 578 62 622 C122 744 268 776 374 718 Z" fill="#fff" data-c="#4caf50"/>
+  <path d="M424 672 C490 557 620 532 742 572 C684 697 532 732 424 672 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M348 708 Q226 662 116 636"/>
+  <path d="M448 664 Q568 610 692 586"/>
+  <!-- Stiel mit Dornen -->
+  <path d="M371 440 L371 588 L334 606 L371 634 L371 815 L429 815 L429 772 L466 754 L429 726 L429 440 Z" fill="#fff" data-c="#2e9e58"/>
+  <!-- Kelchblätter -->
+  <path d="M326 460 Q290 520 296 574 Q356 566 400 508 Q444 566 504 574 Q510 520 474 460 Z" fill="#fff" data-c="#7cc86a"/>
+  <!-- Äußere Blütenblätter -->
+  <circle cx="400" cy="164" r="128" fill="#fff" data-c="#e53935"/>
+  <circle cx="503" cy="239" r="128" fill="#fff" data-c="#d81b3f"/>
+  <circle cx="297" cy="239" r="128" fill="#fff" data-c="#d81b3f"/>
+  <circle cx="463" cy="359" r="128" fill="#fff" data-c="#e53935"/>
+  <circle cx="337" cy="359" r="128" fill="#fff" data-c="#e53935"/>
+  <!-- Innere Blütenblätter -->
+  <circle cx="345" cy="240" r="96" fill="#fff" data-c="#ff6f91"/>
+  <circle cx="455" cy="240" r="96" fill="#fff" data-c="#ff6f91"/>
+  <circle cx="400" cy="336" r="96" fill="#fff" data-c="#ff8fab"/>
+  <!-- Mitte mit Spirale -->
+  <circle cx="400" cy="272" r="66" fill="#fff" data-c="#b71c1c"/>
+  <path d="M392 274 A10 10 0 0 1 412 274 A18 18 0 0 1 376 274 A27 27 0 0 1 430 274 A36 36 0 0 1 358 274 A43 43 0 0 1 422 235" stroke-width="7"/>
+</g>
+</svg>

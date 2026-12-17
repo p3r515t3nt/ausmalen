@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e2f6d5">
+<title>Hase</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="782" rx="440" ry="76" fill="#fff" data-c="#7ed957"/>
+  <!-- Ohren -->
+  <ellipse cx="236" cy="166" rx="64" ry="142" transform="rotate(-10 236 300)" fill="#fff" data-c="#e0c3a3"/>
+  <ellipse cx="376" cy="166" rx="64" ry="142" transform="rotate(10 376 300)" fill="#fff" data-c="#e0c3a3"/>
+  <ellipse cx="236" cy="172" rx="31" ry="102" transform="rotate(-10 236 300)" fill="#fff" data-c="#ffb3c1"/>
+  <ellipse cx="376" cy="172" rx="31" ry="102" transform="rotate(10 376 300)" fill="#fff" data-c="#ffb3c1"/>
+  <!-- Möhrengrün -->
+  <path d="M598 466 Q536 444 528 374 Q568 352 594 412 Q590 330 640 322 Q682 362 630 422 Q682 396 706 434 Q672 482 598 466 Z" fill="#fff" data-c="#4caf50"/>
+  <!-- Möhre -->
+  <path d="M540 482 Q598 446 658 482 Q652 642 598 738 Q546 642 540 482 Z" fill="#fff" data-c="#ff8a2b"/>
+  <path d="M566 540 h34" stroke-width="7"/>
+  <path d="M606 600 h30" stroke-width="7"/>
+  <path d="M574 652 h28" stroke-width="7"/>
+  <!-- Körper und Bauch -->
+  <ellipse cx="306" cy="612" rx="166" ry="150" fill="#fff" data-c="#e0c3a3"/>
+  <ellipse cx="306" cy="640" rx="100" ry="96" fill="#fff" data-c="#fff8ee"/>
+  <!-- Füße -->
+  <ellipse cx="208" cy="744" rx="84" ry="40" fill="#fff" data-c="#e0c3a3"/>
+  <ellipse cx="404" cy="744" rx="84" ry="40" fill="#fff" data-c="#e0c3a3"/>
+  <!-- rechter Arm hält die Möhre -->
+  <ellipse cx="504" cy="584" rx="78" ry="40" transform="rotate(-8 504 584)" fill="#fff" data-c="#e0c3a3"/>
+  <!-- Kopf -->
+  <ellipse cx="306" cy="388" rx="190" ry="150" fill="#fff" data-c="#e0c3a3"/>
+  <!-- Augen -->
+  <circle cx="230" cy="366" r="40" fill="#fff"/>
+  <circle cx="382" cy="366" r="40" fill="#fff"/>
+  <circle cx="237" cy="372" r="22" fill="#2b2b2b"/>
+  <circle cx="375" cy="372" r="22" fill="#2b2b2b"/>
+  <circle cx="245" cy="364" r="8" fill="#fff" stroke="none"/>
+  <circle cx="383" cy="364" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase, Mund, Zähne -->
+  <rect x="290" y="458" width="32" height="30" rx="6" fill="#fff" stroke-width="7"/>
+  <path d="M306 460 V488" stroke-width="6"/>
+  <path d="M288 420 Q306 410 324 420 Q316 438 306 440 Q296 438 288 420 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M306 440 V456" stroke-width="7"/>
+  <path d="M272 452 Q290 470 306 456 Q322 470 340 452" stroke-width="7"/>
+  <!-- Wangen -->
+  <path d="M150 430 q22 14 44 0" stroke-width="7"/>
+  <path d="M418 430 q22 14 44 0" stroke-width="7"/>
+</g>
+</svg>

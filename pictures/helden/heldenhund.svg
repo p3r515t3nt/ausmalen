@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3c4">
+<title>Heldenhund</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="756" rx="390" ry="46" fill="#fff" data-c="#8bd450"/>
+  <!-- Schwanz -->
+  <path d="M214 530 Q112 512 82 584 Q66 644 118 650 Q160 648 166 608 Q180 584 226 608 Z" fill="#fff" data-c="#a0622d"/>
+  <!-- hintere Beine -->
+  <rect x="270" y="560" width="82" height="186" rx="34" fill="#fff" data-c="#cf9a4f"/>
+  <rect x="370" y="560" width="82" height="186" rx="34" fill="#fff" data-c="#cf9a4f"/>
+  <!-- Körper -->
+  <ellipse cx="360" cy="536" rx="192" ry="116" fill="#fff" data-c="#e8b56a"/>
+  <!-- vordere Beine -->
+  <rect x="194" y="580" width="78" height="170" rx="36" fill="#fff" data-c="#e8b56a"/>
+  <rect x="452" y="580" width="78" height="170" rx="36" fill="#fff" data-c="#e8b56a"/>
+  <path d="M220 750 v-18 M246 750 v-18" stroke-width="7"/>
+  <path d="M478 750 v-18 M504 750 v-18" stroke-width="7"/>
+  <!-- Umhang -->
+  <path d="M500 424 Q420 330 300 318 Q170 308 40 248 Q92 338 50 420 Q114 446 92 512 Q200 482 300 502 Q400 520 484 486 Z" fill="#fff" data-c="#29c4c0"/>
+  <!-- Stern auf dem Umhang -->
+  <polygon points="236,340 255,379 299,386 267,416 275,459 236,439 197,459 205,416 173,386 217,379" fill="#fff" data-c="#ffd93b"/>
+  <!-- Kopf -->
+  <circle cx="548" cy="292" r="150" fill="#fff" data-c="#e8b56a"/>
+  <!-- Ohren -->
+  <path d="M430 196 Q360 200 352 290 Q350 370 398 392 Q440 360 444 290 Q446 236 430 196 Z" fill="#fff" data-c="#a0622d"/>
+  <path d="M666 196 Q736 200 744 290 Q746 370 698 392 Q656 360 652 290 Q650 236 666 196 Z" fill="#fff" data-c="#a0622d"/>
+  <!-- Augenmaske -->
+  <path d="M414 270 Q416 226 462 224 L634 224 Q680 226 682 270 Q676 312 630 312 Q584 312 548 290 Q512 312 466 312 Q420 312 414 270 Z" fill="#fff" data-c="#8e5bd9"/>
+  <!-- Schnauze -->
+  <ellipse cx="548" cy="366" rx="86" ry="62" fill="#fff" data-c="#fff1d6"/>
+  <!-- Augen (fest) -->
+  <circle cx="490" cy="268" r="33" fill="#fff"/>
+  <circle cx="606" cy="268" r="33" fill="#fff"/>
+  <circle cx="496" cy="272" r="18" fill="#2b2b2b"/>
+  <circle cx="600" cy="272" r="18" fill="#2b2b2b"/>
+  <circle cx="503" cy="265" r="6" fill="#fff" stroke="none"/>
+  <circle cx="607" cy="265" r="6" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund -->
+  <ellipse cx="548" cy="338" rx="28" ry="20" fill="#2b2b2b"/>
+  <path d="M548 358 L548 376" stroke-width="7"/>
+  <path d="M512 378 Q532 400 548 376 Q564 400 584 378" stroke-width="7"/>
+</g>
+</svg>

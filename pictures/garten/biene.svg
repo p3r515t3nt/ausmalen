@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9f1ff">
+<title>Biene</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="845" rx="620" ry="120" fill="#fff" data-c="#8bd94a"/>
+  <!-- Blumen -->
+  <path d="M136 650 C108 588 222 588 194 650 C234 594 291 693 223 700 C291 707 234 806 194 750 C222 812 108 812 136 750 C96 806 39 707 107 700 C39 693 96 594 136 650 Z" fill="#fff" data-c="#ff8fab"/>
+  <circle cx="165" cy="700" r="51" fill="#fff" data-c="#ffe066"/>
+  <path d="M690 674 C752 646 752 760 690 732 C746 772 647 829 640 761 C633 829 534 772 590 732 C528 760 528 646 590 674 C534 634 633 577 640 645 C647 577 746 634 690 674 Z" fill="#fff" data-c="#b388ff"/>
+  <circle cx="640" cy="703" r="51" fill="#fff" data-c="#ffe066"/>
+  <!-- Flügel -->
+  <ellipse cx="238" cy="204" rx="92" ry="148" transform="rotate(-24 238 204)" fill="#fff" data-c="#cfefff"/>
+  <ellipse cx="376" cy="192" rx="84" ry="138" transform="rotate(12 376 192)" fill="#fff" data-c="#e3f6ff"/>
+  <!-- Stachel -->
+  <path d="M112 385 L62 415 L112 445 Z" fill="#2b2b2b"/>
+  <!-- Körper -->
+  <ellipse cx="345" cy="415" rx="240" ry="172" fill="#fff" data-c="#ffc928"/>
+  <!-- Streifen -->
+  <path d="M178 291 A240 172 0 0 1 256 255 Q276 415 256 575 A240 172 0 0 1 178 539 Q198 415 178 291 Z" fill="#fff" data-c="#444444"/>
+  <path d="M326 244 A240 172 0 0 1 404 248 Q424 415 404 582 A240 172 0 0 1 326 586 Q346 415 326 244 Z" fill="#fff" data-c="#444444"/>
+  <!-- Fühler -->
+  <path d="M548 252 Q540 188 512 156"/>
+  <path d="M622 246 Q648 184 690 160"/>
+  <circle cx="508" cy="150" r="15" fill="#2b2b2b"/>
+  <circle cx="695" cy="157" r="15" fill="#2b2b2b"/>
+  <!-- Kopf -->
+  <circle cx="582" cy="382" r="146" fill="#fff" data-c="#ffe58a"/>
+  <circle cx="532" cy="360" r="36" fill="#fff"/>
+  <circle cx="537" cy="364" r="19" fill="#2b2b2b"/>
+  <circle cx="545" cy="356" r="6" fill="#fff" stroke="none"/>
+  <circle cx="636" cy="360" r="36" fill="#fff"/>
+  <circle cx="631" cy="364" r="19" fill="#2b2b2b"/>
+  <circle cx="639" cy="356" r="6" fill="#fff" stroke="none"/>
+  <path d="M534 422 Q584 472 634 422"/>
+  <path d="M470 414 q15 11 30 0" stroke-width="7"/>
+  <path d="M666 414 q15 11 30 0" stroke-width="7"/>
+</g>
+</svg>

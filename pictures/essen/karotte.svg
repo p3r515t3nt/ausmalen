@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6ff">
+<title>Karotte</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- kleine Möhren im Beet -->
+  <path d="M130 620 C80 590 50 520 70 470 C100 480 118 510 125 540 C115 490 120 440 140 410 C165 440 168 495 152 542 C165 505 190 480 215 472 C228 525 195 590 150 620 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M670 620 C720 590 750 520 730 470 C700 480 682 510 675 540 C685 490 680 440 660 410 C635 440 632 495 648 542 C635 505 610 480 585 472 C572 525 605 590 650 620 Z" fill="#fff" data-c="#66bb6a"/>
+  <circle cx="135" cy="676" r="100" fill="#fff" data-c="#ffa726"/>
+  <circle cx="665" cy="676" r="100" fill="#fff" data-c="#ffa726"/>
+  <!-- Erde -->
+  <path d="M-20 655 Q130 630 280 652 Q400 668 520 652 Q670 630 820 655 L820 820 L-20 820 Z" fill="#fff" data-c="#8d6e63"/>
+  <!-- Grün -->
+  <path d="M351 350.3 Q280.7 364.2 280.2 268.2 Q213 265.1 228.3 187.2 Q172.2 161.2 195.7 92.3 Q268.5 91.3 275.9 152.7 Q354.6 162.2 336.8 227.1 Q428 257.2 393 319.7 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M350.8 305.9 L230.9 140.8" stroke-width="7"/>
+  <path d="M407 319.7 Q372 257.2 463.2 227.1 Q445.4 162.2 524.1 152.7 Q531.5 91.3 604.3 92.3 Q627.8 161.2 571.7 187.2 Q587 265.1 519.8 268.2 Q519.3 364.2 449 350.3 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M449.2 305.9 L569.1 140.8" stroke-width="7"/>
+  <path d="M374 335 Q301.2 304.5 362 225.2 Q305 182.5 368.1 127.6 Q335.4 72.7 400 30 Q464.6 72.7 431.9 127.6 Q495 182.5 438 225.2 Q498.8 304.5 426 335 Z" fill="#fff" data-c="#7cb342"/>
+  <path d="M400 298.4 L400 91" stroke-width="7"/>
+  <!-- Karotte -->
+  <path d="M268 335 C268 282 532 282 532 335 C542 480 472 660 400 748 C328 660 258 480 268 335 Z" fill="#fff" data-c="#ff8f00"/>
+  <path d="M290 368 q40 12 78 2" stroke-width="7"/>
+  <path d="M498 548 q-34 12 -66 2" stroke-width="7"/>
+  <path d="M322 602 q30 11 58 2" stroke-width="7"/>
+  <path d="M452 656 q-24 9 -46 2" stroke-width="7"/>
+  <!-- Gesicht -->
+  <circle cx="350" cy="440" r="38" fill="#fff"/>
+  <circle cx="450" cy="440" r="38" fill="#fff"/>
+  <circle cx="356" cy="445" r="20" fill="#2b2b2b"/>
+  <circle cx="444" cy="445" r="20" fill="#2b2b2b"/>
+  <circle cx="363" cy="438" r="7" fill="#fff" stroke="none"/>
+  <circle cx="451" cy="438" r="7" fill="#fff" stroke="none"/>
+  <path d="M368 505 Q400 538 432 505"/>
+</g>
+</svg>

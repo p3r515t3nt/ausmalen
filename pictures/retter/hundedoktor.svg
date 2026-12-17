@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e8f5e9">
+<title>Hundedoktor</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="752" rx="395" ry="60" fill="#fff" data-c="#b3d9f2"/>
+  <!-- Schwanz -->
+  <ellipse cx="135" cy="650" rx="42" ry="92" transform="rotate(-50 135 650)" fill="#fff" data-c="#b5651d"/>
+  <!-- Körper -->
+  <ellipse cx="320" cy="580" rx="155" ry="170" fill="#fff" data-c="#fff8e7"/>
+  <!-- Füße -->
+  <ellipse cx="245" cy="738" rx="68" ry="34" fill="#fff" data-c="#b5651d"/>
+  <ellipse cx="395" cy="738" rx="68" ry="34" fill="#fff" data-c="#b5651d"/>
+  <!-- linker Arm -->
+  <ellipse cx="178" cy="570" rx="42" ry="86" transform="rotate(12 178 570)" fill="#fff" data-c="#c47a3a"/>
+  <!-- Arztkoffer -->
+  <path d="M548 552 Q548 455 628 455 Q708 455 708 552 L662 552 Q662 500 628 500 Q594 500 594 552 Z" fill="#fff" data-c="#6d4c41"/>
+  <rect x="485" y="545" width="285" height="195" rx="28" fill="#fff" data-c="#e53935"/>
+  <polygon points="603,580 653,580 653,618 691,618 691,668 653,668 653,706 603,706 603,668 565,668 565,618 603,618" fill="#fff" data-c="#f4f7fb"/>
+  <!-- rechter Arm -->
+  <ellipse cx="470" cy="528" rx="88" ry="38" transform="rotate(10 470 528)" fill="#fff" data-c="#c47a3a"/>
+  <!-- Kopf -->
+  <ellipse cx="320" cy="295" rx="188" ry="158" fill="#fff" data-c="#c47a3a"/>
+  <!-- Blesse und Schnauze -->
+  <path d="M320 200 C338 250 345 310 405 345 C440 410 400 452 320 452 C240 452 200 410 235 345 C295 310 302 250 320 200 Z" fill="#fff" data-c="#fff8e7"/>
+  <!-- Stirnband mit Spiegel -->
+  <path d="M160 226 Q320 172 480 226 L482 277 Q320 223 158 277 Z" fill="#fff" data-c="#5d4037"/>
+  <circle cx="320" cy="200" r="60" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="320" cy="200" r="22"/>
+  <!-- Ohren -->
+  <path d="M168 225 C100 245 62 380 102 450 C132 490 192 460 197 390 C200 330 192 270 168 225 Z" fill="#fff" data-c="#7b3f17"/>
+  <path d="M472 225 C540 245 578 380 538 450 C508 490 448 460 443 390 C440 330 448 270 472 225 Z" fill="#fff" data-c="#7b3f17"/>
+  <!-- Augen (fest) -->
+  <circle cx="248" cy="320" r="40" fill="#fff"/>
+  <circle cx="392" cy="320" r="40" fill="#fff"/>
+  <circle cx="256" cy="325" r="21" fill="#2b2b2b"/>
+  <circle cx="384" cy="325" r="21" fill="#2b2b2b"/>
+  <circle cx="263" cy="317" r="8" fill="#fff" stroke="none"/>
+  <circle cx="391" cy="317" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="320" cy="374" rx="27" ry="18" fill="#2b2b2b"/>
+  <path d="M320 392 L320 406" stroke-width="7"/>
+  <path d="M290 406 Q305 426 320 406 Q335 426 350 406" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f0ff">
+<title>Prinzessin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Haare hinten -->
+  <path d="M400 85 C215 85 170 250 190 380 C200 450 180 520 140 570 C215 590 285 560 310 500 L490 500 C515 560 585 590 660 570 C620 520 600 450 610 380 C630 250 585 85 400 85 Z" fill="#fff" data-c="#a9713c"/>
+  <!-- Rock -->
+  <path d="M335 450 C250 500 130 640 96 742 Q400 800 704 742 C670 640 550 500 465 450 Z" fill="#fff" data-c="#ff8fc7"/>
+  <!-- Saum -->
+  <path d="M118 686 Q400 742 682 686 L704 742 Q400 800 96 742 Z" fill="#fff" data-c="#ffc1e3"/>
+  <!-- Arme -->
+  <ellipse cx="264" cy="514" rx="40" ry="86" transform="rotate(24 264 514)" fill="#fff" data-c="#ffe0bd"/>
+  <ellipse cx="536" cy="514" rx="40" ry="86" transform="rotate(-24 536 514)" fill="#fff" data-c="#ffe0bd"/>
+  <!-- Oberteil -->
+  <path d="M330 390 L470 390 L476 474 Q400 500 324 474 Z" fill="#fff" data-c="#f06292"/>
+  <!-- Puffärmel -->
+  <circle cx="302" cy="430" r="52" fill="#fff" data-c="#ffc1e3"/>
+  <circle cx="498" cy="430" r="52" fill="#fff" data-c="#ffc1e3"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="255" r="142" fill="#fff" data-c="#ffe0bd"/>
+  <!-- Pony -->
+  <path d="M262 250 C255 150 320 108 400 108 C480 108 545 150 538 250 C500 235 470 200 455 165 C420 215 330 245 262 250 Z" fill="#fff" data-c="#a9713c"/>
+  <!-- Krone -->
+  <path d="M318 150 L300 52 L352 100 L400 38 L448 100 L500 52 L482 150 Z" fill="#fff" data-c="#ffca28"/>
+  <circle cx="400" cy="112" r="13" fill="#fff"/>
+  <!-- Gesicht (fest) -->
+  <ellipse cx="345" cy="290" rx="17" ry="23" fill="#2b2b2b"/>
+  <ellipse cx="455" cy="290" rx="17" ry="23" fill="#2b2b2b"/>
+  <circle cx="351" cy="282" r="7" fill="#fff" stroke="none"/>
+  <circle cx="461" cy="282" r="7" fill="#fff" stroke="none"/>
+  <path d="M372 340 Q400 364 428 340" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3ff">
+<title>Krone</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Kissen -->
+  <path d="M120 640 Q400 604 680 640 C750 640 772 680 752 712 C772 750 740 778 680 772 Q400 796 120 772 C60 778 28 750 48 712 C28 680 50 640 120 640 Z" fill="#fff" data-c="#9c6ade"/>
+  <path d="M126 676 Q150 708 128 740"/>
+  <path d="M674 676 Q650 708 672 740"/>
+  <!-- Krone mit drei Zacken und Kugeln -->
+  <path d="M150 580 L96 292 A40 40 0 1 1 144 292 L265 425 L376 202 A40 40 0 1 1 424 202 L535 425 L656 292 A40 40 0 1 1 704 292 L650 580 Z" fill="#fff" data-c="#ffd54f"/>
+  <!-- Stirnband -->
+  <rect x="128" y="524" width="544" height="122" rx="34" fill="#fff" data-c="#ffa726"/>
+  <!-- Edelsteine -->
+  <circle cx="400" cy="408" r="60" fill="#fff" data-c="#e53935"/>
+  <circle cx="232" cy="585" r="49" fill="#fff" data-c="#29b6f6"/>
+  <circle cx="568" cy="585" r="49" fill="#fff" data-c="#66bb6a"/>
+  <!-- Glanz und Perlen (fest) -->
+  <path d="M370 390 Q378 370 398 366" stroke-width="7"/>
+  <path d="M210 572 Q216 558 230 554" stroke-width="7"/>
+  <path d="M546 572 Q552 558 566 554" stroke-width="7"/>
+  <circle cx="400" cy="585" r="18" fill="#fff"/>
+  <circle cx="322" cy="585" r="10" fill="#2b2b2b"/>
+  <circle cx="478" cy="585" r="10" fill="#2b2b2b"/>
+</g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3d6">
+<title>Feuerwehrhund</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="752" rx="395" ry="62" fill="#fff" data-c="#9ccc65"/>
+  <!-- Wasserstrahl -->
+  <path d="M650 380 C628 310 596 250 604 186 Q612 128 664 146 Q692 92 734 138 Q796 134 782 200 Q802 252 762 294 C744 340 720 370 696 398 Z" fill="#fff" data-c="#64b5f6"/>
+  <path d="M668 330 Q650 260 664 210" stroke-width="7"/>
+  <path d="M704 330 Q730 270 726 206" stroke-width="7"/>
+  <!-- Schlauch -->
+  <path d="M562 515 C565 640 610 745 810 745 L810 688 C660 688 622 600 618 505 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- Spritzdüse -->
+  <path d="M561 504 L650 373 L694 399 L623 540 Z" fill="#fff" data-c="#b0bec5"/>
+  <!-- Schwanz -->
+  <ellipse cx="135" cy="650" rx="44" ry="95" transform="rotate(-50 135 650)" fill="#fff" data-c="#a9682c"/>
+  <!-- Körper -->
+  <ellipse cx="320" cy="585" rx="165" ry="170" fill="#fff" data-c="#c98a45"/>
+  <!-- Bauch -->
+  <ellipse cx="320" cy="612" rx="95" ry="118" fill="#fff" data-c="#ffe2b8"/>
+  <!-- Füße -->
+  <ellipse cx="245" cy="738" rx="70" ry="36" fill="#fff" data-c="#8d5524"/>
+  <ellipse cx="395" cy="738" rx="70" ry="36" fill="#fff" data-c="#8d5524"/>
+  <!-- Arme -->
+  <ellipse cx="180" cy="572" rx="42" ry="86" transform="rotate(12 180 572)" fill="#fff" data-c="#a9682c"/>
+  <ellipse cx="515" cy="512" rx="100" ry="40" transform="rotate(-4 515 512)" fill="#fff" data-c="#a9682c"/>
+  <!-- Kopf -->
+  <ellipse cx="320" cy="310" rx="195" ry="160" fill="#fff" data-c="#c98a45"/>
+  <!-- Schlappohren -->
+  <path d="M165 215 C95 235 60 370 100 440 C130 480 190 450 195 380 C198 320 190 260 165 215 Z" fill="#fff" data-c="#8d5524"/>
+  <path d="M475 215 C545 235 580 370 540 440 C510 480 450 450 445 380 C442 320 450 260 475 215 Z" fill="#fff" data-c="#8d5524"/>
+  <!-- Helm -->
+  <path d="M150 238 C150 88 490 88 490 238 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M283 226 L283 120 Q320 88 357 120 L357 226 Z" fill="#fff" data-c="#ffd54f"/>
+  <path d="M120 236 Q320 190 520 236 Q536 258 520 277 Q320 236 120 277 Q104 258 120 236 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- Schnauze -->
+  <ellipse cx="320" cy="402" rx="92" ry="60" fill="#fff" data-c="#ffe2b8"/>
+  <!-- Augen (fest) -->
+  <circle cx="243" cy="326" r="42" fill="#fff"/>
+  <circle cx="397" cy="326" r="42" fill="#fff"/>
+  <circle cx="251" cy="331" r="22" fill="#2b2b2b"/>
+  <circle cx="389" cy="331" r="22" fill="#2b2b2b"/>
+  <circle cx="259" cy="322" r="8" fill="#fff" stroke="none"/>
+  <circle cx="397" cy="322" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="320" cy="372" rx="27" ry="18" fill="#2b2b2b"/>
+  <path d="M320 390 L320 406" stroke-width="7"/>
+  <path d="M288 406 Q304 426 320 406 Q336 426 352 406" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f6ff">
+<title>Quietscheente</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Schaumblasen -->
+  <circle cx="520" cy="115" r="52" fill="#fff" data-c="#d6f0ff"/>
+  <circle cx="650" cy="215" r="66" fill="#fff" data-c="#bfe6ff"/>
+  <circle cx="728" cy="90" r="52" fill="#fff" data-c="#d6f0ff"/>
+  <path d="M492 100 Q500 82 518 78" stroke-width="7"/>
+  <path d="M612 195 Q622 170 648 164" stroke-width="7"/>
+  <path d="M702 76 Q709 60 725 56" stroke-width="7"/>
+  <!-- Schnabel -->
+  <path d="M180 246 C120 232 48 258 32 304 C22 334 46 356 84 364 C118 371 152 372 174 368 C188 330 188 286 180 246 Z" fill="#fff" data-c="#ff9f43"/>
+  <path d="M42 318 Q104 340 166 322"/>
+  <!-- Körper -->
+  <path d="M752 372 C772 470 745 600 645 665 C565 712 335 720 245 660 C165 605 155 500 205 440 C285 400 425 430 525 470 C615 490 692 450 752 372 Z" fill="#fff" data-c="#ffd93b"/>
+  <!-- Flügel -->
+  <path d="M370 530 C400 480 520 470 640 500 C620 590 500 640 410 610 C370 595 355 560 370 530 Z" fill="#fff" data-c="#ffb300"/>
+  <path d="M500 590 Q545 575 565 540"/>
+  <!-- Kopf -->
+  <path d="M292 137 C280 100 300 80 322 92"/>
+  <path d="M306 136 C314 108 336 102 346 118"/>
+  <circle cx="300" cy="295" r="160" fill="#fff" data-c="#ffe55c"/>
+  <circle cx="250" cy="262" r="40" fill="#fff"/>
+  <circle cx="242" cy="266" r="22" fill="#2b2b2b"/>
+  <circle cx="250" cy="257" r="8" fill="#fff" stroke="none"/>
+  <!-- Wasser -->
+  <path d="M-20 670 Q30 640 80 670 T180 670 T280 670 T380 670 T480 670 T580 670 T680 670 T780 670 T880 670 L880 820 L-20 820 Z" fill="#fff" data-c="#4fb7e8"/>
+  <path d="M110 740 q40 -22 80 0"/>
+  <path d="M360 748 q40 -22 80 0"/>
+  <path d="M600 738 q40 -22 80 0"/>
+</g>
+</svg>

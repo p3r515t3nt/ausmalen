@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3e4">
+<title>Waschbär</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="754" rx="392" ry="62" fill="#fff" data-c="#8bd450"/>
+  <!-- Ringelschwanz (von der Spitze zum Körper) -->
+  <circle cx="151" cy="420" r="62" fill="#fff" data-c="#5f6470"/>
+  <circle cx="158" cy="500" r="66" fill="#fff" data-c="#c3c7cf"/>
+  <circle cx="192" cy="572" r="66" fill="#fff" data-c="#5f6470"/>
+  <circle cx="248" cy="628" r="66" fill="#fff" data-c="#c3c7cf"/>
+  <circle cx="320" cy="662" r="66" fill="#fff" data-c="#5f6470"/>
+  <!-- Winkender Arm (hinter dem Kopf) -->
+  <ellipse cx="628" cy="482" rx="46" ry="92" transform="rotate(40 628 482)" fill="#fff" data-c="#5f6470"/>
+  <!-- Körper -->
+  <ellipse cx="470" cy="590" rx="150" ry="160" fill="#fff" data-c="#a2a7b2"/>
+  <!-- Bauch -->
+  <ellipse cx="470" cy="612" rx="92" ry="112" fill="#fff" data-c="#eef0f4"/>
+  <!-- Arm -->
+  <ellipse cx="362" cy="566" rx="46" ry="84" transform="rotate(12 362 566)" fill="#fff" data-c="#5f6470"/>
+  <!-- Füße -->
+  <ellipse cx="400" cy="728" rx="64" ry="38" fill="#fff" data-c="#5f6470"/>
+  <ellipse cx="540" cy="728" rx="64" ry="38" fill="#fff" data-c="#5f6470"/>
+  <!-- Ohren -->
+  <path d="M282 236 L270 80 Q274 52 302 66 L432 150 Z" fill="#fff" data-c="#5f6470"/>
+  <path d="M658 236 L670 80 Q666 52 638 66 L508 150 Z" fill="#fff" data-c="#5f6470"/>
+  <!-- Kopf -->
+  <path d="M470 118 C590 118 680 200 700 318 C650 410 560 452 470 452 C380 452 290 410 240 318 C260 200 350 118 470 118 Z" fill="#fff" data-c="#a2a7b2"/>
+  <!-- Maske -->
+  <ellipse cx="360" cy="300" rx="90" ry="62" transform="rotate(-12 360 300)" fill="#fff" data-c="#5f6470"/>
+  <ellipse cx="580" cy="300" rx="90" ry="62" transform="rotate(12 580 300)" fill="#fff" data-c="#5f6470"/>
+  <!-- Schnauze -->
+  <ellipse cx="470" cy="372" rx="84" ry="62" fill="#fff" data-c="#eef0f4"/>
+  <!-- Augen (fest) -->
+  <circle cx="366" cy="294" r="40" fill="#fff"/>
+  <circle cx="574" cy="294" r="40" fill="#fff"/>
+  <circle cx="373" cy="298" r="22" fill="#2b2b2b"/>
+  <circle cx="567" cy="298" r="22" fill="#2b2b2b"/>
+  <circle cx="381" cy="289" r="8" fill="#fff" stroke="none"/>
+  <circle cx="575" cy="289" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund (fest) -->
+  <ellipse cx="470" cy="342" rx="27" ry="19" fill="#2b2b2b"/>
+  <path d="M470 361 L470 376" stroke-width="7"/>
+  <path d="M440 378 Q456 396 470 376 Q484 396 500 378" stroke-width="7"/>
+</g>
+</svg>

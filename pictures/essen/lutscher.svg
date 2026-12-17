@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#f3e5f5">
+<title>Lutscher</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Stiel -->
+  <rect x="365" y="540" width="70" height="250" rx="24" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Bonbon: acht Wirbelstreifen -->
+  <path d="M400.0 28.0 A272 272 0 0 1 592.3 107.7 Q388.5 81.5 393.7 180.2 L310.8 219.7 Q237.4 153.6 400.0 28.0 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M592.3 107.7 A272 272 0 0 1 672.0 300.0 Q546.4 137.4 480.3 210.8 L393.7 180.2 Q388.5 81.5 592.3 107.7 Z" fill="#fff" data-c="#ffa726"/>
+  <path d="M672.0 300.0 A272 272 0 0 1 592.3 492.3 Q618.5 288.5 519.8 293.7 L480.3 210.8 Q546.4 137.4 672.0 300.0 Z" fill="#fff" data-c="#ffee58"/>
+  <path d="M592.3 492.3 A272 272 0 0 1 400.0 572.0 Q562.6 446.4 489.2 380.3 L519.8 293.7 Q618.5 288.5 592.3 492.3 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M400.0 572.0 A272 272 0 0 1 207.7 492.3 Q411.5 518.5 406.3 419.8 L489.2 380.3 Q562.6 446.4 400.0 572.0 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M207.7 492.3 A272 272 0 0 1 128.0 300.0 Q253.6 462.6 319.7 389.2 L406.3 419.8 Q411.5 518.5 207.7 492.3 Z" fill="#fff" data-c="#5c6bc0"/>
+  <path d="M128.0 300.0 A272 272 0 0 1 207.7 107.7 Q181.5 311.5 280.2 306.3 L319.7 389.2 Q253.6 462.6 128.0 300.0 Z" fill="#fff" data-c="#ab47bc"/>
+  <path d="M207.7 107.7 A272 272 0 0 1 400.0 28.0 Q237.4 153.6 310.8 219.7 L280.2 306.3 Q181.5 311.5 207.7 107.7 Z" fill="#fff" data-c="#f06292"/>
+  <!-- Mitte mit Gesicht -->
+  <circle cx="400" cy="300" r="132" fill="#fff" data-c="#fff8e1"/>
+  <circle cx="352" cy="284" r="38" fill="#fff"/>
+  <circle cx="448" cy="284" r="38" fill="#fff"/>
+  <circle cx="358" cy="289" r="20" fill="#2b2b2b"/>
+  <circle cx="442" cy="289" r="20" fill="#2b2b2b"/>
+  <circle cx="366" cy="281" r="7" fill="#fff" stroke="none"/>
+  <circle cx="450" cy="281" r="7" fill="#fff" stroke="none"/>
+  <path d="M372 346 Q400 376 428 346"/>
+  <!-- Schleife -->
+  <path d="M400 650 C340 578 228 584 238 650 C228 716 340 722 400 650 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M400 650 C460 578 572 584 562 650 C572 716 460 722 400 650 Z" fill="#fff" data-c="#4fc3f7"/>
+  <circle cx="400" cy="650" r="48" fill="#fff" data-c="#0288d1"/>
+</g>
+</svg>
