@@ -252,6 +252,10 @@ button {
 .stack > * { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .stack .l-brush, .stack .l-line { pointer-events: none; }
 .stack .l-line { mix-blend-mode: multiply; }
+/* Nur ausmalbare Flächen nehmen Tipps an. Augen, Zähne, Gesichtslinien usw. lassen den Tipp
+   zur Fläche darunter durch – sonst „passiert nichts“, wenn das Kind genau darauf tippt. */
+.stack .l-fill * { pointer-events: none; }
+.stack .l-fill [data-i] { pointer-events: auto; }
 
 /* ---------- Malen ---------- */
 #paint {
@@ -280,6 +284,9 @@ button {
 #sheet .stack { border-radius: 0; }
 /* Sicherung: Knöpfe liegen immer über dem Bild – ein Tipp auf einen Knopf trifft nie das Bild darunter */
 #topbar, #tools, #palette { position: relative; z-index: 2; }
+/* Knöpfe auf dem Malbildschirm: kein Verschieben/Zoomen durch den Browser, damit jeder Tipp ankommt */
+#paint button, .gear, .wide.hold { touch-action: none; }
+.hold.ready { box-shadow: 0 0 0 5px #4cd964, 0 5px 0 rgba(0, 0, 0, .2); }
 #stage { position: relative; z-index: 1; overflow: hidden; }
 
 #tools { grid-area: tools; display: flex; justify-content: center; gap: 12px; padding: 6px 10px 10px; }
@@ -347,9 +354,10 @@ button {
 /* ---------- Effekte ---------- */
 #fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 20; }
 #toast {
+  pointer-events: none; /* Hinweise dürfen nie Tipps schlucken */
   position: fixed;
   left: 50%;
-  bottom: calc(24px + var(--safe-b));
+  top: calc(12px + var(--safe-t));
   transform: translateX(-50%);
   background: #24303a;
   color: #fff;

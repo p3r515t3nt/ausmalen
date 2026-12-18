@@ -41,7 +41,9 @@ for (const cat of CATEGORIES) {
         return attrs;
       }, state))
       .join('');
-    pics.push({ id: `${cat.id}/${name}`, cat: cat.id, name: titleOf(res.svg), bg: res.svg.attrs['data-bg'] || '#dff3ff', n: state.i, svg: inner });
+    // h: Kennung der Flächen-Struktur – ändert sich ein Bild, passen gespeicherte Farben nicht mehr und werden verworfen
+    const h = crypto.createHash('sha1').update(inner).digest('hex').slice(0, 6);
+    pics.push({ id: `${cat.id}/${name}`, cat: cat.id, name: titleOf(res.svg), bg: res.svg.attrs['data-bg'] || '#dff3ff', n: state.i, h, svg: inner });
   }
 }
 const cats = CATEGORIES.map(({ id, name, emoji, color }) => ({ id, name, emoji, color })).filter((c) => pics.some((p) => p.cat === c.id));
