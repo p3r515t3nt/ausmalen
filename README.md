@@ -1,6 +1,6 @@
-# Ausmalen für David
+# Ausmalen für Amanda, Adam, David und das Baby
 
-Ausmal-App für David (und andere kleine Kinder ab ca. 2 Jahren): Bild aussuchen, Farbe antippen, Fläche antippen, fertig.
+Ausmal-App für Amanda, Adam, David und das Baby (für kleine Kinder ab ca. 2 Jahren): Bild aussuchen, Farbe antippen, Fläche antippen, fertig.
 Läuft auf jedem Handy und Tablet im Browser und lässt sich wie eine normale App auf den Startbildschirm legen.
 Nach dem ersten Öffnen funktioniert sie auch ohne Internet.
 
