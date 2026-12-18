@@ -1,4 +1,4 @@
-/* Ausmalen für David — App-Logik (ohne Abhängigkeiten) */
+/* Ausmalen für Amanda, Adam, David und das Baby — App-Logik (ohne Abhängigkeiten) */
 (() => {
   'use strict';
 
