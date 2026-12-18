@@ -1,5 +1,5 @@
 /* automatisch erzeugt von tools/build.mjs */
-const CACHE = 'ausmalen-12a79076';
+const CACHE = 'ausmalen-cf374265';
 const ASSETS = ["./","index.html","style.css","app.js","pictures.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","icons/apple-touch-icon.png"];
 self.addEventListener('install', (e) => {
   // cache: 'reload' – immer frisch vom Server holen, nie eine alte Datei aus dem Browser-Zwischenspeicher übernehmen
