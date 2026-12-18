@@ -5,11 +5,7 @@
   "lang": "de",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "fullscreen",
-  "display_override": [
-    "fullscreen",
-    "standalone"
-  ],
+  "display": "standalone",
   "orientation": "any",
   "background_color": "#d9f4ff",
   "theme_color": "#ffb703",
