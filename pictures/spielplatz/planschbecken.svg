@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d4f1ff">
+<title>Planschbecken</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <path d="M690 18 V4 M690 190 V204 M604 104 H590 M776 104 H790 M630 44 L620 34 M750 164 L760 174 M750 44 L760 34 M630 164 L620 174" stroke-width="8"/>
+  <circle cx="690" cy="104" r="60" fill="#fff" data-c="#ffd23f"/>
+  <!-- Wolke -->
+  <path d="M70 190 Q30 150 80 128 Q90 76 150 86 Q190 46 240 80 Q300 76 300 128 Q336 170 290 190 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Wiese -->
+  <path d="M-20 330 Q400 280 820 330 V820 H-20 Z" fill="#fff" data-c="#7ed957"/>
+  <!-- Becken: Seitenwand -->
+  <path d="M30 478 A370 196 0 0 1 770 478 V574 A370 196 0 0 1 30 574 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Becken: oberer Ring -->
+  <ellipse cx="400" cy="478" rx="370" ry="196" fill="#fff" data-c="#ff7043"/>
+  <!-- Wasser -->
+  <ellipse cx="400" cy="488" rx="300" ry="142" fill="#fff" data-c="#4fc3f7"/>
+  <!-- Wellen (fest) -->
+  <path d="M170 560 q20 -16 40 0 t40 0" stroke-width="7"/>
+  <path d="M330 600 q20 -16 40 0 t40 0" stroke-width="7"/>
+  <path d="M370 400 q20 -16 40 0 t40 0" stroke-width="7"/>
+  <!-- Wasserball -->
+  <circle cx="250" cy="452" r="104" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M250 348 Q176 452 250 556 A104 104 0 0 1 250 348 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M250 348 Q324 452 250 556 A104 104 0 0 0 250 348 Z" fill="#fff" data-c="#2196f3"/>
+  <circle cx="250" cy="356" r="14" fill="#fff"/>
+  <path d="M152 520 Q200 548 250 540 Q300 548 348 520" stroke-width="7"/>
+  <!-- Ente: Körper -->
+  <path d="M440 500 Q436 410 520 410 L600 420 Q640 360 690 380 Q676 420 660 440 Q680 540 580 566 Q470 576 440 500 Z" fill="#fff" data-c="#ffeb3b"/>
+  <path d="M512 466 Q560 510 620 470" stroke-width="7"/>
+  <!-- Ente: Kopf -->
+  <circle cx="512" cy="350" r="78" fill="#fff" data-c="#ffeb3b"/>
+  <!-- Ente: Schnabel -->
+  <path d="M470 340 Q372 328 364 380 Q374 428 474 410 Q496 374 470 340 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M372 382 Q420 386 470 378" stroke-width="6"/>
+  <!-- Ente: Auge -->
+  <circle cx="512" cy="328" r="16" fill="#2b2b2b"/>
+  <circle cx="517" cy="322" r="6" fill="#fff" stroke="none"/>
+  <path d="M542 362 q12 6 24 0" stroke-width="6"/>
+  <!-- Wellen am Entenbauch (fest) -->
+  <path d="M430 548 Q470 570 510 556 Q560 584 610 560 Q650 576 690 552" stroke-width="7"/>
+</g>
+</svg>

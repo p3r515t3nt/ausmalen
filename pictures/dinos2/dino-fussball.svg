@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3ff">
+<title>Dino spielt Fußball</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="98" cy="100" r="62" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wolke -->
+  <path d="M600 170 Q562 170 562 136 Q562 102 604 102 Q616 56 666 56 Q710 56 724 94 Q774 90 778 134 Q780 170 742 170 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Rasen -->
+  <ellipse cx="400" cy="830" rx="540" ry="170" fill="#fff" data-c="#8bc34a"/>
+  <!-- Schwanz -->
+  <path d="M196 466 C130 508 80 570 44 650 Q36 690 76 680 C150 650 214 620 264 590 Z" fill="#fff" data-c="#fb8c00"/>
+  <!-- Rückenzacken (eine Fläche) -->
+  <path d="M258 346 L166 268 L192 384 L80 360 L156 452 L56 484 L168 536 L244 480 Z" fill="#fff" data-c="#ffee58"/>
+  <!-- Standbein (hinten) -->
+  <path d="M196 580 C196 536 292 536 292 580 L292 708 Q328 708 336 728 Q342 756 310 756 L202 756 Q180 756 184 730 Z" fill="#fff" data-c="#fb8c00"/>
+  <!-- Körper -->
+  <ellipse cx="282" cy="480" rx="136" ry="156" fill="#fff" data-c="#ffa726"/>
+  <!-- Bauch -->
+  <ellipse cx="322" cy="502" rx="70" ry="110" transform="rotate(12 322 502)" fill="#fff" data-c="#fff59d"/>
+  <!-- Ball -->
+  <circle cx="600" cy="590" r="150" fill="#fff" data-c="#f4f7fb"/>
+  <polygon points="600,534 653,573 633,635 567,635 547,573" fill="#fff" data-c="#424242"/>
+  <path d="M600 534 L600 474 M540 455 L600 474 L660 455"/>
+  <path d="M653 573 L710 554 M710 491 L710 554 L747 605"/>
+  <path d="M633 635 L668 684 M728 664 L668 684 L631 735"/>
+  <path d="M567 635 L532 684 M569 735 L532 684 L472 664"/>
+  <path d="M547 573 L490 554 M453 605 L490 554 L490 491"/>
+  <!-- Schussbein (vorne) -->
+  <path d="M290 548 C296 498 388 492 406 540 L478 612 Q512 640 496 670 Q480 698 446 688 L376 664 Q318 644 300 604 Z" fill="#fff" data-c="#ffa726"/>
+  <path d="M470 690 l6 -18" stroke-width="7"/>
+  <path d="M492 674 l-10 -14" stroke-width="7"/>
+  <!-- Arm -->
+  <path d="M336 402 C344 370 394 370 402 396 L448 404 Q478 410 474 436 Q470 462 442 458 L386 450 Q340 442 336 402 Z" fill="#fff" data-c="#fb8c00"/>
+  <!-- Kopf -->
+  <path d="M206 226 C206 140 290 90 384 92 C476 94 566 128 572 210 C578 284 522 334 430 336 L316 338 C246 338 206 300 206 226 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- Auge -->
+  <circle cx="392" cy="188" r="48" fill="#fff"/>
+  <circle cx="404" cy="194" r="25" fill="#2b2b2b"/>
+  <circle cx="414" cy="184" r="9" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M436 262 Q500 314 560 248 Q500 278 436 262 Z" fill="#fff"/>
+  <circle cx="540" cy="170" r="7" fill="#2b2b2b"/>
+  <path d="M318 262 q22 12 44 0" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M262 756 v-22" stroke-width="7"/>
+  <path d="M296 756 v-22" stroke-width="7"/>
+</g>
+</svg>

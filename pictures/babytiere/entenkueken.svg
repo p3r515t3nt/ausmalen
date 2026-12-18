@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3fd">
+<title>Entenküken</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="110" cy="110" r="62" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wolke -->
+  <path d="M562 172 Q518 172 526 136 Q534 104 574 110 Q586 66 634 72 Q672 58 694 96 Q740 96 742 134 Q744 172 702 172 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Teich hinten -->
+  <ellipse cx="400" cy="620" rx="620" ry="210" fill="#fff" data-c="#64b5f6"/>
+  <!-- kleines Küken (weiter hinten) -->
+  <path d="M46 400 C40 492 84 556 170 558 C254 562 296 522 288 470 C280 420 222 406 170 418 Q106 432 46 400 Z" fill="#fff" data-c="#ffe066"/>
+  <path d="M262 468 Q186 426 114 456 Q78 498 118 528 Q198 552 262 468 Z" fill="#fff" data-c="#ffca28"/>
+  <circle cx="236" cy="352" r="76" fill="#fff" data-c="#ffe066"/>
+  <path d="M290 326 Q384 306 398 360 Q382 406 286 392 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M220 280 Q228 254 246 274" stroke-width="7"/>
+  <circle cx="254" cy="336" r="25" fill="#fff"/>
+  <circle cx="259" cy="341" r="15" fill="#2b2b2b"/>
+  <circle cx="264" cy="334" r="5" fill="#fff" stroke="none"/>
+  <path d="M30 580 Q80 564 130 580" stroke-width="7"/>
+  <path d="M170 590 Q215 576 260 590" stroke-width="7"/>
+  <!-- großes Küken -->
+  <path d="M330 420 C318 524 370 614 488 618 C606 624 668 572 658 502 C648 442 570 422 490 442 Q410 458 330 420 Z" fill="#fff" data-c="#ffe066"/>
+  <path d="M598 500 Q528 458 448 490 Q406 522 438 562 Q508 594 598 500 Z" fill="#fff" data-c="#ffca28"/>
+  <circle cx="582" cy="356" r="96" fill="#fff" data-c="#ffe066"/>
+  <path d="M650 330 Q754 312 768 364 Q752 412 646 398 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M564 264 Q574 232 596 258" stroke-width="7"/>
+  <circle cx="602" cy="336" r="31" fill="#fff"/>
+  <circle cx="608" cy="342" r="19" fill="#2b2b2b"/>
+  <circle cx="614" cy="333" r="6" fill="#fff" stroke="none"/>
+  <!-- Wasser vorne -->
+  <path d="M-20 600 Q50 570 120 600 Q190 630 260 600 Q330 570 400 600 Q470 630 540 600 Q610 570 680 600 Q750 630 820 600 L820 830 L-20 830 Z" fill="#fff" data-c="#42a5f5"/>
+  <path d="M120 700 Q160 684 200 700" stroke-width="7"/>
+  <path d="M340 740 Q380 724 420 740" stroke-width="7"/>
+  <!-- Seerosenblatt -->
+  <ellipse cx="640" cy="716" rx="112" ry="46" fill="#fff" data-c="#66bb6a"/>
+  <path d="M640 716 L700 690" stroke-width="7"/>
+</g>
+</svg>

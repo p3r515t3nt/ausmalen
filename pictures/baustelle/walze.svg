@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3cf">
+<title>Straßenwalze</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="110" cy="110" r="56" fill="#fff" data-c="#ffd54f"/>
+  <line x1="110" y1="36" x2="110" y2="14" transform="rotate(45 110 110)"/>
+  <line x1="110" y1="36" x2="110" y2="14" transform="rotate(90 110 110)"/>
+  <line x1="110" y1="36" x2="110" y2="14" transform="rotate(135 110 110)"/>
+  <line x1="110" y1="36" x2="110" y2="14" transform="rotate(180 110 110)"/>
+  <line x1="110" y1="36" x2="110" y2="14" transform="rotate(225 110 110)"/>
+  <!-- Straße -->
+  <path d="M-20 700 Q400 686 820 700 L820 820 L-20 820 Z" fill="#fff" data-c="#757575"/>
+  <!-- Körper -->
+  <rect x="330" y="416" width="432" height="196" rx="30" fill="#fff" data-c="#fdd835"/>
+  <!-- Rahmen über der Walze -->
+  <path d="M70 616 Q66 362 282 352 L540 352 L540 440 L282 440 Q160 446 160 616 Z" fill="#fff" data-c="#ffa000"/>
+  <!-- Dach und Kabine -->
+  <rect x="436" y="126" width="330" height="54" rx="25" fill="#fff" data-c="#e53935"/>
+  <rect x="470" y="172" width="262" height="282" rx="14" fill="#fff" data-c="#ff9800"/>
+  <rect x="498" y="202" width="206" height="166" rx="22" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Hinterrad -->
+  <circle cx="644" cy="626" r="98" fill="#fff" data-c="#455a64"/>
+  <circle cx="644" cy="626" r="52" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Große Walze (Zylinder) -->
+  <path d="M236 444 L360 444 A112 136 0 0 1 360 716 L236 716 Z" fill="#fff" data-c="#78909c"/>
+  <ellipse cx="236" cy="580" rx="112" ry="136" fill="#fff" data-c="#b0bec5"/>
+  <ellipse cx="236" cy="580" rx="20" ry="24" fill="#2b2b2b"/>
+  <!-- Gesicht im Fenster -->
+  <circle cx="560" cy="270" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="644" cy="270" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="556" cy="274" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="640" cy="274" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="562" cy="266" r="6" fill="#fff" stroke="none"/>
+  <circle cx="646" cy="266" r="6" fill="#fff" stroke="none"/>
+  <path d="M574 320 Q602 344 630 320"/>
+</g>
+</svg>

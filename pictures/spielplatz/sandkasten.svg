@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d4f1ff">
+<title>Sandkasten</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <path d="M118 30 V12 M118 206 V224 M30 118 H12 M206 118 H224 M56 56 L42 42 M180 180 L194 194 M180 56 L194 42 M56 180 L42 194" stroke-width="8"/>
+  <circle cx="118" cy="118" r="62" fill="#fff" data-c="#ffd23f"/>
+  <!-- Wolke -->
+  <path d="M500 196 Q470 150 520 134 Q536 82 596 96 Q640 56 690 96 Q750 96 748 146 Q776 186 730 196 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Wiese -->
+  <path d="M-20 500 Q400 450 820 500 V820 H-20 Z" fill="#fff" data-c="#7ed957"/>
+  <!-- Holzrahmen oben -->
+  <polygon points="104,300 696,300 774,604 26,604" fill="#fff" data-c="#e0a060"/>
+  <!-- Sand -->
+  <polygon points="152,344 648,344 712,568 88,568" fill="#fff" data-c="#ffe082"/>
+  <!-- Rahmen vorne -->
+  <rect x="26" y="600" width="748" height="104" rx="16" fill="#fff" data-c="#b0703a"/>
+  <path d="M290 640 H560 M330 668 H480 M600 668 H720" stroke-width="7"/>
+  <!-- Fahne -->
+  <path d="M404 414 V236"/>
+  <polygon points="404,236 528,286 404,336" fill="#fff" data-c="#e53935"/>
+  <!-- Sandburg: Mauer -->
+  <path d="M320 540 V408 H356 V436 H384 V408 H416 V436 H444 V408 H480 V540 Z" fill="#fff" data-c="#ffb74d"/>
+  <path d="M370 540 V498 Q400 456 430 498 V540"/>
+  <!-- Sandburg: Türme -->
+  <path d="M242 548 V358 H274 V386 H304 V358 H336 V548 Z" fill="#fff" data-c="#ffcc80"/>
+  <path d="M464 548 V358 H496 V386 H526 V358 H558 V548 Z" fill="#fff" data-c="#ffcc80"/>
+  <path d="M274 470 V442 Q289 420 304 442 V470 Z"/>
+  <path d="M496 470 V442 Q511 420 526 442 V470 Z"/>
+  <!-- Eimer -->
+  <path d="M74 454 Q160 316 246 454"/>
+  <path d="M74 454 L246 454 L224 634 Q160 652 96 634 Z" fill="#fff" data-c="#2196f3"/>
+  <rect x="58" y="428" width="204" height="50" rx="20" fill="#fff" data-c="#29b6f6"/>
+  <path d="M110 544 Q160 572 210 544" stroke-width="7"/>
+  <!-- Schaufel -->
+  <g transform="rotate(20 646 530)">
+    <rect x="620" y="262" width="52" height="230" rx="26" fill="#fff" data-c="#4caf50"/>
+    <path d="M588 472 H704 V542 Q646 622 588 542 Z" fill="#fff" data-c="#ff7043"/>
+  </g>
+</g>
+</svg>

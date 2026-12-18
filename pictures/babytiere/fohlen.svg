@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6effc">
+<title>Fohlen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="112" cy="112" r="64" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wiese -->
+  <ellipse cx="400" cy="830" rx="580" ry="160" fill="#fff" data-c="#9ed36a"/>
+  <!-- Tulpe -->
+  <path d="M700 700 L700 622" stroke-width="9"/>
+  <path d="M644 536 L672 568 L700 528 L728 568 L756 536 Q766 626 700 636 Q634 626 644 536 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Schweif -->
+  <path d="M240 384 C140 356 92 452 122 542 Q144 596 190 552 Q174 482 250 464 Z" fill="#fff" data-c="#8d5a3b"/>
+  <!-- hintere Beine -->
+  <rect x="292" y="456" width="58" height="252" rx="29" fill="#fff" data-c="#b07a4a"/>
+  <rect x="412" y="456" width="58" height="252" rx="29" fill="#fff" data-c="#b07a4a"/>
+  <path d="M296 676 L346 676" stroke-width="7"/>
+  <path d="M416 676 L466 676" stroke-width="7"/>
+  <!-- vordere Beine -->
+  <rect x="210" y="456" width="62" height="270" rx="31" fill="#fff" data-c="#d39b63"/>
+  <rect x="478" y="456" width="62" height="270" rx="31" fill="#fff" data-c="#d39b63"/>
+  <path d="M214 692 L268 692" stroke-width="7"/>
+  <path d="M482 692 L536 692" stroke-width="7"/>
+  <!-- Hals -->
+  <path d="M424 420 Q456 300 498 212 L606 250 Q560 330 520 456 Z" fill="#fff" data-c="#d39b63"/>
+  <!-- Mähne -->
+  <path d="M530 128 Q460 118 460 182 Q414 196 428 250 Q388 268 404 318 Q368 342 390 390 L450 404 Q470 300 538 180 Z" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Körper -->
+  <ellipse cx="362" cy="446" rx="174" ry="108" fill="#fff" data-c="#d39b63"/>
+  <!-- Ohren -->
+  <path d="M504 178 Q468 72 532 34 Q606 90 600 156 Z" fill="#fff" data-c="#d39b63"/>
+  <path d="M602 156 Q594 30 680 34 Q710 124 660 182 Z" fill="#fff" data-c="#d39b63"/>
+  <path d="M534 80 Q526 108 544 134" stroke-width="6"/>
+  <path d="M664 84 Q664 114 644 144" stroke-width="6"/>
+  <!-- Kopf -->
+  <ellipse cx="588" cy="224" rx="116" ry="98" fill="#fff" data-c="#d39b63"/>
+  <!-- Maul -->
+  <ellipse cx="664" cy="274" rx="72" ry="60" fill="#fff" data-c="#f3d2b0"/>
+  <ellipse cx="694" cy="258" rx="9" ry="12" fill="#2b2b2b"/>
+  <path d="M636 302 Q662 322 690 304" stroke-width="7"/>
+  <!-- Auge -->
+  <circle cx="572" cy="204" r="40" fill="#fff"/>
+  <circle cx="580" cy="210" r="25" fill="#2b2b2b"/>
+  <circle cx="588" cy="200" r="8" fill="#fff" stroke="none"/>
+  <path d="M540 174 L528 160 M560 164 L556 148 M584 164 L590 148" stroke-width="6"/>
+</g>
+</svg>

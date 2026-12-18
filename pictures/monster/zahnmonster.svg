@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f6d8">
+<title>Zahnmonster</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="820" rx="470" ry="110" fill="#fff" data-c="#a5d86f"/>
+  <!-- Hörnchen -->
+  <path d="M222 306 Q172 250 150 150 Q256 168 320 256 Z" fill="#fff" data-c="#b48cff"/>
+  <path d="M578 306 Q628 250 650 150 Q544 168 480 256 Z" fill="#fff" data-c="#b48cff"/>
+  <!-- Körper -->
+  <path d="M400 206 C600 206 704 340 704 490 C704 650 572 716 400 716 C228 716 96 650 96 490 C96 340 200 206 400 206 Z" fill="#fff" data-c="#ffc233"/>
+  <!-- Augen -->
+  <circle cx="302" cy="316" r="60" fill="#fff"/>
+  <circle cx="308" cy="322" r="31.2" fill="#2b2b2b"/>
+  <circle cx="319.2" cy="310.8" r="10.6" fill="#fff" stroke="none"/>
+  <circle cx="498" cy="316" r="60" fill="#fff"/>
+  <circle cx="492" cy="322" r="31.2" fill="#2b2b2b"/>
+  <circle cx="503.2" cy="310.8" r="10.6" fill="#fff" stroke="none"/>
+  <!-- Großes lachendes Maul -->
+  <path d="M190 392 Q400 448 610 392 Q604 646 400 656 Q196 646 190 392 Z" fill="#fff" data-c="#c8324e"/>
+  <!-- Zunge -->
+  <path d="M282 610 Q310 524 400 532 Q490 524 518 610 Q474 654 400 656 Q326 654 282 610 Z" fill="#fff" data-c="#ff8fab"/>
+  <path d="M400 552 V600" stroke-width="7"/>
+  <!-- Zwei große Zähne -->
+  <path d="M326 420 L326 506 Q326 520 340 520 L382 520 Q396 520 396 506 L396 432 Q360 428 326 420 Z" fill="#fff"/>
+  <path d="M404 432 L404 506 Q404 520 418 520 L460 520 Q474 520 474 506 L474 420 Q440 428 404 432 Z" fill="#fff"/>
+  <!-- Händchen am Bauch -->
+  <ellipse cx="146" cy="574" rx="58" ry="84" transform="rotate(24 146 574)" fill="#fff" data-c="#ff9f1c"/>
+  <ellipse cx="654" cy="574" rx="58" ry="84" transform="rotate(-24 654 574)" fill="#fff" data-c="#ff9f1c"/>
+  <!-- Füße -->
+  <ellipse cx="262" cy="726" rx="110" ry="58" fill="#fff" data-c="#ff9f1c"/>
+  <ellipse cx="538" cy="726" rx="110" ry="58" fill="#fff" data-c="#ff9f1c"/>
+  <path d="M226 752 v26 M262 756 v26 M298 752 v26 M502 752 v26 M538 756 v26 M574 752 v26" stroke-width="7"/>
+  <!-- Bäckchen -->
+  <path d="M144 400 q22 14 44 0" stroke-width="7"/>
+  <path d="M612 400 q22 14 44 0" stroke-width="7"/>
+  <!-- Tupfen -->
+  <circle cx="400" cy="238" r="15" stroke-width="7"/>
+  <circle cx="376" cy="270" r="9" stroke-width="6"/>
+  <circle cx="424" cy="270" r="9" stroke-width="6"/>
+</g>
+</svg>

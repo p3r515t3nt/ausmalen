@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e8f6ff">
+<title>Iguanodon</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="805" rx="490" ry="100" fill="#fff" data-c="#aed581"/>
+  <!-- Schwanz -->
+  <path d="M270 540 C190 570 104 620 40 694 Q22 716 56 718 C140 720 226 694 310 660 Z" fill="#fff" data-c="#81c784"/>
+  <!-- hinteres Bein (fern) -->
+  <path d="M412 600 L416 700 Q458 704 464 728 Q468 754 438 754 L392 754 Q370 754 370 730 L368 610 Z" fill="#fff" data-c="#4caf50"/>
+  <!-- Körper -->
+  <ellipse cx="350" cy="500" rx="150" ry="186" transform="rotate(10 350 500)" fill="#fff" data-c="#81c784"/>
+  <!-- Bauch -->
+  <ellipse cx="392" cy="520" rx="78" ry="128" transform="rotate(10 392 520)" fill="#fff" data-c="#fff59d"/>
+  <!-- vorderes Bein -->
+  <path d="M206 600 C206 520 366 520 370 610 C372 660 356 690 348 700 Q396 705 404 730 Q408 752 380 752 L246 752 Q220 752 220 725 L223 690 C210 670 206 640 206 600 Z" fill="#fff" data-c="#81c784"/>
+  <!-- Blumenstiel -->
+  <path d="M592 560 Q620 500 664 450"/>
+  <!-- Arm -->
+  <path d="M400 420 C440 400 500 430 540 480 L566 494 Q604 512 594 546 Q584 576 552 566 L512 552 C470 540 430 520 410 490 Z" fill="#fff" data-c="#66bb6a"/>
+  <!-- Daumenstachel (fest) -->
+  <path d="M542 502 L534 432 L574 494 Z" fill="#fff" stroke-width="7"/>
+  <!-- Blüte -->
+  <path d="M624.3 377.1 A46 46 0 1 1 715.7 377.1 A46 46 0 1 1 744 464 A46 46 0 1 1 670 517.8 A46 46 0 1 1 596 464 A46 46 0 1 1 624.3 377.1 Z" fill="#fff" data-c="#f06292"/>
+  <circle cx="670" cy="442" r="45" fill="#fff" data-c="#ffd54f"/>
+  <!-- Kopf -->
+  <path d="M302 274 C302 188 372 138 456 138 C536 140 596 166 634 204 Q666 238 646 276 C624 316 558 328 480 328 C380 330 302 326 302 274 Z" fill="#fff" data-c="#81c784"/>
+  <!-- Auge -->
+  <circle cx="452" cy="214" r="42" fill="#fff"/>
+  <circle cx="463" cy="220" r="22" fill="#2b2b2b"/>
+  <circle cx="471" cy="210" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <circle cx="616" cy="212" r="6" fill="#2b2b2b"/>
+  <path d="M520 288 Q584 298 632 262"/>
+  <path d="M370 266 q20 12 40 0" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M286 752 v-22" stroke-width="7"/>
+  <path d="M322 752 v-22" stroke-width="7"/>
+</g>
+</svg>

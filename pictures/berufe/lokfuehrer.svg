@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e1f5fe">
+<title>Lokführer</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden und Schiene -->
+  <ellipse cx="400" cy="790" rx="440" ry="64" fill="#fff" data-c="#bcaaa4"/>
+  <path d="M10 758 L790 758"/>
+  <!-- Dampfwolke -->
+  <path d="M110 176 Q62 176 70 134 Q78 96 122 102 Q140 52 198 62 Q240 30 284 70 Q336 66 340 114 Q376 132 356 170 Q344 182 318 178 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Schornstein -->
+  <path d="M164 384 L182 250 L132 206 Q206 186 290 206 L240 250 L258 384 Z" fill="#fff" data-c="#424242"/>
+  <!-- Dampfdom -->
+  <path d="M300 380 Q300 300 356 300 Q412 300 412 380 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Kessel -->
+  <rect x="80" y="360" width="404" height="234" rx="112" fill="#fff" data-c="#43a047"/>
+  <path d="M246 366 L246 588" stroke-width="7"/>
+  <path d="M390 362 L390 590" stroke-width="7"/>
+  <circle cx="122" cy="440" r="30" stroke-width="7"/>
+  <!-- Führerhaus innen -->
+  <rect x="460" y="270" width="262" height="268" fill="#fff" data-c="#5d4037"/>
+  <!-- Lokführer -->
+  <circle cx="590" cy="426" r="102" fill="#fff" data-c="#c68642"/>
+  <circle cx="556" cy="452" r="29" fill="#fff"/>
+  <circle cx="624" cy="452" r="29" fill="#fff"/>
+  <circle cx="560" cy="456" r="16" fill="#2b2b2b"/>
+  <circle cx="620" cy="456" r="16" fill="#2b2b2b"/>
+  <circle cx="566" cy="450" r="6" fill="#fff" stroke="none"/>
+  <circle cx="626" cy="450" r="6" fill="#fff" stroke="none"/>
+  <path d="M566 490 Q590 514 614 490 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M508 488 q14 9 28 0" stroke-width="6"/>
+  <path d="M644 488 q14 9 28 0" stroke-width="6"/>
+  <!-- Lokführermütze mit Schirm -->
+  <path d="M494 396 Q482 292 590 288 Q698 292 686 396 Q712 408 700 424 Q590 404 480 424 Q468 408 494 396 Z" fill="#fff" data-c="#90caf9"/>
+  <path d="M496 396 Q590 380 684 396" stroke-width="7"/>
+  <path d="M546 298 L540 384 M590 290 L590 380 M634 298 L640 384" stroke-width="6"/>
+  <!-- Führerhaus mit Fenster -->
+  <path fill-rule="evenodd" d="M454 240 L726 240 Q740 240 740 254 L740 600 L440 600 L440 254 Q440 240 454 240 Z M488 276 L690 276 Q706 276 706 292 L706 516 Q706 532 690 532 L488 532 Q472 532 472 516 L472 292 Q472 276 488 276 Z" fill="#fff" data-c="#e53935"/>
+  <!-- winkender Arm -->
+  <ellipse cx="724" cy="452" rx="30" ry="66" transform="rotate(16 724 452)" fill="#fff" data-c="#1565c0"/>
+  <circle cx="744" cy="376" r="40" fill="#fff" data-c="#c68642"/>
+  <!-- Dach -->
+  <rect x="420" y="198" width="340" height="58" rx="24" fill="#fff" data-c="#424242"/>
+  <!-- Fahrgestell -->
+  <rect x="56" y="566" width="700" height="76" rx="26" fill="#fff" data-c="#424242"/>
+  <!-- Schienenräumer -->
+  <path d="M66 620 L150 620 L150 712 L28 712 Z" fill="#fff" data-c="#fdd835"/>
+  <!-- Räder -->
+  <circle cx="220" cy="682" r="72" fill="#fff" data-c="#ef5350"/>
+  <circle cx="390" cy="682" r="72" fill="#fff" data-c="#ef5350"/>
+  <circle cx="600" cy="662" r="94" fill="#fff" data-c="#ef5350"/>
+  <circle cx="220" cy="682" r="16" fill="#2b2b2b"/>
+  <circle cx="390" cy="682" r="16" fill="#2b2b2b"/>
+  <circle cx="600" cy="662" r="18" fill="#2b2b2b"/>
+  <path d="M220 682 L600 662" stroke-width="12"/>
+</g>
+</svg>

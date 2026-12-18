@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#ffeef5">
+<title>Dino-Mama mit Baby</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="812" rx="490" ry="100" fill="#fff" data-c="#aed581"/>
+  <!-- Herz -->
+  <path d="M650 250 C580 206 556 160 578 124 C600 90 642 100 650 134 C658 100 700 90 722 124 C744 160 720 206 650 250 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Mama: Rückenzacken -->
+  <path d="M140 520 Q49 473 47 450 Q56 430 128 426 Q88 346 95 324 Q112 310 178 344 Q174 254 190 239 Q209 236 257 306 L240 420 Z" fill="#fff" data-c="#ffb74d"/>
+  <!-- Mama: Schwanz -->
+  <path d="M190 600 C120 620 56 668 40 714 Q30 752 76 752 C170 752 260 744 330 736 Z" fill="#fff" data-c="#4db6ac"/>
+  <!-- Mama: Körper -->
+  <ellipse cx="290" cy="500" rx="190" ry="222" fill="#fff" data-c="#4db6ac"/>
+  <!-- Mama: Bauch -->
+  <ellipse cx="312" cy="548" rx="100" ry="150" fill="#fff" data-c="#fff59d"/>
+  <!-- Mama: Fuß -->
+  <path d="M180 690 C180 650 300 650 330 676 L398 690 Q430 700 428 730 Q426 758 396 758 L206 758 Q180 758 180 730 Z" fill="#fff" data-c="#26a69a"/>
+  <!-- Baby: Schwanz -->
+  <path d="M640 680 C700 690 744 670 766 630 Q784 606 788 640 C788 712 720 758 630 756 Z" fill="#fff" data-c="#ba9be6"/>
+  <!-- Baby: Körper -->
+  <ellipse cx="600" cy="650" rx="112" ry="106" fill="#fff" data-c="#ba9be6"/>
+  <!-- Baby: Bauch -->
+  <ellipse cx="584" cy="676" rx="62" ry="66" fill="#fff" data-c="#fff59d"/>
+  <!-- Baby: Füße -->
+  <ellipse cx="540" cy="752" rx="62" ry="30" fill="#fff" data-c="#9575cd"/>
+  <ellipse cx="664" cy="752" rx="62" ry="30" fill="#fff" data-c="#9575cd"/>
+  <!-- Mama: Arm (umarmt das Baby) -->
+  <path d="M390 474 C390 420 462 402 524 446 C574 482 612 518 660 540 Q708 566 692 604 Q674 636 632 618 C552 588 472 552 420 522 C400 510 390 494 390 474 Z" fill="#fff" data-c="#26a69a"/>
+  <!-- Baby: Kopf -->
+  <ellipse cx="600" cy="472" rx="112" ry="94" fill="#fff" data-c="#ba9be6"/>
+  <circle cx="556" cy="454" r="34" fill="#fff"/>
+  <circle cx="646" cy="454" r="34" fill="#fff"/>
+  <circle cx="550" cy="446" r="18" fill="#2b2b2b"/>
+  <circle cx="640" cy="446" r="18" fill="#2b2b2b"/>
+  <circle cx="556" cy="440" r="6" fill="#fff" stroke="none"/>
+  <circle cx="646" cy="440" r="6" fill="#fff" stroke="none"/>
+  <path d="M570 512 Q600 536 630 512"/>
+  <path d="M512 498 q14 8 28 0" stroke-width="7"/>
+  <path d="M662 498 q14 8 28 0" stroke-width="7"/>
+  <!-- Mama: Kopf (zum Baby geneigt) -->
+  <path d="M250 236 C250 156 320 116 400 121 C480 126 540 166 570 216 Q590 256 560 286 C530 316 470 326 400 321 C310 316 250 296 250 236 Z" transform="rotate(14 400 222)" fill="#fff" data-c="#4db6ac"/>
+  <!-- Mama: glückliche geschlossene Augen -->
+  <path d="M344 214 Q384 170 424 216"/>
+  <path d="M352 196 l-14 -12" stroke-width="7"/>
+  <path d="M384 184 l0 -18" stroke-width="7"/>
+  <path d="M414 194 l14 -12" stroke-width="7"/>
+  <!-- Mama: Gesicht -->
+  <circle cx="546" cy="268" r="6" fill="#2b2b2b"/>
+  <path d="M440 300 Q500 318 540 296"/>
+  <path d="M330 262 q20 12 40 0" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M260 758 v-22" stroke-width="7"/>
+  <path d="M296 758 v-22" stroke-width="7"/>
+</g>
+</svg>

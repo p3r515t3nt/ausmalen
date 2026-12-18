@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dcf2ff">
+<title>Bauarbeiter</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="116" cy="124" r="54" fill="#fff" data-c="#ffd54f"/>
+  <path d="M116 40 L116 20 M116 208 L116 228 M32 124 L12 124 M200 124 L220 124 M56 64 L42 50 M176 64 L190 50 M56 184 L42 198 M176 184 L190 198" stroke-width="8"/>
+  <!-- Sandhaufen (unten vom Boden verdeckt) -->
+  <path d="M536 780 Q576 588 708 584 Q820 582 850 680 L850 780 Z" fill="#fff" data-c="#ffd180"/>
+  <!-- Boden -->
+  <path d="M-20 712 Q400 690 820 712 L820 820 L-20 820 Z" fill="#fff" data-c="#bcaaa4"/>
+  <!-- Schaufelstiel -->
+  <rect x="640" y="236" width="46" height="400" rx="23" fill="#fff" data-c="#a1887f"/>
+  <!-- Schaufelblatt -->
+  <path d="M622 604 L704 604 Q720 604 720 620 L720 690 Q720 740 663 764 Q606 740 606 690 L606 620 Q606 604 622 604 Z" fill="#fff" data-c="#90a4ae"/>
+  <!-- Beine -->
+  <rect x="292" y="560" width="100" height="160" rx="20" fill="#fff" data-c="#1e88e5"/>
+  <rect x="408" y="560" width="100" height="160" rx="20" fill="#fff" data-c="#1e88e5"/>
+  <!-- Stiefel -->
+  <ellipse cx="334" cy="726" rx="68" ry="38" fill="#fff" data-c="#6d4c41"/>
+  <ellipse cx="466" cy="726" rx="68" ry="38" fill="#fff" data-c="#6d4c41"/>
+  <!-- Arme (Ärmel) -->
+  <rect x="-40" y="-16" width="80" height="196" rx="40" transform="translate(292 420) rotate(34.6)" fill="#fff" data-c="#42a5f5"/>
+  <rect x="-40" y="-16" width="80" height="173" rx="40" transform="translate(508 420) rotate(-78.3)" fill="#fff" data-c="#42a5f5"/>
+  <!-- Hemd -->
+  <path d="M310 370 L490 370 Q532 370 534 418 L540 594 L260 594 L266 418 Q268 370 310 370 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Warnweste (zwei Hälften) -->
+  <path d="M310 370 L364 370 L364 594 L260 594 L266 418 Q268 370 310 370 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M436 370 L490 370 Q532 370 534 418 L540 594 L436 594 Z" fill="#fff" data-c="#ff9800"/>
+  <!-- Reflektorstreifen (fest) -->
+  <path d="M264 494 L364 494 M264 530 L364 530 M436 494 L538 494 M436 530 L538 530" stroke-width="7"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="262" r="126" fill="#fff" data-c="#ffcc80"/>
+  <!-- Helm mit Krempe -->
+  <path d="M248 250 Q248 228 272 228 Q272 90 400 90 Q528 90 528 228 Q552 228 552 250 Q552 274 528 274 L272 274 Q248 274 248 250 Z" fill="#fff" data-c="#fdd835"/>
+  <path d="M272 228 L528 228" stroke-width="7"/>
+  <path d="M400 94 L400 226" stroke-width="7"/>
+  <!-- Gesicht -->
+  <circle cx="352" cy="316" r="26" fill="#fff" stroke-width="7"/>
+  <circle cx="448" cy="316" r="26" fill="#fff" stroke-width="7"/>
+  <circle cx="356" cy="320" r="14" fill="#2b2b2b" stroke="none"/>
+  <circle cx="452" cy="320" r="14" fill="#2b2b2b" stroke="none"/>
+  <circle cx="361" cy="313" r="5" fill="#fff" stroke="none"/>
+  <circle cx="457" cy="313" r="5" fill="#fff" stroke="none"/>
+  <path d="M310 352 q13 8 26 0" stroke-width="6"/>
+  <path d="M464 352 q13 8 26 0" stroke-width="6"/>
+  <path d="M370 352 Q400 380 430 352" stroke-width="8"/>
+  <!-- Handschuhe -->
+  <circle cx="190" cy="572" r="46" fill="#fff" data-c="#ffeb3b"/>
+  <circle cx="663" cy="454" r="46" fill="#fff" data-c="#ffeb3b"/>
+</g>
+</svg>

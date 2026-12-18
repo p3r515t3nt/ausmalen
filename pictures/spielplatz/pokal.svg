@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e8e0ff">
+<title>Pokal</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Henkel (Enden stecken hinter dem Becher) -->
+  <path d="M250 150 C40 130 40 430 300 410 L306 344 C138 352 132 210 252 218 Z" fill="#fff" data-c="#ffb300"/>
+  <path d="M550 150 C760 130 760 430 500 410 L494 344 C662 352 668 210 548 218 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- Fuß -->
+  <path d="M358 440 Q366 540 300 612 H500 Q434 540 442 440 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- Sockel -->
+  <rect x="244" y="596" width="312" height="70" rx="18" fill="#fff" data-c="#ffd23f"/>
+  <rect x="180" y="652" width="440" height="104" rx="22" fill="#fff" data-c="#8d5a2b"/>
+  <!-- Schild am Sockel (fest) -->
+  <rect x="300" y="680" width="200" height="48" rx="10"/>
+  <!-- Becher -->
+  <path d="M196 96 H604 Q612 330 482 424 Q442 456 400 456 Q358 456 318 424 Q188 330 196 96 Z" fill="#fff" data-c="#ffd23f"/>
+  <!-- Rand und Glanz (fest) -->
+  <path d="M206 140 H594"/>
+  <path d="M240 186 Q240 290 300 364" stroke-width="8"/>
+  <!-- Stern -->
+  <polygon points="400,166 430,235 505,242 449,292 465,365 400,327 335,365 351,292 295,242 370,235" fill="#fff" data-c="#e53935"/>
+  <!-- Funkeln (fest) -->
+  <path d="M110 70 V130 M80 100 H140" stroke-width="8"/>
+  <path d="M700 80 V128 M676 104 H724" stroke-width="8"/>
+  <path d="M96 560 V604 M74 582 H118" stroke-width="8"/>
+  <path d="M706 560 V604 M684 582 H728" stroke-width="8"/>
+</g>
+</svg>

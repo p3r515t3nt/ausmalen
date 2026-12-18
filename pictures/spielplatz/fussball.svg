@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d4f1ff">
+<title>Fußball</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <path d="M-20 700 Q200 630 400 650 Q600 630 820 700 V820 H-20 Z" fill="#fff" data-c="#6cc24a"/>
+  <!-- Grashalme (fest) -->
+  <path d="M76 748 Q72 716 60 700 M96 744 Q98 708 92 688 M114 748 Q122 720 138 706" stroke-width="7"/>
+  <path d="M670 748 Q666 716 654 700 M690 744 Q692 708 686 688 M708 748 Q716 720 732 706" stroke-width="7"/>
+  <!-- Ball -->
+  <circle cx="400" cy="372" r="300" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Fünfecke -->
+  <path d="M400 276 L491 342 L456 450 L344 450 L309 342 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M462 79 L481 162 L516 212 L575 230 L660 222 A300 300 0 0 0 462 79 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M698 341 L625 384 L588 433 L589 495 L623 573 A300 300 0 0 0 698 341 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M522 646 L458 589 L400 570 L342 589 L278 646 A300 300 0 0 0 522 646 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M177 573 L211 495 L212 433 L175 384 L102 341 A300 300 0 0 0 177 573 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M140 222 L225 230 L284 212 L319 162 L338 79 A300 300 0 0 0 140 222 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M400 276 L400 213 M400 213 L319 162 M400 213 L481 162"/>
+  <path d="M400 72 L400 213" />
+  <path d="M491 342 L551 323 M551 323 L575 230 M551 323 L625 384"/>
+  <path d="M685 279 L551 323" />
+  <path d="M456 450 L493 501 M493 501 L589 495 M493 501 L458 589"/>
+  <path d="M576 615 L493 501" />
+  <path d="M344 450 L307 501 M307 501 L342 589 M307 501 L211 495"/>
+  <path d="M224 615 L307 501" />
+  <path d="M309 342 L249 323 M249 323 L175 384 M249 323 L225 230"/>
+  <path d="M115 279 L249 323" />
+</g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e8f5e9">
+<title>Gärtnerin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="772" rx="440" ry="66" fill="#fff" data-c="#8bc34a"/>
+  <!-- Blumenstiele (fest) -->
+  <path d="M712 700 L712 776"/>
+  <path d="M568 730 L568 780"/>
+  <path d="M714 744 Q684 718 656 734 Q682 758 714 744" stroke-width="7"/>
+  <!-- Lockenhaare (hinter dem Kopf) -->
+  <path d="M176 352 Q118 350 120 304 Q84 272 108 232 Q86 190 124 166 L476 166 Q514 190 492 232 Q516 272 480 304 Q482 350 424 352 Z" fill="#fff" data-c="#3e2723"/>
+  <!-- T-Shirt -->
+  <rect x="196" y="384" width="208" height="222" rx="64" fill="#fff" data-c="#f48fb1"/>
+  <!-- Latzhose -->
+  <path d="M244 446 L356 446 L356 556 L362 556 Q388 556 388 586 L388 680 Q388 710 358 710 L242 710 Q212 710 212 680 L212 586 Q212 556 238 556 L244 556 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M250 452 L226 398" stroke-width="7"/>
+  <path d="M350 452 L374 398" stroke-width="7"/>
+  <rect x="272" y="474" width="56" height="44" rx="10" stroke-width="7"/>
+  <path d="M300 620 L300 708" stroke-width="7"/>
+  <!-- Gummistiefel -->
+  <rect x="188" y="672" width="112" height="78" rx="32" fill="#fff" data-c="#fbc02d"/>
+  <rect x="300" y="672" width="112" height="78" rx="32" fill="#fff" data-c="#fbc02d"/>
+  <!-- hängender Arm mit Hand -->
+  <ellipse cx="190" cy="486" rx="44" ry="88" transform="rotate(14 190 486)" fill="#fff" data-c="#f48fb1"/>
+  <circle cx="168" cy="578" r="50" fill="#fff" data-c="#8d5524"/>
+  <!-- Arm zur Gießkanne -->
+  <ellipse cx="440" cy="452" rx="86" ry="44" transform="rotate(16 440 452)" fill="#fff" data-c="#f48fb1"/>
+  <!-- Gießkanne: Tülle, Kanne, Henkel -->
+  <path d="M674 548 L728 438 L708 420 Q734 368 792 394 Q804 444 756 456 L740 450 L704 566 Z" fill="#fff" data-c="#26a69a"/>
+  <path d="M526 392 L674 392 Q690 392 690 408 L684 548 Q684 566 666 566 L540 566 Q522 566 520 548 L512 408 Q512 392 526 392 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M548 394 Q548 326 600 326 Q652 326 652 394"/>
+  <ellipse cx="600" cy="394" rx="74" ry="16" stroke-width="7"/>
+  <path d="M520 476 Q600 490 686 476" stroke-width="7"/>
+  <!-- Wassertropfen (fest) -->
+  <path d="M770 466 C778 480 784 488 784 498 C784 508 778 514 770 514 C762 514 756 508 756 498 C756 488 762 480 770 466 Z" stroke-width="6"/>
+  <path d="M744 516 C752 530 758 538 758 548 C758 558 752 564 744 564 C736 564 730 558 730 548 C730 538 736 530 744 516 Z" stroke-width="6"/>
+  <path d="M780 540 C788 554 794 562 794 572 C794 582 788 588 780 588 C772 588 766 582 766 572 C766 562 772 554 780 540 Z" stroke-width="6"/>
+  <!-- Hand an der Kanne -->
+  <circle cx="504" cy="478" r="48" fill="#fff" data-c="#8d5524"/>
+  <!-- Blumen -->
+  <path d="M712 634 C728 560 794 598 738 649 C810 626 810 702 738 679 C794 730 728 768 712 694 C696 768 630 730 686 679 C614 702 614 626 686 649 C630 598 696 560 712 634 Z" fill="#fff" data-c="#ef5350"/>
+  <circle cx="712" cy="664" r="38" fill="#fff" data-c="#ffeb3b"/>
+  <path d="M568 680 C583 625 638 665 591 697 C647 694 626 759 582 723 C602 776 534 776 554 723 C510 759 489 694 545 697 C498 665 553 625 568 680 Z" fill="#fff" data-c="#ab47bc"/>
+  <circle cx="568" cy="704" r="22" stroke-width="7"/>
+  <!-- Kopf -->
+  <circle cx="300" cy="262" r="146" fill="#fff" data-c="#8d5524"/>
+  <!-- Sonnenhut -->
+  <path d="M190 160 Q186 46 300 44 Q414 46 410 160 Z" fill="#fff" data-c="#ffe082"/>
+  <path d="M194 112 Q300 96 406 112" stroke-width="7"/>
+  <path d="M192 140 Q300 124 408 140" stroke-width="7"/>
+  <ellipse cx="300" cy="166" rx="220" ry="44" fill="#fff" data-c="#ffb74d"/>
+  <!-- Augen (fest) -->
+  <circle cx="244" cy="292" r="35" fill="#fff"/>
+  <circle cx="356" cy="292" r="35" fill="#fff"/>
+  <circle cx="250" cy="296" r="19" fill="#2b2b2b"/>
+  <circle cx="350" cy="296" r="19" fill="#2b2b2b"/>
+  <circle cx="257" cy="289" r="7" fill="#fff" stroke="none"/>
+  <circle cx="357" cy="289" r="7" fill="#fff" stroke="none"/>
+  <path d="M214 268 L200 258" stroke-width="7"/>
+  <path d="M386 268 L400 258" stroke-width="7"/>
+  <!-- Mund und Wangen -->
+  <path d="M264 346 Q300 382 336 346" stroke-width="8"/>
+  <path d="M186 340 q16 10 32 0" stroke-width="6"/>
+  <path d="M382 340 q16 10 32 0" stroke-width="6"/>
+</g>
+</svg>

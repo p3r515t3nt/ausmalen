@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3ff">
+<title>Dino im Auto</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="694" cy="112" r="62" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wolke -->
+  <path d="M80 170 Q42 170 42 136 Q42 102 84 102 Q96 56 146 56 Q190 56 204 94 Q254 90 258 134 Q260 170 222 170 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Straße -->
+  <rect x="-20" y="704" width="840" height="140" fill="#fff" data-c="#b0bec5"/>
+  <!-- Dino: Schwanz (hängt hinten heraus) -->
+  <path d="M250 396 C196 384 150 360 116 318 Q96 296 86 326 C90 392 150 448 236 466 Z" fill="#fff" data-c="#43a047"/>
+  <!-- Dino: Rückenzacken (eine Fläche) -->
+  <path d="M300 300 L206 200 L236 296 L136 262 L210 350 L122 360 L224 410 L300 380 Z" fill="#fff" data-c="#ffb74d"/>
+  <!-- Dino: Körper -->
+  <ellipse cx="320" cy="392" rx="112" ry="112" fill="#fff" data-c="#66bb6a"/>
+  <!-- Lenkstange -->
+  <path d="M484 370 L456 450"/>
+  <!-- Lenkrad -->
+  <circle cx="484" cy="370" r="60" fill="#fff" data-c="#546e7a"/>
+  <!-- Arm am Lenkrad -->
+  <path d="M352 384 C352 352 392 336 414 350 L462 336 Q492 330 496 356 Q498 382 472 386 L414 400 Q360 414 352 384 Z" fill="#fff" data-c="#43a047"/>
+  <!-- Windschutzscheibe -->
+  <path d="M540 446 L576 300 Q582 284 598 288 L612 292 Q626 296 624 312 L616 446 Z" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Auto -->
+  <path d="M70 560 C70 480 110 440 190 440 L540 440 C580 440 600 420 640 420 C710 420 752 460 754 530 L756 600 Q756 660 696 660 L130 660 Q70 660 70 600 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Tür und Griff -->
+  <path d="M300 470 L300 600 Q300 626 326 626 L476 626"/>
+  <path d="M476 470 L476 626"/>
+  <path d="M410 500 L450 500" stroke-width="12"/>
+  <!-- Scheinwerfer -->
+  <circle cx="702" cy="508" r="46" fill="#fff" data-c="#fff59d"/>
+  <!-- Räder -->
+  <circle cx="210" cy="660" r="88" fill="#fff" data-c="#455a64"/>
+  <circle cx="210" cy="660" r="46" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="616" cy="660" r="88" fill="#fff" data-c="#455a64"/>
+  <circle cx="616" cy="660" r="46" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Dino: Kopf -->
+  <path d="M252 220 C252 150 320 118 400 120 C480 122 560 150 566 216 C570 276 520 310 440 312 L330 312 C280 312 252 280 252 220 Z" fill="#fff" data-c="#66bb6a"/>
+  <!-- Auge -->
+  <circle cx="404" cy="190" r="46" fill="#fff"/>
+  <circle cx="416" cy="196" r="24" fill="#2b2b2b"/>
+  <circle cx="425" cy="186" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M446 260 Q506 292 556 244"/>
+  <path d="M446 260 q-12 -4 -14 -18" stroke-width="7"/>
+  <circle cx="538" cy="176" r="7" fill="#2b2b2b"/>
+  <path d="M324 252 q20 12 40 0" stroke-width="7"/>
+</g>
+</svg>

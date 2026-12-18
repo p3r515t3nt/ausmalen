@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fde4ef">
+<title>Kätzchen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="800" rx="540" ry="125" fill="#fff" data-c="#9ed36a"/>
+  <!-- Schwanz (hinter dem Körper) -->
+  <path d="M200 660 C70 672 28 560 78 466 A36 36 0 0 1 142 488 C104 566 130 604 200 592 Z" fill="#fff" data-c="#ffa94d"/>
+  <!-- Körper -->
+  <ellipse cx="300" cy="565" rx="165" ry="140" fill="#fff" data-c="#ffb766"/>
+  <!-- Pfoten (feste Linien) -->
+  <ellipse cx="250" cy="664" rx="46" ry="30"/>
+  <ellipse cx="350" cy="664" rx="46" ry="30"/>
+  <path d="M237 654 L237 674 M263 654 L263 674" stroke-width="6"/>
+  <path d="M337 654 L337 674 M363 654 L363 674" stroke-width="6"/>
+  <!-- Ohren -->
+  <path d="M132 282 L116 100 Q120 76 144 88 L280 190 Z" fill="#fff" data-c="#ffa94d"/>
+  <path d="M468 282 L484 100 Q480 76 456 88 L320 190 Z" fill="#fff" data-c="#ffa94d"/>
+  <!-- Kopf -->
+  <ellipse cx="300" cy="325" rx="195" ry="158" fill="#fff" data-c="#ffb766"/>
+  <!-- Augen -->
+  <circle cx="226" cy="318" r="50" fill="#fff"/>
+  <circle cx="374" cy="318" r="50" fill="#fff"/>
+  <circle cx="234" cy="326" r="31" fill="#2b2b2b"/>
+  <circle cx="366" cy="326" r="31" fill="#2b2b2b"/>
+  <circle cx="244" cy="314" r="10" fill="#fff" stroke="none"/>
+  <circle cx="376" cy="314" r="10" fill="#fff" stroke="none"/>
+  <!-- Nase, Mund, Schnurrhaare -->
+  <path d="M284 384 Q300 376 316 384 Q310 400 300 403 Q290 400 284 384 Z" fill="#2b2b2b" stroke-width="6"/>
+  <path d="M268 416 Q284 434 300 406 Q316 434 332 416" stroke-width="7"/>
+  <path d="M196 388 L108 376" stroke-width="6"/>
+  <path d="M196 410 L112 422" stroke-width="6"/>
+  <path d="M404 388 L492 376" stroke-width="6"/>
+  <path d="M404 410 L488 422" stroke-width="6"/>
+  <!-- Wollknäuel -->
+  <path d="M512 642 Q468 704 398 676" stroke-width="7"/>
+  <circle cx="625" cy="600" r="115" fill="#fff" data-c="#e05fa8"/>
+  <path d="M548 515 Q640 560 650 712" stroke-width="7"/>
+  <path d="M590 490 Q700 540 735 620" stroke-width="7"/>
+  <path d="M512 580 Q570 620 580 705" stroke-width="7"/>
+</g>
+</svg>

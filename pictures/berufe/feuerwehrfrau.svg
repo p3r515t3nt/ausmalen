@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3e0">
+<title>Feuerwehrfrau</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="768" rx="440" ry="66" fill="#fff" data-c="#9ccc65"/>
+  <!-- Wasserstrahl -->
+  <path d="M640 268 C676 170 736 96 830 58 L830 190 C760 206 712 252 684 318 Z" fill="#fff" data-c="#64b5f6"/>
+  <path d="M694 220 C716 172 750 138 792 118" stroke-width="7"/>
+  <!-- Wassertropfen (fest) -->
+  <path d="M576 116 C592 140 602 156 602 172 C602 190 590 200 576 200 C562 200 550 190 550 172 C550 156 560 140 576 116 Z" stroke-width="7"/>
+  <path d="M752 270 C768 294 778 310 778 326 C778 344 766 354 752 354 C738 354 726 344 726 326 C726 310 736 294 752 270 Z" stroke-width="7"/>
+  <!-- Schlauch -->
+  <path d="M516 440 C494 584 528 704 652 720 L830 720 L830 654 L662 654 C592 642 568 562 582 446 Z" fill="#fff" data-c="#ffb74d"/>
+  <!-- Pferdeschwanz -->
+  <path d="M206 238 C130 206 56 262 64 350 C68 398 112 412 128 380 C140 350 150 308 214 300 Z" fill="#fff" data-c="#8d5524"/>
+  <path d="M92 300 Q110 330 104 366" stroke-width="7"/>
+  <!-- Hose (Beine) -->
+  <rect x="232" y="556" width="178" height="150" rx="30" fill="#fff" data-c="#3f51b5"/>
+  <path d="M321 610 L321 704" stroke-width="7"/>
+  <!-- Stiefel -->
+  <rect x="210" y="672" width="112" height="78" rx="32" fill="#fff" data-c="#424242"/>
+  <rect x="320" y="672" width="112" height="78" rx="32" fill="#fff" data-c="#424242"/>
+  <!-- Jacke -->
+  <rect x="208" y="372" width="226" height="230" rx="66" fill="#fff" data-c="#3f51b5"/>
+  <path d="M321 400 L321 516" stroke-width="7"/>
+  <!-- Leuchtstreifen -->
+  <rect x="204" y="516" width="234" height="50" rx="14" fill="#fff" data-c="#ffeb3b"/>
+  <!-- hängender Arm mit Handschuh -->
+  <ellipse cx="200" cy="474" rx="46" ry="92" transform="rotate(18 200 474)" fill="#fff" data-c="#3f51b5"/>
+  <circle cx="172" cy="566" r="52" fill="#fff" data-c="#fdd835"/>
+  <!-- Strahlrohr -->
+  <path d="M503 395 L640 258 L684 302 L547 439 Z" fill="#fff" data-c="#b0bec5"/>
+  <path d="M612 286 L656 330" stroke-width="7"/>
+  <!-- Arm mit Strahlrohr -->
+  <ellipse cx="468" cy="424" rx="92" ry="46" transform="rotate(-12 468 424)" fill="#fff" data-c="#3f51b5"/>
+  <circle cx="550" cy="404" r="52" fill="#fff" data-c="#fdd835"/>
+  <!-- Kopf -->
+  <circle cx="320" cy="252" r="150" fill="#fff" data-c="#ffd6b0"/>
+  <!-- Helm -->
+  <path d="M174 236 C174 48 466 48 466 236 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M320 92 L320 220" stroke-width="7"/>
+  <path d="M142 222 Q320 188 498 222 Q518 246 498 268 Q320 234 142 268 Q122 246 142 222 Z" fill="#fff" data-c="#ffc107"/>
+  <!-- Augen (fest) -->
+  <circle cx="262" cy="296" r="35" fill="#fff"/>
+  <circle cx="378" cy="296" r="35" fill="#fff"/>
+  <circle cx="268" cy="300" r="19" fill="#2b2b2b"/>
+  <circle cx="372" cy="300" r="19" fill="#2b2b2b"/>
+  <circle cx="275" cy="293" r="7" fill="#fff" stroke="none"/>
+  <circle cx="379" cy="293" r="7" fill="#fff" stroke="none"/>
+  <!-- Wimpern -->
+  <path d="M232 272 L218 262" stroke-width="7"/>
+  <path d="M408 272 L422 262" stroke-width="7"/>
+  <!-- Mund und Wangen -->
+  <path d="M282 352 Q320 386 358 352" stroke-width="8"/>
+  <path d="M204 344 q16 10 32 0" stroke-width="6"/>
+  <path d="M404 344 q16 10 32 0" stroke-width="6"/>
+</g>
+</svg>

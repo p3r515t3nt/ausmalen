@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff8e1">
+<title>Bäcker</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="770" rx="420" ry="60" fill="#fff" data-c="#d7b98c"/>
+  <!-- Hose -->
+  <rect x="248" y="600" width="184" height="124" rx="30" fill="#fff" data-c="#90a4ae"/>
+  <path d="M340 650 L340 720" stroke-width="7"/>
+  <!-- Schuhe -->
+  <rect x="222" y="690" width="120" height="72" rx="32" fill="#fff" data-c="#5d4037"/>
+  <rect x="338" y="690" width="120" height="72" rx="32" fill="#fff" data-c="#5d4037"/>
+  <!-- Bäckerjacke -->
+  <rect x="206" y="408" width="268" height="244" rx="84" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Halstuch -->
+  <path d="M266 410 L414 410 L340 502 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Schürze -->
+  <path d="M266 506 L414 506 L428 630 Q340 650 252 630 Z" fill="#fff" data-c="#81d4fa"/>
+  <path d="M266 518 L228 448" stroke-width="7"/>
+  <path d="M414 518 L452 448" stroke-width="7"/>
+  <rect x="300" y="548" width="80" height="54" rx="14" stroke-width="7"/>
+  <!-- Arm unten mit Hand -->
+  <ellipse cx="208" cy="500" rx="44" ry="84" transform="rotate(14 208 500)" fill="#fff" data-c="#f4f7fb"/>
+  <circle cx="188" cy="586" r="48" fill="#fff" data-c="#ffd9b8"/>
+  <!-- Arm hoch -->
+  <ellipse cx="510" cy="440" rx="88" ry="44" transform="rotate(-24 510 440)" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Brezel -->
+  <g transform="translate(626 222) scale(0.88)">
+    <path d="M0 -50 C-46 -118 -160 -112 -156 -10 C-152 84 -86 140 0 140 C86 140 152 84 156 -10 C160 -112 46 -118 0 -50 Z" fill="#fff" data-c="#c27a35"/>
+    <path d="M-28 -10 C-42 -62 -112 -74 -114 -16 C-116 28 -74 46 -40 36 Q-22 22 -28 -10 Z" fill="#fff" data-c="#fff8e1"/>
+    <path d="M28 -10 C42 -62 112 -74 114 -16 C116 28 74 46 40 36 Q22 22 28 -10 Z" fill="#fff" data-c="#fff8e1"/>
+    <path d="M-34 36 Q0 56 44 100"/>
+    <path d="M34 36 Q0 56 -44 100"/>
+    <path d="M-44 100 Q0 112 44 100"/>
+    <!-- Salzkörner (erst beim Ausmalen sichtbar) -->
+    <rect x="-87" y="-83" width="14" height="10" rx="3" fill="#fff" stroke="none" transform="rotate(-20 -80 -78)"/>
+    <rect x="73" y="-83" width="14" height="10" rx="3" fill="#fff" stroke="none" transform="rotate(20 80 -78)"/>
+    <rect x="-143" y="-19" width="14" height="10" rx="3" fill="#fff" stroke="none" transform="rotate(70 -136 -14)"/>
+    <rect x="129" y="-19" width="14" height="10" rx="3" fill="#fff" stroke="none" transform="rotate(-70 136 -14)"/>
+    <rect x="-107" y="65" width="14" height="10" rx="3" fill="#fff" stroke="none" transform="rotate(40 -100 70)"/>
+    <rect x="93" y="65" width="14" height="10" rx="3" fill="#fff" stroke="none" transform="rotate(-40 100 70)"/>
+  </g>
+  <!-- Hand hält die Brezel -->
+  <circle cx="594" cy="384" r="48" fill="#fff" data-c="#ffd9b8"/>
+  <!-- Kopf -->
+  <circle cx="340" cy="290" r="140" fill="#fff" data-c="#ffd9b8"/>
+  <!-- Haare -->
+  <path d="M202 270 Q192 194 250 184 L430 184 Q488 194 478 270 Q444 234 406 248 Q374 220 340 246 Q306 220 274 248 Q236 234 202 270 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Bäckermütze -->
+  <path d="M226 168 Q162 120 204 72 Q230 24 290 40 Q340 -2 390 40 Q450 24 476 72 Q518 120 454 168 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M290 102 Q302 136 296 164" stroke-width="7"/>
+  <path d="M390 102 Q378 136 384 164" stroke-width="7"/>
+  <rect x="214" y="136" width="252" height="68" rx="22" fill="#fff" data-c="#e0e0e0"/>
+  <!-- Augen (fest) -->
+  <circle cx="286" cy="316" r="34" fill="#fff"/>
+  <circle cx="394" cy="316" r="34" fill="#fff"/>
+  <circle cx="292" cy="320" r="18" fill="#2b2b2b"/>
+  <circle cx="388" cy="320" r="18" fill="#2b2b2b"/>
+  <circle cx="299" cy="313" r="7" fill="#fff" stroke="none"/>
+  <circle cx="395" cy="313" r="7" fill="#fff" stroke="none"/>
+  <!-- Mund und Wangen -->
+  <path d="M304 370 Q340 404 376 370" stroke-width="8"/>
+  <path d="M224 366 q16 10 32 0" stroke-width="6"/>
+  <path d="M424 366 q16 10 32 0" stroke-width="6"/>
+</g>
+</svg>

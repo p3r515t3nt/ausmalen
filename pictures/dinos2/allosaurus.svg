@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6ff">
+<title>Allosaurus</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke -->
+  <path d="M560 160 Q522 160 522 126 Q522 92 564 92 Q576 46 626 46 Q670 46 684 84 Q734 80 738 124 Q740 160 702 160 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="805" rx="490" ry="100" fill="#fff" data-c="#aed581"/>
+  <!-- hinteres Bein (fern) -->
+  <path d="M540 516 C540 440 680 440 680 526 C680 586 664 636 662 690 L666 724 Q668 752 640 752 L560 752 Q530 752 534 720 Q540 694 578 690 C562 630 540 586 540 516 Z" fill="#fff" data-c="#f9a825"/>
+  <!-- Schwanz -->
+  <path d="M540 384 C624 364 704 322 760 268 Q790 244 784 290 C764 384 680 474 560 524 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Körper -->
+  <ellipse cx="450" cy="462" rx="206" ry="138" transform="rotate(-12 450 462)" fill="#fff" data-c="#ffca28"/>
+  <!-- Streifen -->
+  <path d="M440 354 q12 32 4 62" stroke-width="7"/>
+  <path d="M514 342 q12 34 4 66" stroke-width="7"/>
+  <path d="M588 346 q10 30 0 60" stroke-width="7"/>
+  <path d="M680 344 q10 26 -2 52" stroke-width="7"/>
+  <!-- Bauch -->
+  <ellipse cx="362" cy="506" rx="108" ry="72" transform="rotate(-24 362 506)" fill="#fff" data-c="#fff3c4"/>
+  <!-- vorderes Bein -->
+  <path d="M436 520 C436 440 590 440 590 530 C590 590 572 640 570 690 L574 724 Q576 752 548 752 L440 752 Q408 752 412 720 Q418 694 466 690 C458 630 436 590 436 520 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Ärmchen -->
+  <path d="M356 432 C350 398 296 398 282 428 L236 484 Q214 512 236 532 Q260 550 282 526 L334 476 Q362 458 356 432 Z" fill="#fff" data-c="#f9a825"/>
+  <path d="M226 498 l-18 -6" stroke-width="7"/>
+  <path d="M236 532 l-12 14" stroke-width="7"/>
+  <!-- Hörnchen -->
+  <path d="M222 200 Q236 84 296 92 Q336 104 330 200 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M98 236 Q88 116 168 112 Q218 122 214 214 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- Kopf -->
+  <path d="M402 300 C402 218 344 172 262 172 C192 172 130 190 90 220 C48 248 38 302 60 338 C82 374 132 388 200 388 L300 388 C362 388 402 352 402 300 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Auge -->
+  <circle cx="276" cy="250" r="44" fill="#fff"/>
+  <circle cx="264" cy="256" r="23" fill="#2b2b2b"/>
+  <circle cx="272" cy="246" r="8" fill="#fff" stroke="none"/>
+  <!-- Maul, Zähne, Nase -->
+  <path d="M110 336 L122 360 L134 338 Z" fill="#fff" stroke-width="6"/>
+  <path d="M176 346 L188 370 L200 346 Z" fill="#fff" stroke-width="6"/>
+  <path d="M64 318 Q170 360 300 326"/>
+  <path d="M300 326 q14 -4 18 -20"/>
+  <circle cx="92" cy="252" r="7" fill="#2b2b2b"/>
+  <path d="M336 300 q20 12 40 0" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M470 752 v-22" stroke-width="7"/>
+  <path d="M504 752 v-22" stroke-width="7"/>
+  <path d="M594 754 v-20" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff4d6">
+<title>Hörnchen-Monster</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="812" rx="480" ry="110" fill="#fff" data-c="#8bd46a"/>
+  <!-- Viele bunte Hörnchen -->
+  <path d="M-62 34 Q-56 -60 0 -132 Q56 -60 62 34 Z" transform="translate(212 322) rotate(-50)" fill="#fff" data-c="#ff5d6c"/>
+  <path d="M-62 34 Q-56 -60 0 -132 Q56 -60 62 34 Z" transform="translate(300 262) rotate(-22)" fill="#fff" data-c="#ffa24c"/>
+  <path d="M-62 34 Q-56 -60 0 -132 Q56 -60 62 34 Z" transform="translate(400 236) rotate(0)" fill="#fff" data-c="#ffe04d"/>
+  <path d="M-62 34 Q-56 -60 0 -132 Q56 -60 62 34 Z" transform="translate(500 262) rotate(22)" fill="#fff" data-c="#6cc6ff"/>
+  <path d="M-62 34 Q-56 -60 0 -132 Q56 -60 62 34 Z" transform="translate(588 322) rotate(50)" fill="#fff" data-c="#b48cff"/>
+  <!-- Arme hoch (hinter dem Körper) -->
+  <ellipse cx="148" cy="560" rx="52" ry="96" transform="rotate(50 148 560)" fill="#fff" data-c="#3fb8a6"/>
+  <ellipse cx="652" cy="560" rx="52" ry="96" transform="rotate(-50 652 560)" fill="#fff" data-c="#3fb8a6"/>
+  <!-- Füße -->
+  <ellipse cx="284" cy="716" rx="96" ry="52" fill="#fff" data-c="#ff8fb1"/>
+  <ellipse cx="516" cy="716" rx="96" ry="52" fill="#fff" data-c="#ff8fb1"/>
+  <path d="M262 740 v26 M306 740 v26 M494 740 v26 M538 740 v26" stroke-width="7"/>
+  <!-- Körper -->
+  <path d="M150 440 C150 310 250 236 400 236 C550 236 650 310 650 440 L650 560 C650 652 580 694 400 694 C220 694 150 652 150 560 Z" fill="#fff" data-c="#62d2bf"/>
+  <!-- Augen -->
+  <circle cx="318" cy="392" r="58" fill="#fff"/>
+  <circle cx="324" cy="398" r="30.2" fill="#2b2b2b"/>
+  <circle cx="334.9" cy="387.1" r="10.3" fill="#fff" stroke="none"/>
+  <circle cx="482" cy="392" r="58" fill="#fff"/>
+  <circle cx="476" cy="398" r="30.2" fill="#2b2b2b"/>
+  <circle cx="486.9" cy="387.1" r="10.3" fill="#fff" stroke="none"/>
+  <!-- Mund -->
+  <path d="M282 486 Q400 514 518 486 Q500 600 400 600 Q300 600 282 486 Z" fill="#fff" data-c="#e9465f"/>
+  <path d="M318 496 L322 528 L350 528 L352 502" fill="#fff" stroke-width="7"/>
+  <path d="M448 502 L450 528 L478 528 L482 496" fill="#fff" stroke-width="7"/>
+  <!-- Bäckchen -->
+  <path d="M200 466 q24 14 48 0" stroke-width="7"/>
+  <path d="M552 466 q24 14 48 0" stroke-width="7"/>
+  <!-- Bauchnabel -->
+  <path d="M388 648 q12 12 24 0" stroke-width="7"/>
+</g>
+</svg>

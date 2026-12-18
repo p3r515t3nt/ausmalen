@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e0f7fa">
+<title>Ärztin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Lockenhaar hinten -->
+  <path d="M636 300 Q681 361 613 397 Q625 472 547 475 Q525 549 453 518 Q400 576 347 518 Q275 549 253 475 Q175 472 187 397 Q119 361 164 300 Q119 239 187 203 Q175 128 253 125 Q275 51 347 82 Q400 24 453 82 Q525 51 547 125 Q625 128 613 203 Q681 239 636 300 Z" fill="#fff" data-c="#4e342e"/>
+  <!-- Arztkittel -->
+  <path d="M100 830 L110 640 Q122 500 270 460 L530 460 Q678 500 690 640 L700 830 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M400 600 L400 830" stroke-width="7"/>
+  <path d="M200 620 Q186 720 196 830" stroke-width="7"/>
+  <path d="M600 620 Q614 720 604 830" stroke-width="7"/>
+  <!-- T-Shirt im Ausschnitt -->
+  <path d="M322 450 L478 450 L400 602 Z" fill="#fff" data-c="#f06292"/>
+  <!-- Kreuz -->
+  <path d="M258 596 L298 596 L298 632 L334 632 L334 672 L298 672 L298 708 L258 708 L258 672 L222 672 L222 632 L258 632 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Kitteltasche mit Stiften -->
+  <path d="M520 664 L520 616" stroke-width="12"/>
+  <path d="M556 664 L556 628" stroke-width="12"/>
+  <rect x="478" y="652" width="130" height="112" rx="18" fill="#fff" data-c="#90caf9"/>
+  <!-- Stethoskop -->
+  <path d="M318 456 C296 560 330 648 392 664" stroke-width="12"/>
+  <path d="M482 456 C504 560 474 640 418 662" stroke-width="12"/>
+  <circle cx="405" cy="712" r="50" fill="#fff" data-c="#b0bec5"/>
+  <circle cx="405" cy="712" r="22"/>
+  <!-- Kopf -->
+  <circle cx="400" cy="292" r="168" fill="#fff" data-c="#c68642"/>
+  <!-- Pony -->
+  <path d="M236 280 Q214 118 400 110 Q586 118 564 280 Q546 226 476 222 Q440 266 400 226 Q360 266 324 222 Q254 226 236 280 Z" fill="#fff" data-c="#4e342e"/>
+  <!-- Stirnband mit Spiegel -->
+  <path d="M238 178 Q400 36 562 178 L544 212 Q400 86 256 212 Z" fill="#fff" data-c="#4fc3f7"/>
+  <circle cx="304" cy="150" r="56" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="304" cy="150" r="24"/>
+  <!-- Augen (fest) -->
+  <circle cx="336" cy="318" r="38" fill="#fff"/>
+  <circle cx="464" cy="318" r="38" fill="#fff"/>
+  <circle cx="343" cy="322" r="20" fill="#2b2b2b"/>
+  <circle cx="457" cy="322" r="20" fill="#2b2b2b"/>
+  <circle cx="351" cy="314" r="7" fill="#fff" stroke="none"/>
+  <circle cx="465" cy="314" r="7" fill="#fff" stroke="none"/>
+  <path d="M302 292 L288 280" stroke-width="7"/>
+  <path d="M498 292 L512 280" stroke-width="7"/>
+  <!-- Mund und Wangen -->
+  <path d="M356 386 Q400 422 444 386" stroke-width="8"/>
+  <path d="M270 380 q18 11 36 0" stroke-width="6"/>
+  <path d="M494 380 q18 11 36 0" stroke-width="6"/>
+</g>
+</svg>

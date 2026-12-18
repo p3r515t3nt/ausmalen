@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d4f1ff">
+<title>Dreirad</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <path d="M-20 716 Q400 684 820 716 V820 H-20 Z" fill="#fff" data-c="#7ed957"/>
+  <!-- hinteres Rad (dahinter) -->
+  <circle cx="122" cy="598" r="94" fill="#fff" data-c="#3a3a3a"/>
+  <circle cx="122" cy="598" r="52"/>
+  <!-- Hinterrad vorne -->
+  <circle cx="232" cy="626" r="104" fill="#fff" data-c="#3a3a3a"/>
+  <circle cx="232" cy="626" r="62" fill="#fff" data-c="#ff9800"/>
+  <!-- Rahmen -->
+  <rect x="162" y="483" width="443" height="64" rx="32" transform="rotate(-30.1 384 515)" fill="#fff" data-c="#e53935"/>
+  <!-- Vorderrad -->
+  <circle cx="590" cy="560" r="170" fill="#fff" data-c="#3a3a3a"/>
+  <circle cx="590" cy="560" r="110" fill="#fff" data-c="#ff9800"/>
+  <!-- Gabel -->
+  <rect x="394" y="391" width="342" height="58" rx="29" transform="rotate(-100.1 565 420)" fill="#fff" data-c="#e53935"/>
+  <!-- Pedal -->
+  <rect x="532" y="581" width="190" height="62" rx="31" transform="rotate(54.6 627 612)" fill="#fff" data-c="#9e9e9e"/>
+  <rect x="606" y="648" width="116" height="48" rx="16" fill="#fff" data-c="#3a3a3a"/>
+  <!-- Naben (fest) -->
+  <circle cx="590" cy="560" r="24" fill="#fff"/>
+  <circle cx="232" cy="626" r="18" fill="#fff"/>
+  <!-- Lehne und Sitz -->
+  <rect x="236" y="352" width="66" height="150" rx="33" transform="rotate(-14 269 500)" fill="#fff" data-c="#2196f3"/>
+  <path d="M264 474 Q264 440 312 440 H414 Q450 440 450 472 Q450 504 414 504 H304 Q264 504 264 474 Z" fill="#fff" data-c="#2196f3"/>
+  <!-- Ball im Körbchen -->
+  <circle cx="660" cy="236" r="70" fill="#fff" data-c="#e53935"/>
+  <path d="M600 200 Q660 232 722 204" stroke-width="7"/>
+  <!-- Körbchen -->
+  <path d="M554 252 H764 L740 392 Q659 410 578 392 Z" fill="#fff" data-c="#ffcc80"/>
+  <path d="M564 300 H754 M570 346 H746 M622 260 L630 398 M696 260 L690 398" stroke-width="6"/>
+  <!-- Lenkergriff -->
+  <rect x="411" y="240" width="167" height="58" rx="29" transform="rotate(-172.6 494 269)" fill="#fff" data-c="#3a3a3a"/>
+</g>
+</svg>

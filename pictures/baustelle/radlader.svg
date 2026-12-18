@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Radlader</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke -->
+  <path d="M60 130 Q54 82 104 86 Q128 46 172 64 Q220 52 230 96 Q270 100 262 130 Q258 150 234 150 L86 150 Q60 150 60 130 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <path d="M-20 716 Q400 694 820 716 L820 820 L-20 820 Z" fill="#fff" data-c="#bcaaa4"/>
+  <!-- Dach und Kabine -->
+  <rect x="406" y="168" width="282" height="46" rx="20" fill="#fff" data-c="#546e7a"/>
+  <rect x="432" y="206" width="232" height="240" rx="14" fill="#fff" data-c="#ffb300"/>
+  <rect x="462" y="236" width="172" height="150" rx="20" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Hubarm -->
+  <path d="M190 360 L420 412 L420 518 L190 466 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- Körper -->
+  <rect x="360" y="424" width="410" height="190" rx="32" fill="#fff" data-c="#fdd835"/>
+  <!-- Räder -->
+  <circle cx="284" cy="620" r="104" fill="#fff" data-c="#455a64"/>
+  <circle cx="654" cy="620" r="104" fill="#fff" data-c="#455a64"/>
+  <circle cx="284" cy="620" r="54" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="654" cy="620" r="54" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Sand in der Schaufel -->
+  <path d="M30 346 Q50 236 130 256 Q190 206 256 318 Z" fill="#fff" data-c="#f2c46d"/>
+  <!-- Schaufel -->
+  <path d="M36 330 L252 302 C296 362 288 462 236 496 Q220 508 196 508 L30 508 Q12 508 18 490 L36 470 Z" fill="#fff" data-c="#90a4ae"/>
+  <path d="M206 318 C240 370 236 450 196 480" stroke-width="7"/>
+  <!-- Gesicht -->
+  <circle cx="452" cy="490" r="28" fill="#fff" stroke-width="7"/>
+  <circle cx="534" cy="490" r="28" fill="#fff" stroke-width="7"/>
+  <circle cx="448" cy="493" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="530" cy="493" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="454" cy="486" r="6" fill="#fff" stroke="none"/>
+  <circle cx="536" cy="486" r="6" fill="#fff" stroke="none"/>
+  <path d="M470 536 Q493 558 516 536"/>
+</g>
+</svg>

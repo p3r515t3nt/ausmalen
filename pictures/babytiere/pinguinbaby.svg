@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff1fb">
+<title>Pinguinbaby</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wasser -->
+  <path d="M-20 660 Q60 630 140 660 Q220 690 300 660 Q380 630 460 660 Q540 690 620 660 Q700 630 780 660 Q800 668 820 660 L820 830 L-20 830 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Eisscholle -->
+  <path d="M70 640 Q80 572 200 566 L600 562 Q722 568 730 640 Q716 716 400 718 Q84 716 70 640 Z" fill="#fff" data-c="#e3f2fd"/>
+  <path d="M120 660 L220 660 M560 676 L680 664" stroke-width="7"/>
+  <!-- Flügel -->
+  <ellipse cx="226" cy="448" rx="58" ry="116" transform="rotate(24 226 448)" fill="#fff" data-c="#78909c"/>
+  <ellipse cx="574" cy="448" rx="58" ry="116" transform="rotate(-24 574 448)" fill="#fff" data-c="#78909c"/>
+  <!-- flauschiger Körper -->
+  <path d="M230 420 Q210 330 300 300 L500 300 Q590 330 570 420 Q596 470 570 520 Q580 580 520 600 Q500 626 460 610 Q430 630 400 612 Q370 630 340 610 Q300 626 280 600 Q220 580 230 520 Q204 470 230 420 Z" fill="#fff" data-c="#b0bec5"/>
+  <path d="M330 470 q14 14 28 0 M442 470 q14 14 28 0 M386 530 q14 14 28 0" stroke-width="6"/>
+  <!-- Füße -->
+  <path d="M248 654 Q248 600 300 600 Q332 586 356 602 Q400 608 394 654 Q330 672 248 654 Z" fill="#fff" data-c="#ffa726"/>
+  <path d="M406 654 Q400 608 444 602 Q468 586 500 600 Q552 600 552 654 Q470 672 406 654 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- Kopf mit Kappe -->
+  <path d="M400 104 Q420 80 440 96 Q560 112 572 250 Q576 366 400 384 Q224 366 228 250 Q240 120 360 100 Q380 80 400 104 Z" fill="#fff" data-c="#455a64"/>
+  <!-- Gesicht -->
+  <ellipse cx="400" cy="276" rx="132" ry="98" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Augen -->
+  <circle cx="346" cy="260" r="38" fill="#fff"/>
+  <circle cx="454" cy="260" r="38" fill="#fff"/>
+  <circle cx="352" cy="266" r="23" fill="#2b2b2b"/>
+  <circle cx="448" cy="266" r="23" fill="#2b2b2b"/>
+  <circle cx="360" cy="256" r="8" fill="#fff" stroke="none"/>
+  <circle cx="456" cy="256" r="8" fill="#fff" stroke="none"/>
+  <!-- Schnabel -->
+  <path d="M372 318 Q400 304 428 318 Q414 346 400 346 Q386 346 372 318 Z" fill="#2b2b2b"/>
+  <!-- Bäckchen -->
+  <path d="M290 318 q18 12 36 0" stroke-width="7"/>
+  <path d="M474 318 q18 12 36 0" stroke-width="7"/>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Kran</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke -->
+  <path d="M560 96 Q556 50 604 54 Q626 18 668 36 Q714 26 722 66 Q764 70 756 100 Q752 116 730 116 L584 116 Q560 116 560 96 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <path d="M-20 742 Q400 716 820 742 L820 820 L-20 820 Z" fill="#fff" data-c="#bcaaa4"/>
+  <!-- Seile von der Spitze (fest) -->
+  <line x1="220" y1="52" x2="58" y2="140" stroke-width="7"/>
+  <line x1="220" y1="52" x2="520" y2="140" stroke-width="7"/>
+  <!-- Turmspitze -->
+  <path d="M150 150 L206 46 Q220 24 234 46 L290 150 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Turm -->
+  <rect x="168" y="150" width="104" height="560" fill="#fff" data-c="#fdd835"/>
+  <polyline points="168,230 272,300 168,370 272,440 168,510 272,580 168,650 272,710" stroke-width="7"/>
+  <!-- Gegengewicht -->
+  <rect x="46" y="196" width="112" height="104" rx="14" fill="#fff" data-c="#90a4ae"/>
+  <!-- Ausleger -->
+  <rect x="30" y="134" width="740" height="72" rx="18" fill="#fff" data-c="#fdd835"/>
+  <polyline points="300,134 340,206 380,134 420,206 460,134 500,206 540,134 580,206 620,134 660,206 700,134 740,206" stroke-width="6"/>
+  <!-- Fundament -->
+  <rect x="100" y="680" width="240" height="80" rx="18" fill="#fff" data-c="#9e9e9e"/>
+  <!-- Seile zum Haken (fest) -->
+  <line x1="584" y1="206" x2="584" y2="290"/>
+  <line x1="636" y1="206" x2="636" y2="290"/>
+  <!-- Seile zur Palette (fest, hinter dem Haken) -->
+  <line x1="548" y1="430" x2="472" y2="490" stroke-width="7"/>
+  <line x1="560" y1="430" x2="748" y2="490" stroke-width="7"/>
+  <!-- Hakenflasche -->
+  <rect x="548" y="282" width="124" height="96" rx="20" fill="#fff" data-c="#e53935"/>
+  <!-- Dicker Haken -->
+  <path d="M592 372 L632 372 L632 426 A52 52 0 0 1 528 426 L528 400 L568 400 L568 426 A12 12 0 0 0 592 426 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Ziegelstapel -->
+  <rect x="470" y="490" width="140" height="74" rx="8" fill="#fff" data-c="#e64a19"/>
+  <rect x="610" y="490" width="140" height="74" rx="8" fill="#fff" data-c="#ff8a65"/>
+  <rect x="470" y="564" width="140" height="74" rx="8" fill="#fff" data-c="#ff8a65"/>
+  <rect x="610" y="564" width="140" height="74" rx="8" fill="#fff" data-c="#e64a19"/>
+  <!-- Palette -->
+  <rect x="454" y="636" width="312" height="34" rx="8" fill="#fff" data-c="#a1887f"/>
+  <!-- Kabine mit Gesicht im Fenster -->
+  <rect x="252" y="196" width="176" height="170" rx="28" fill="#fff" data-c="#ff9800"/>
+  <rect x="276" y="218" width="128" height="124" rx="20" fill="#fff" data-c="#b3e5fc"/>
+  <circle cx="314" cy="264" r="24" fill="#fff" stroke-width="7"/>
+  <circle cx="368" cy="264" r="24" fill="#fff" stroke-width="7"/>
+  <circle cx="317" cy="267" r="13" fill="#2b2b2b" stroke="none"/>
+  <circle cx="371" cy="267" r="13" fill="#2b2b2b" stroke="none"/>
+  <circle cx="322" cy="261" r="5" fill="#fff" stroke="none"/>
+  <circle cx="376" cy="261" r="5" fill="#fff" stroke="none"/>
+  <path d="M318 304 Q341 326 364 304" stroke-width="8"/>
+</g>
+</svg>

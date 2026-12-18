@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d8f1ff">
+<title>Betonmischer</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="680" cy="118" r="58" fill="#fff" data-c="#ffd54f"/>
+  <line x1="680" y1="40" x2="680" y2="16" transform="rotate(-45 680 118)"/>
+  <line x1="680" y1="40" x2="680" y2="16" transform="rotate(-90 680 118)"/>
+  <line x1="680" y1="40" x2="680" y2="16" transform="rotate(-135 680 118)"/>
+  <line x1="680" y1="40" x2="680" y2="16" transform="rotate(45 680 118)"/>
+  <line x1="680" y1="40" x2="680" y2="16" transform="rotate(90 680 118)"/>
+  <!-- Boden -->
+  <path d="M-20 712 Q400 688 820 712 L820 820 L-20 820 Z" fill="#fff" data-c="#d7ccc8"/>
+  <!-- Rahmen -->
+  <rect x="52" y="548" width="700" height="74" rx="16" fill="#fff" data-c="#78909c"/>
+  <!-- Trommel (drei Teile, schräg) -->
+  <g transform="rotate(12 310 400)">
+    <path d="M230 259 A235 150 0 0 0 230 541 Q262 400 230 259 Z" fill="#fff" data-c="#ff9800"/>
+    <path d="M230 259 Q262 400 230 541 A235 150 0 0 0 340 549 Q372 400 340 251 A235 150 0 0 0 230 259 Z" fill="#fff" data-c="#fdd835"/>
+    <path d="M340 251 Q372 400 340 549 A235 150 0 0 0 340 251 Z" fill="#fff" data-c="#ff9800"/>
+    <!-- Einfüllöffnung -->
+    <ellipse cx="92" cy="400" rx="40" ry="88" fill="#fff" data-c="#90a4ae"/>
+    <ellipse cx="92" cy="400" rx="16" ry="44" fill="#2b2b2b"/>
+  </g>
+  <!-- Fahrerhaus -->
+  <path d="M520 296 L656 296 Q684 296 696 322 L752 442 Q762 462 762 486 L762 604 L520 604 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M552 328 L646 328 Q662 328 670 344 L714 440 L552 440 Z" fill="#fff" data-c="#b3e5fc"/>
+  <ellipse cx="748" cy="548" rx="11" ry="18" fill="#fff"/>
+  <!-- Räder -->
+  <circle cx="160" cy="636" r="84" fill="#fff" data-c="#455a64"/>
+  <circle cx="350" cy="636" r="84" fill="#fff" data-c="#455a64"/>
+  <circle cx="636" cy="636" r="84" fill="#fff" data-c="#455a64"/>
+  <circle cx="160" cy="636" r="50" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="350" cy="636" r="50" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="636" cy="636" r="50" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Gesicht -->
+  <circle cx="590" cy="494" r="28" fill="#fff" stroke-width="7"/>
+  <circle cx="686" cy="494" r="28" fill="#fff" stroke-width="7"/>
+  <circle cx="594" cy="497" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="690" cy="497" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="600" cy="490" r="6" fill="#fff" stroke="none"/>
+  <circle cx="696" cy="490" r="6" fill="#fff" stroke="none"/>
+  <path d="M614 538 Q638 562 662 538"/>
+</g>
+</svg>

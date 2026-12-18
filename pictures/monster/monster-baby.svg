@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f3ff">
+<title>Monster-Baby</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Krabbeldecke -->
+  <ellipse cx="400" cy="790" rx="440" ry="92" fill="#fff" data-c="#ffd1e8"/>
+  <!-- Hörnchen (schauen aus der Mütze) -->
+  <path d="M224 308 C172 262 160 196 188 138 C214 196 262 222 302 248 Z" fill="#fff" data-c="#ffe082"/>
+  <path d="M576 308 C628 262 640 196 612 138 C586 196 538 222 498 248 Z" fill="#fff" data-c="#ffe082"/>
+  <!-- Körperchen -->
+  <ellipse cx="400" cy="626" rx="186" ry="130" fill="#fff" data-c="#9ccc65"/>
+  <!-- Füßchen -->
+  <ellipse cx="296" cy="736" rx="74" ry="50" fill="#fff" data-c="#ffab91"/>
+  <ellipse cx="504" cy="736" rx="74" ry="50" fill="#fff" data-c="#ffab91"/>
+  <path d="M276 724 v20 M314 724 v20 M486 724 v20 M524 724 v20" stroke-width="7"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="410" rx="224" ry="196" fill="#fff" data-c="#9ccc65"/>
+  <!-- Mütze -->
+  <path d="M212 330 C206 176 300 106 400 106 C500 106 594 176 588 330 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M300 150 Q290 230 296 300 M400 112 V300 M500 150 Q510 230 504 300" stroke-width="7"/>
+  <!-- Mützenrand -->
+  <path d="M190 318 Q400 262 610 318 Q622 350 608 378 Q400 322 192 378 Q178 350 190 318 Z" fill="#fff" data-c="#ffeb3b"/>
+  <!-- Bommel -->
+  <circle cx="400" cy="96" r="52" fill="#fff" data-c="#ff7043"/>
+  <!-- Augen -->
+  <circle cx="320" cy="432" r="52" fill="#fff"/>
+  <circle cx="326" cy="438" r="27" fill="#2b2b2b"/>
+  <circle cx="336" cy="428" r="9" fill="#fff" stroke="none"/>
+  <circle cx="480" cy="432" r="52" fill="#fff"/>
+  <circle cx="474" cy="438" r="27" fill="#2b2b2b"/>
+  <circle cx="484" cy="428" r="9" fill="#fff" stroke="none"/>
+  <!-- Bäckchen -->
+  <path d="M226 500 q22 14 44 0" stroke-width="7"/>
+  <path d="M530 500 q22 14 44 0" stroke-width="7"/>
+  <!-- Schnuller -->
+  <path d="M400 492 C350 470 302 478 300 512 C302 546 350 554 400 536 C450 554 498 546 500 512 C498 478 450 470 400 492 Z" fill="#fff" data-c="#f06292"/>
+  <circle cx="400" cy="554" r="38" stroke-width="11"/>
+  <circle cx="400" cy="512" r="20" fill="#fff" stroke-width="8"/>
+  <!-- Tupfen -->
+  <circle cx="260" cy="610" r="16" stroke-width="7"/>
+  <circle cx="540" cy="620" r="20" stroke-width="7"/>
+  <circle cx="232" cy="390" r="12" stroke-width="6"/>
+  <circle cx="568" cy="390" r="12" stroke-width="6"/>
+</g>
+</svg>

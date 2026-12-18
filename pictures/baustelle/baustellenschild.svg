@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e1f5fe">
+<title>Baustelle</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke -->
+  <path d="M540 150 Q536 106 582 108 Q604 70 646 88 Q692 78 700 118 Q740 122 734 150 Q730 168 708 168 L562 168 Q540 168 540 150 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <path d="M-20 688 Q400 668 820 688 L820 820 L-20 820 Z" fill="#fff" data-c="#d7ccc8"/>
+  <!-- Schild: Pfosten -->
+  <rect x="152" y="280" width="56" height="400" rx="14" fill="#fff" data-c="#b0bec5"/>
+  <!-- Schild: Dreieck mit Rand -->
+  <path d="M180 66 L304 292 L56 292 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M180 140 L254 264 L106 264 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Bild im Schild (fest): Sandhaufen mit Schaufel -->
+  <path d="M130 258 Q166 218 204 258" stroke-width="7"/>
+  <path d="M188 240 L206 206" stroke-width="7"/>
+  <!-- Absperrbake: Lampe -->
+  <circle cx="380" cy="176" r="52" fill="#fff" data-c="#ffeb3b"/>
+  <path d="M380 92 L380 74 M316 124 L304 112 M444 124 L456 112" stroke-width="8"/>
+  <!-- Absperrbake: Tafel mit Streifen -->
+  <rect x="316" y="212" width="128" height="410" rx="16" fill="#fff" data-c="#f4f7fb"/>
+  <polygon points="316,320 444,240 444,300 316,380" fill="#fff" data-c="#e53935"/>
+  <polygon points="316,440 444,360 444,420 316,500" fill="#fff" data-c="#e53935"/>
+  <polygon points="316,560 444,480 444,540 316,620" fill="#fff" data-c="#e53935"/>
+  <!-- Absperrbake: Fuß -->
+  <rect x="272" y="606" width="216" height="80" rx="22" fill="#fff" data-c="#455a64"/>
+  <!-- Pylon -->
+  <path d="M620 262 Q640 236 660 262 L760 650 L520 650 Z" fill="#fff" data-c="#ff7043"/>
+  <polygon points="597,350 683,350 699,414 581,414" fill="#fff" data-c="#f4f7fb"/>
+  <polygon points="561,490 719,490 737,560 543,560" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Gesicht am Pylon -->
+  <circle cx="612" cy="448" r="19" fill="#fff" stroke-width="6"/>
+  <circle cx="668" cy="448" r="19" fill="#fff" stroke-width="6"/>
+  <circle cx="614" cy="451" r="10" fill="#2b2b2b" stroke="none"/>
+  <circle cx="670" cy="451" r="10" fill="#2b2b2b" stroke="none"/>
+  <circle cx="618" cy="446" r="3.5" fill="#fff" stroke="none"/>
+  <circle cx="674" cy="446" r="3.5" fill="#fff" stroke="none"/>
+  <path d="M626 474 Q640 486 654 474" stroke-width="7"/>
+  <rect x="502" y="640" width="276" height="54" rx="16" fill="#fff" data-c="#ff7043"/>
+</g>
+</svg>

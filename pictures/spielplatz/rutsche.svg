@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d4f1ff">
+<title>Rutsche</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <path d="M-20 716 Q400 680 820 716 V820 H-20 Z" fill="#fff" data-c="#7ed957"/>
+  <!-- Leitersprossen -->
+  <rect x="90" y="418" width="170" height="56" rx="14" fill="#fff" data-c="#ffd23f"/>
+  <rect x="90" y="528" width="170" height="56" rx="14" fill="#fff" data-c="#ffd23f"/>
+  <rect x="90" y="638" width="170" height="56" rx="14" fill="#fff" data-c="#ffd23f"/>
+  <!-- Holme -->
+  <rect x="46" y="330" width="60" height="414" rx="28" fill="#fff" data-c="#e53935"/>
+  <rect x="244" y="330" width="60" height="414" rx="28" fill="#fff" data-c="#e53935"/>
+  <!-- Rutschfläche (Innenseite) -->
+  <path d="M300 330 L315 332 L330 336 L346 344 L362 354 L378 367 L395 382 L411 398 L429 416 L446 435 L464 454 L483 475 L502 496 L522 516 L542 537 L562 557 L583 576 L605 594 L627 610 L650 625 L674 638 L698 649 L724 657 L749 662 L776 664 L777 618 L756 616 L735 612 L715 606 L694 597 L674 585 L654 572 L633 557 L613 541 L594 523 L574 504 L555 484 L536 464 L517 444 L499 423 L480 403 L462 384 L444 365 L426 348 L408 332 L389 317 L369 304 L348 294 L325 287 L300 284 Z" fill="#fff" data-c="#64b5f6"/>
+  <!-- Teddy: Körper -->
+  <ellipse cx="462" cy="408" rx="76" ry="92" transform="rotate(-12 462 408)" fill="#fff" data-c="#c68642"/>
+  <!-- Rutschen-Seitenwand -->
+  <path d="M300 330 L315 332 L330 336 L346 344 L362 354 L378 367 L395 382 L411 398 L429 416 L446 435 L464 454 L483 475 L502 496 L522 516 L542 537 L562 557 L583 576 L605 594 L627 610 L650 625 L674 638 L698 649 L724 657 L749 662 L776 664 L775 734 L739 731 L706 724 L674 714 L643 701 L615 685 L587 668 L562 649 L537 629 L514 608 L492 586 L471 565 L451 543 L431 522 L413 501 L395 482 L378 464 L362 447 L347 433 L333 421 L321 411 L311 405 L300 400 Z" fill="#fff" data-c="#1e88e5"/>
+  <!-- Plattform -->
+  <rect x="24" y="298" width="312" height="62" rx="20" fill="#fff" data-c="#ff9800"/>
+  <!-- Teddy: Bein mit Fußsohle -->
+  <rect x="494" y="436" width="74" height="184" rx="37" transform="rotate(-43 531 528)" fill="#fff" data-c="#c68642"/>
+  <circle cx="569" cy="570" r="24"/>
+  <!-- Teddy: winkender Arm -->
+  <rect x="534" y="232" width="62" height="168" rx="31" transform="rotate(38 565 316)" fill="#fff" data-c="#c68642"/>
+  <!-- Teddy: Ohren -->
+  <circle cx="362" cy="204" r="62" fill="#fff" data-c="#c68642"/>
+  <circle cx="528" cy="204" r="62" fill="#fff" data-c="#c68642"/>
+  <circle cx="358" cy="200" r="26"/>
+  <circle cx="532" cy="200" r="26"/>
+  <!-- Teddy: Kopf -->
+  <circle cx="445" cy="290" r="88" fill="#fff" data-c="#d9a066"/>
+  <ellipse cx="450" cy="328" rx="60" ry="44" fill="#fff" data-c="#fff3e0"/>
+  <!-- Gesicht -->
+  <circle cx="410" cy="272" r="14" fill="#2b2b2b"/>
+  <circle cx="490" cy="272" r="14" fill="#2b2b2b"/>
+  <circle cx="414" cy="267" r="5" fill="#fff" stroke="none"/>
+  <circle cx="494" cy="267" r="5" fill="#fff" stroke="none"/>
+  <ellipse cx="452" cy="316" rx="15" ry="11" fill="#2b2b2b"/>
+  <path d="M430 338 Q452 360 474 338" stroke-width="7"/>
+  <path d="M452 327 V340" stroke-width="7"/>
+</g>
+</svg>

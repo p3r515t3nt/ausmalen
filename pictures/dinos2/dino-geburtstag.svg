@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3d9">
+<title>Dino-Geburtstag</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Luftballon-Schnüre -->
+  <path d="M100 242 Q84 280 104 316 Q124 350 120 400 Q118 440 150 470" stroke-width="6"/>
+  <path d="M712 202 Q730 240 708 280 Q688 320 704 380" stroke-width="6"/>
+  <!-- Luftballons -->
+  <ellipse cx="100" cy="150" rx="74" ry="90" fill="#fff" data-c="#ef5350"/>
+  <path d="M90 246 L100 236 L110 246 Z" fill="#fff" stroke-width="6"/>
+  <ellipse cx="712" cy="118" rx="66" ry="82" fill="#fff" data-c="#42a5f5"/>
+  <path d="M702 206 L712 196 L722 206 Z" fill="#fff" stroke-width="6"/>
+  <!-- Dino: Rückenzacken (eine Fläche) -->
+  <path d="M220 404 L108 356 L150 452 L44 462 L130 530 L36 580 L142 612 L210 560 Z" fill="#fff" data-c="#ffb74d" transform="translate(0 28)"/>
+  <!-- Dino: Körper -->
+  <ellipse cx="282" cy="560" rx="166" ry="178" fill="#fff" data-c="#f06292" transform="translate(0 28)"/>
+  <!-- Dino: Bauch -->
+  <ellipse cx="336" cy="566" rx="80" ry="122" transform="translate(0 28) rotate(10 336 566)" fill="#fff" data-c="#fff59d"/>
+  <!-- Tisch -->
+  <rect x="-20" y="640" width="840" height="200" fill="#fff" data-c="#80deea"/>
+  <path d="M-10 700 Q30 730 70 700 Q110 730 150 700 Q190 730 230 700 Q270 730 310 700 Q350 730 390 700 Q430 730 470 700 Q510 730 550 700 Q590 730 630 700 Q670 730 710 700 Q750 730 790 700 Q830 730 870 700" stroke-width="7"/>
+  <!-- Torte: untere Etage -->
+  <rect x="440" y="490" width="310" height="160" rx="26" fill="#fff" data-c="#f48fb1"/>
+  <path d="M466 490 L724 490 Q750 490 750 516 L750 540 Q732 572 714 544 Q696 518 678 546 Q656 580 634 546 Q614 518 594 546 Q572 580 550 546 Q530 518 512 546 Q492 574 470 542 Q452 520 440 540 L440 516 Q440 490 466 490 Z" fill="#fff" data-c="#fff8e1"/>
+  <!-- Torte: obere Etage -->
+  <rect x="490" y="372" width="210" height="130" rx="22" fill="#fff" data-c="#ffe082"/>
+  <path d="M512 372 L678 372 Q700 372 700 394 L700 410 Q684 436 668 414 Q652 392 634 416 Q614 442 594 416 Q576 392 558 416 Q538 442 520 414 Q504 394 490 410 L490 394 Q490 372 512 372 Z" fill="#fff" data-c="#ce93d8"/>
+  <!-- Kerzen -->
+  <rect x="515" y="270" width="50" height="110" rx="8" fill="#fff" data-c="#64b5f6"/>
+  <rect x="571" y="270" width="50" height="110" rx="8" fill="#fff" data-c="#81c784"/>
+  <rect x="627" y="270" width="50" height="110" rx="8" fill="#fff" data-c="#ef5350"/>
+  <path d="M522 318 L558 300 M522 352 L558 334" stroke-width="6"/>
+  <path d="M578 318 L614 300 M578 352 L614 334" stroke-width="6"/>
+  <path d="M634 318 L670 300 M634 352 L670 334" stroke-width="6"/>
+  <!-- Flammen (eine Fläche) -->
+  <path d="M540 268 C510 268 506 238 522 218 Q534 204 540 186 Q546 204 558 218 C574 238 570 268 540 268 Z M596 268 C566 268 562 238 578 218 Q590 204 596 186 Q602 204 614 218 C630 238 626 268 596 268 Z M652 268 C622 268 618 238 634 218 Q646 204 652 186 Q658 204 670 218 C686 238 682 268 652 268 Z" fill="#fff" data-c="#ffca28"/>
+  <!-- Dino: Arm zeigt auf die Torte -->
+  <path d="M358 470 C366 436 418 434 432 462 L474 516 Q492 544 468 558 Q444 572 428 550 L382 504 Q354 494 358 470 Z" fill="#fff" data-c="#ec407a" transform="translate(0 28)"/>
+  <!-- Dino: Kopf -->
+  <path d="M150 272 C150 196 214 160 298 162 C390 164 476 192 482 266 C486 334 436 382 350 386 L240 388 C180 388 150 344 150 272 Z" fill="#fff" data-c="#f06292" transform="translate(0 28)"/>
+  <!-- Partyhut -->
+  <polygon points="186,192 354,168 268,30" fill="#fff" data-c="#7e57c2" transform="translate(0 28)"/>
+  <circle cx="232" cy="160" r="10" fill="#2b2b2b" stroke="none" transform="translate(0 28)"/>
+  <circle cx="300" cy="148" r="10" fill="#2b2b2b" stroke="none" transform="translate(0 28)"/>
+  <circle cx="262" cy="96" r="10" fill="#2b2b2b" stroke="none" transform="translate(0 28)"/>
+  <circle cx="268" cy="24" r="44" fill="#fff" data-c="#ffd54f" transform="translate(0 28)"/>
+  <!-- Auge -->
+  <circle cx="334" cy="246" r="46" fill="#fff" transform="translate(0 28)"/>
+  <circle cx="346" cy="252" r="24" fill="#2b2b2b" transform="translate(0 28)"/>
+  <circle cx="355" cy="242" r="8" fill="#fff" stroke="none" transform="translate(0 28)"/>
+  <!-- Gesicht -->
+  <path d="M378 318 Q426 364 474 300 Q426 326 378 318 Z" fill="#fff" transform="translate(0 28)"/>
+  <circle cx="458" cy="226" r="7" fill="#2b2b2b" transform="translate(0 28)"/>
+  <path d="M232 310 q20 12 40 0" stroke-width="7" transform="translate(0 28)"/>
+</g>
+</svg>

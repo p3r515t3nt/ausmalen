@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d4f1ff">
+<title>Laufrad</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <path d="M-20 712 Q400 680 820 712 V820 H-20 Z" fill="#fff" data-c="#7ed957"/>
+  <!-- Hinterrad -->
+  <circle cx="196" cy="584" r="150" fill="#fff" data-c="#3a3a3a"/>
+  <circle cx="196" cy="584" r="92" fill="#fff" data-c="#ffd23f"/>
+  <path d="M196 560 V500 M196 608 V668 M172 584 H112 M220 584 H280 M179 567 L136 524 M213 601 L256 644 M213 567 L256 524 M179 601 L136 644" stroke-width="6"/>
+  <!-- Vorderrad -->
+  <circle cx="604" cy="584" r="150" fill="#fff" data-c="#3a3a3a"/>
+  <circle cx="604" cy="584" r="92" fill="#fff" data-c="#ffd23f"/>
+  <path d="M604 560 V500 M604 608 V668 M580 584 H520 M628 584 H688 M587 567 L544 524 M621 601 L664 644 M621 567 L664 524 M587 601 L544 644" stroke-width="6"/>
+  <!-- Rahmen -->
+  <path d="M180 560 L344 380 Q360 360 388 356 L570 320 L582 384 L398 418 L246 600 Q210 626 180 560 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Gabel -->
+  <rect x="354" y="372" width="423" height="58" rx="29" transform="rotate(-101.1 565 401)" fill="#fff" data-c="#9e9e9e"/>
+  <!-- Lenkergriff -->
+  <rect x="440" y="201" width="138" height="60" rx="30" transform="rotate(172.7 509 231)" fill="#fff" data-c="#3a3a3a"/>
+  <!-- Naben (fest) -->
+  <circle cx="196" cy="584" r="22" fill="#fff"/>
+  <circle cx="604" cy="584" r="22" fill="#fff"/>
+  <!-- Sattel -->
+  <path d="M222 352 Q222 318 272 318 L436 314 Q472 316 470 348 Q468 380 426 380 L268 384 Q222 384 222 352 Z" fill="#fff" data-c="#3a3a3a"/>
+  <!-- Helm auf dem Sattel -->
+  <path d="M244 326 C244 150 436 150 436 326 Q340 342 244 326 Z" fill="#fff" data-c="#2196f3"/>
+  <path d="M308 192 Q340 180 372 192 L378 332 Q340 338 302 332 Z" fill="#fff" data-c="#ffd23f"/>
+  <path d="M282 280 Q284 254 296 238" stroke-width="8"/>
+  <path d="M410 330 Q420 368 392 384" stroke-width="7"/>
+</g>
+</svg>

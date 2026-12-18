@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fce4ec">
+<title>Köchin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Dampf (fest) -->
+  <path d="M110 470 Q86 430 110 392 Q134 354 110 316" stroke-width="8"/>
+  <path d="M170 440 Q150 408 170 376 Q190 344 170 312" stroke-width="8"/>
+  <!-- lange Haare hinten -->
+  <path d="M234 300 Q218 136 380 126 Q542 136 526 300 L548 486 Q512 512 478 486 L282 486 Q248 512 212 486 Z" fill="#fff" data-c="#d84315"/>
+  <!-- Kochjacke -->
+  <rect x="250" y="400" width="260" height="240" rx="80" fill="#fff" data-c="#f4f7fb"/>
+  <circle cx="340" cy="470" r="9" stroke-width="7"/>
+  <circle cx="420" cy="470" r="9" stroke-width="7"/>
+  <circle cx="340" cy="520" r="9" stroke-width="7"/>
+  <circle cx="420" cy="520" r="9" stroke-width="7"/>
+  <!-- Arm mit Kochlöffel -->
+  <ellipse cx="560" cy="372" rx="100" ry="44" transform="rotate(-44 560 372)" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Arm auf dem Topfrand -->
+  <ellipse cx="262" cy="490" rx="44" ry="80" transform="rotate(24 262 490)" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Topfgriffe (fest) -->
+  <path d="M140 600 Q72 600 72 640 Q72 680 146 680"/>
+  <path d="M660 600 Q728 600 728 640 Q728 680 654 680"/>
+  <!-- Topf -->
+  <path d="M126 560 L674 560 L644 750 Q400 800 156 750 Z" fill="#fff" data-c="#e57373"/>
+  <path d="M180 640 Q400 668 620 640" stroke-width="7"/>
+  <!-- Topfrand und Suppe -->
+  <ellipse cx="400" cy="556" rx="290" ry="54" fill="#fff" data-c="#b0bec5"/>
+  <ellipse cx="400" cy="556" rx="248" ry="34" fill="#fff" data-c="#ffb74d"/>
+  <!-- Kochlöffel -->
+  <path d="M454 564 L671 204 Q700 176 709 226 L492 586 Z" fill="#fff" data-c="#c68b4e"/>
+  <path d="M430 588 Q472 600 516 586" stroke-width="7"/>
+  <!-- Hände -->
+  <circle cx="642" cy="294" r="48" fill="#fff" data-c="#ffe0c4"/>
+  <circle cx="234" cy="548" r="48" fill="#fff" data-c="#ffe0c4"/>
+  <!-- Kopf -->
+  <circle cx="380" cy="282" r="140" fill="#fff" data-c="#ffe0c4"/>
+  <!-- Pony -->
+  <path d="M244 262 Q236 190 292 184 L468 184 Q524 190 516 262 Q480 230 440 244 Q412 214 380 240 Q348 214 320 244 Q280 230 244 262 Z" fill="#fff" data-c="#d84315"/>
+  <!-- Kochmütze -->
+  <path d="M284 166 L268 32 Q380 -6 492 32 L476 166 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M330 52 L338 150" stroke-width="7"/>
+  <path d="M380 44 L380 150" stroke-width="7"/>
+  <path d="M430 52 L422 150" stroke-width="7"/>
+  <rect x="258" y="140" width="244" height="64" rx="22" fill="#fff" data-c="#e0e0e0"/>
+  <!-- Augen (fest) -->
+  <circle cx="326" cy="306" r="34" fill="#fff"/>
+  <circle cx="434" cy="306" r="34" fill="#fff"/>
+  <circle cx="333" cy="310" r="18" fill="#2b2b2b"/>
+  <circle cx="441" cy="310" r="18" fill="#2b2b2b"/>
+  <circle cx="340" cy="303" r="7" fill="#fff" stroke="none"/>
+  <circle cx="448" cy="303" r="7" fill="#fff" stroke="none"/>
+  <path d="M294 284 L280 274" stroke-width="7"/>
+  <path d="M466 284 L480 274" stroke-width="7"/>
+  <!-- Mund und Wangen -->
+  <path d="M352 358 Q390 394 428 358 Z" fill="#2b2b2b" stroke-width="7"/>
+  <path d="M264 354 q16 10 32 0" stroke-width="6"/>
+  <path d="M464 354 q16 10 32 0" stroke-width="6"/>
+</g>
+</svg>

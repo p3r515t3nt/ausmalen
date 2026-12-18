@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f4ff">
+<title>Plesiosaurus</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="104" cy="108" r="64" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wolke -->
+  <path d="M272 210 Q236 210 236 178 Q236 146 274 146 Q286 104 332 104 Q372 104 386 138 Q432 136 434 176 Q436 210 400 210 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Wasser -->
+  <path d="M-20 430 Q40 400 100 430 Q160 460 220 430 Q280 400 340 430 Q400 460 460 430 Q520 400 580 430 Q640 460 700 430 Q760 400 820 430 L820 820 L-20 820 Z" fill="#fff" data-c="#4fc3f7"/>
+  <!-- hintere Flossen (fern) -->
+  <ellipse cx="132" cy="604" rx="96" ry="42" transform="rotate(-18 132 604)" fill="#fff" data-c="#4a9e5c"/>
+  <ellipse cx="560" cy="604" rx="100" ry="42" transform="rotate(18 560 604)" fill="#fff" data-c="#4a9e5c"/>
+  <!-- Schwanz -->
+  <path d="M190 520 C150 508 98 492 54 468 Q30 456 40 482 C70 548 130 590 196 604 Z" fill="#fff" data-c="#81c784"/>
+  <!-- Hals -->
+  <path d="M376 520 C436 430 478 330 506 226 L636 258 C602 362 558 472 520 584 Z" fill="#fff" data-c="#81c784"/>
+  <!-- Körper -->
+  <ellipse cx="340" cy="556" rx="212" ry="118" fill="#fff" data-c="#81c784"/>
+  <!-- Flecken (fest) -->
+  <circle cx="270" cy="516" r="20" stroke-width="7"/>
+  <circle cx="336" cy="494" r="14" stroke-width="7"/>
+  <circle cx="400" cy="520" r="18" stroke-width="7"/>
+  <!-- vordere Flossen (nah) -->
+  <ellipse cx="212" cy="668" rx="98" ry="44" transform="rotate(-38 212 668)" fill="#fff" data-c="#66bb6a"/>
+  <ellipse cx="470" cy="668" rx="98" ry="44" transform="rotate(38 470 668)" fill="#fff" data-c="#66bb6a"/>
+  <!-- Kopf -->
+  <ellipse cx="606" cy="206" rx="112" ry="78" transform="rotate(-8 606 206)" fill="#fff" data-c="#81c784"/>
+  <!-- Auge -->
+  <circle cx="588" cy="182" r="40" fill="#fff"/>
+  <circle cx="599" cy="188" r="21" fill="#2b2b2b"/>
+  <circle cx="607" cy="179" r="8" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <circle cx="694" cy="176" r="6" fill="#2b2b2b"/>
+  <path d="M630 252 Q676 254 708 220"/>
+  <path d="M520 226 q18 10 36 -2" stroke-width="7"/>
+  <!-- Blubberblasen (fest) -->
+  <circle cx="660" cy="500" r="16" stroke-width="7"/>
+  <circle cx="700" cy="466" r="11" stroke-width="7"/>
+  <!-- Welle vorne -->
+  <path d="M-20 736 Q40 706 100 736 Q160 766 220 736 Q280 706 340 736 Q400 766 460 736 Q520 706 580 736 Q640 766 700 736 Q760 706 820 736 L820 820 L-20 820 Z" fill="#fff" data-c="#29b6f6"/>
+</g>
+</svg>

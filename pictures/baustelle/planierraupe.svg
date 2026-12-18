@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3ff">
+<title>Planierraupe</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="650" cy="124" r="60" fill="#fff" data-c="#ffd54f"/>
+  <line x1="650" y1="44" x2="650" y2="20" transform="rotate(-45 650 124)"/>
+  <line x1="650" y1="44" x2="650" y2="20" transform="rotate(-90 650 124)"/>
+  <line x1="650" y1="44" x2="650" y2="20" transform="rotate(0 650 124)"/>
+  <line x1="650" y1="44" x2="650" y2="20" transform="rotate(45 650 124)"/>
+  <line x1="650" y1="44" x2="650" y2="20" transform="rotate(90 650 124)"/>
+  <!-- Boden -->
+  <path d="M-20 706 Q400 690 820 706 L820 820 L-20 820 Z" fill="#fff" data-c="#bcaaa4"/>
+  <!-- Erdhaufen vor dem Schild -->
+  <path d="M630 716 Q650 470 742 478 Q824 488 840 716 Z" fill="#fff" data-c="#8d6e63"/>
+  <!-- Kabine -->
+  <rect x="90" y="170" width="244" height="270" rx="20" fill="#fff" data-c="#ffb300"/>
+  <rect x="120" y="202" width="184" height="166" rx="20" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Motorhaube -->
+  <rect x="56" y="414" width="454" height="176" rx="30" fill="#fff" data-c="#fdd835"/>
+  <!-- Kette -->
+  <rect x="28" y="566" width="500" height="150" rx="75" fill="#fff" data-c="#546e7a"/>
+  <rect x="68" y="598" width="420" height="86" rx="43" fill="#fff" data-c="#90a4ae"/>
+  <circle cx="126" cy="641" r="28"/>
+  <circle cx="278" cy="641" r="28"/>
+  <circle cx="430" cy="641" r="28"/>
+  <!-- Schubarm -->
+  <path d="M380 566 L566 548 L566 632 L380 650 Z" fill="#fff" data-c="#ffb300"/>
+  <!-- Schild -->
+  <path d="M546 360 L650 350 Q690 348 690 388 L700 690 Q700 720 670 720 L564 720 Q536 720 538 692 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M664 384 Q622 540 672 690" stroke-width="7"/>
+  <!-- Gesicht -->
+  <circle cx="354" cy="482" r="29" fill="#fff" stroke-width="7"/>
+  <circle cx="436" cy="482" r="29" fill="#fff" stroke-width="7"/>
+  <circle cx="359" cy="485" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="441" cy="485" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="365" cy="478" r="6" fill="#fff" stroke="none"/>
+  <circle cx="447" cy="478" r="6" fill="#fff" stroke="none"/>
+  <path d="M372 526 Q396 546 420 526"/>
+</g>
+</svg>

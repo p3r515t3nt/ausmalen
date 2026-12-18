@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d4f1ff">
+<title>Fußballtor</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <path d="M-20 560 Q400 520 820 560 V820 H-20 Z" fill="#fff" data-c="#6cc24a"/>
+  <!-- Netz -->
+  <rect x="100" y="180" width="600" height="490" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Netzlinien (fest) -->
+  <path d="M174 196 V670 M238 196 V670 M302 196 V670 M366 196 V670 M430 196 V670 M494 196 V670 M558 196 V670 M622 196 V670" stroke-width="6"/>
+  <path d="M112 252 H688 M112 316 H688 M112 380 H688 M112 444 H688 M112 508 H688 M112 572 H688 M112 636 H688" stroke-width="6"/>
+  <!-- Torrahmen -->
+  <path d="M52 690 V170 Q52 136 86 136 H714 Q748 136 748 170 V690 Q748 704 734 704 H702 Q688 704 688 690 V196 H112 V690 Q112 704 98 704 H66 Q52 704 52 690 Z" fill="#fff" data-c="#f44336"/>
+  <path d="M60 180 H104 M60 260 H104 M60 340 H104 M60 420 H104 M60 500 H104 M60 580 H104 M60 660 H104" stroke-width="6"/>
+  <path d="M696 180 H740 M696 260 H740 M696 340 H740 M696 420 H740 M696 500 H740 M696 580 H740 M696 660 H740" stroke-width="6"/>
+  <!-- Ball -->
+  <circle cx="548" cy="598" r="168" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M548 548 L596 582 L578 639 L518 639 L500 582 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M577 433 L581 482 L609 514 L648 530 L696 519 A168 168 0 0 0 577 433 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M714 575 L669 594 L647 630 L643 672 L669 715 A168 168 0 0 0 714 575 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M622 749 L589 712 L548 702 L507 712 L474 749 A168 168 0 0 0 622 749 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M427 715 L453 672 L449 630 L427 594 L382 575 A168 168 0 0 0 427 715 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M400 519 L448 530 L487 514 L515 482 L519 433 A168 168 0 0 0 400 519 Z" fill="#fff" data-c="#3a3a3a"/>
+  <path d="M548 548 L548 494 M596 582 L647 566 M578 639 L609 682 M518 639 L487 682 M500 582 L449 566 M581 482 L548 494 M648 530 L647 566 M669 594 L647 566 M643 672 L609 682 M589 712 L609 682 M507 712 L487 682 M453 672 L487 682 M427 594 L449 566 M448 530 L449 566 M515 482 L548 494"/>
+  <!-- Grashalme (fest) -->
+  <path d="M180 770 Q176 740 162 724 M200 766 Q202 732 196 712 M218 770 Q226 744 242 730" stroke-width="7"/>
+  <!-- Sonne -->
+  <circle cx="400" cy="66" r="52" fill="#fff" data-c="#ffd23f"/>
+  <path d="M322 66 H302 M478 66 H498 M346 20 L334 8 M454 20 L466 8 M346 112 L336 122 M454 112 L464 122" stroke-width="8"/>
+</g>
+</svg>

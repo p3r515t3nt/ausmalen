@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dcf2ff">
+<title>Bohrgerät</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="140" cy="130" r="56" fill="#fff" data-c="#ffd54f"/>
+  <path d="M140 42 L140 20 M140 218 L140 240 M52 130 L30 130 M228 130 L250 130 M78 68 L62 52 M202 68 L218 52 M78 192 L62 208 M202 192 L218 208" stroke-width="8"/>
+  <!-- Wolke -->
+  <path d="M286 214 Q282 172 324 174 Q344 140 382 156 Q424 146 432 184 Q466 188 462 214 Q458 230 438 230 L306 230 Q286 230 286 214 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Mast -->
+  <rect x="510" y="60" width="80" height="560" rx="14" fill="#fff" data-c="#ff7043"/>
+  <polyline points="510,130 590,190 510,250 590,310 510,370 590,430" stroke-width="7"/>
+  <!-- Seil (fest) -->
+  <path d="M676 92 L676 196"/>
+  <!-- Bohrschnecke -->
+  <path d="M630 280 L722 280 L722 290 L746 314 L722 334 L722 350 L746 374 L722 394 L722 410 L746 434 L722 454 L722 470 L746 494 L722 514 L722 530 L746 554 L722 574 L722 590 L746 614 L722 634 L722 650 L676 730 L630 650 L606 644 L630 620 L630 604 L606 584 L630 560 L630 544 L606 524 L630 500 L630 484 L606 464 L630 440 L630 424 L606 404 L630 380 L630 364 L606 344 L630 320 Z" fill="#fff" data-c="#90a4ae"/>
+  <path d="M612 344 L742 372 M612 404 L742 432 M612 464 L742 492 M612 524 L742 552 M612 584 L742 612" stroke-width="8"/>
+  <!-- Mastkopf -->
+  <rect x="486" y="30" width="226" height="68" rx="26" fill="#fff" data-c="#fdd835"/>
+  <!-- Bohrmotor -->
+  <rect x="580" y="188" width="192" height="100" rx="22" fill="#fff" data-c="#e53935"/>
+  <!-- Erdhügel am Bohrloch (unten vom Boden verdeckt) -->
+  <path d="M548 740 Q584 618 676 630 Q768 618 804 740 Z" fill="#fff" data-c="#8d6e63"/>
+  <!-- Erdboden -->
+  <path d="M-20 690 Q400 668 820 690 L820 820 L-20 820 Z" fill="#fff" data-c="#a1887f"/>
+  <!-- Kette -->
+  <rect x="34" y="590" width="456" height="108" rx="54" fill="#fff" data-c="#455a64"/>
+  <circle cx="104" cy="644" r="34"/>
+  <circle cx="262" cy="644" r="34"/>
+  <circle cx="420" cy="644" r="34"/>
+  <!-- Fahrerhaus -->
+  <rect x="84" y="262" width="236" height="214" rx="26" fill="#fff" data-c="#ff9800"/>
+  <rect x="116" y="294" width="172" height="120" rx="18" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Körper -->
+  <rect x="56" y="454" width="470" height="158" rx="28" fill="#fff" data-c="#fdd835"/>
+  <!-- Gesicht -->
+  <circle cx="352" cy="514" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="440" cy="514" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="358" cy="518" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="446" cy="518" r="15" fill="#2b2b2b" stroke="none"/>
+  <circle cx="364" cy="510" r="6" fill="#fff" stroke="none"/>
+  <circle cx="452" cy="510" r="6" fill="#fff" stroke="none"/>
+  <path d="M370 562 Q396 584 422 562"/>
+</g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fde7f0">
+<title>Monster isst Kuchen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="836" rx="520" ry="120" fill="#fff" data-c="#9ad96b"/>
+  <!-- Haarbüschel -->
+  <path d="M296 256 C254 160 322 104 352 172 C362 84 446 84 452 172 C478 104 548 160 504 256 Z" fill="#fff" data-c="#ffa726"/>
+  <!-- Füße -->
+  <ellipse cx="276" cy="722" rx="98" ry="50" fill="#fff" data-c="#4db6ac"/>
+  <ellipse cx="524" cy="722" rx="98" ry="50" fill="#fff" data-c="#4db6ac"/>
+  <!-- Körper -->
+  <ellipse cx="400" cy="450" rx="280" ry="240" fill="#fff" data-c="#81c784"/>
+  <!-- Tupfen (feste Linien) -->
+  <circle cx="200" cy="324" r="20" stroke-width="7"/>
+  <circle cx="600" cy="324" r="20" stroke-width="7"/>
+  <circle cx="176" cy="372" r="12" stroke-width="6"/>
+  <circle cx="624" cy="372" r="12" stroke-width="6"/>
+  <!-- Augen (schauen auf den Kuchen) -->
+  <circle cx="318" cy="318" r="58" fill="#fff"/>
+  <circle cx="328" cy="334" r="30" fill="#2b2b2b"/>
+  <circle cx="339" cy="323" r="10" fill="#fff" stroke="none"/>
+  <circle cx="482" cy="318" r="58" fill="#fff"/>
+  <circle cx="492" cy="334" r="30" fill="#2b2b2b"/>
+  <circle cx="503" cy="323" r="10" fill="#fff" stroke="none"/>
+  <!-- Offener Mund -->
+  <path d="M300 404 Q400 436 500 404 Q488 504 400 504 Q312 504 300 404 Z" fill="#fff" data-c="#c2185b"/>
+  <path d="M346 416 L348 440 Q364 448 380 440 L382 420" fill="#fff" stroke-width="7"/>
+  <path d="M418 420 L420 440 Q436 448 452 440 L454 416" fill="#fff" stroke-width="7"/>
+  <!-- Bäckchen -->
+  <path d="M206 420 q22 14 44 0" stroke-width="7"/>
+  <path d="M550 420 q22 14 44 0" stroke-width="7"/>
+  <!-- Krümel am Mund -->
+  <circle cx="282" cy="476" r="8" stroke-width="6"/>
+  <circle cx="300" cy="512" r="6" stroke-width="6"/>
+  <circle cx="520" cy="470" r="7" stroke-width="6"/>
+  <circle cx="506" cy="506" r="9" stroke-width="6"/>
+
+  <!-- ===== Kuchenstück ===== -->
+  <!-- Rückseite -->
+  <path d="M520 552 L594 506 L594 648 L520 694 Z" fill="#fff" data-c="#e0a96d"/>
+  <!-- Seite: Teig, Marmelade, Teig -->
+  <path d="M222 560 L520 552 L520 602 L222 612 Z" fill="#fff" data-c="#ffe0a3"/>
+  <path d="M222 612 L520 602 L520 642 L222 652 Z" fill="#fff" data-c="#e53950"/>
+  <path d="M222 652 L520 642 L520 694 L222 694 Z" fill="#fff" data-c="#ffe0a3"/>
+  <!-- Sahne oben mit Tropfen -->
+  <path d="M222 558 L594 504 L524 552 Q512 594 490 562 Q462 600 436 562 Q404 602 376 566 Q346 604 318 568 Q288 602 262 570 Q240 594 222 558 Z" fill="#fff" data-c="#fffaf0"/>
+  <!-- Kirsche -->
+  <path d="M552 470 Q558 424 596 404" stroke-width="8"/>
+  <circle cx="540" cy="496" r="50" fill="#fff" data-c="#d32f2f"/>
+  <path d="M516 482 q8 -14 22 -16" stroke-width="7"/>
+  <!-- Hände halten das Stück -->
+  <ellipse cx="218" cy="628" rx="48" ry="58" fill="#fff" data-c="#66bb6a"/>
+  <ellipse cx="598" cy="604" rx="48" ry="58" fill="#fff" data-c="#66bb6a"/>
+  <!-- Krümel auf der Wiese -->
+  <circle cx="404" cy="740" r="9" stroke-width="6"/>
+  <circle cx="660" cy="760" r="8" stroke-width="6"/>
+  <circle cx="140" cy="760" r="8" stroke-width="6"/>
+  <path d="M380 770 l12 -8 l6 12 Z" stroke-width="6"/>
+</g>
+</svg>

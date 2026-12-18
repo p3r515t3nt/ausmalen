@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e8f6e0">
+<title>Lämmchen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="840" rx="580" ry="150" fill="#fff" data-c="#9ed36a"/>
+  <g transform="translate(-60 -112) scale(1.15)" stroke-width="7.8">
+  <!-- Beinchen -->
+  <rect x="292" y="560" width="76" height="182" rx="36" fill="#fff" data-c="#6d6d6d"/>
+  <rect x="432" y="560" width="76" height="182" rx="36" fill="#fff" data-c="#6d6d6d"/>
+  <path d="M296 712 L364 712" stroke-width="6"/>
+  <path d="M436 712 L504 712" stroke-width="6"/>
+  <!-- Wollkörper -->
+  <path d="M640 460 A33 33 0 0 1 616 521 A41 41 0 0 1 550 569 A50 50 0 0 1 453 596 A53 53 0 0 1 347 596 A50 50 0 0 1 250 569 A41 41 0 0 1 184 521 A33 33 0 0 1 160 460 A33 33 0 0 1 184 399 A41 41 0 0 1 250 351 A50 50 0 0 1 347 324 A53 53 0 0 1 453 324 A50 50 0 0 1 550 351 A41 41 0 0 1 616 399 A33 33 0 0 1 640 460 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Ohren -->
+  <ellipse cx="258" cy="318" rx="86" ry="42" transform="rotate(-22 258 318)" fill="#fff" data-c="#f6c9b4"/>
+  <ellipse cx="542" cy="318" rx="86" ry="42" transform="rotate(22 542 318)" fill="#fff" data-c="#f6c9b4"/>
+  <!-- Kopf -->
+  <path d="M274 330 A126 138 0 0 0 526 330 A36 36 0 0 0 509 261 A34 34 0 0 0 463 210 A33 33 0 0 0 400 192 A33 33 0 0 0 337 210 A34 34 0 0 0 291 261 A36 36 0 0 0 274 330 Z" fill="#fff" data-c="#f6d9c6"/>
+  <!-- Augen -->
+  <circle cx="352" cy="326" r="38" fill="#fff"/>
+  <circle cx="448" cy="326" r="38" fill="#fff"/>
+  <circle cx="358" cy="332" r="24" fill="#2b2b2b"/>
+  <circle cx="442" cy="332" r="24" fill="#2b2b2b"/>
+  <circle cx="366" cy="322" r="8" fill="#fff" stroke="none"/>
+  <circle cx="450" cy="322" r="8" fill="#fff" stroke="none"/>
+  <!-- Nase und Mund -->
+  <ellipse cx="400" cy="396" rx="18" ry="12" fill="#2b2b2b"/>
+  <path d="M400 408 L400 422" stroke-width="6"/>
+  <path d="M374 426 Q388 442 400 422 Q412 442 426 426" stroke-width="6"/>
+  </g>
+</g>
+</svg>

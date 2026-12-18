@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e0f4fb">
+<title>Elefantenbaby</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="860" rx="620" ry="200" fill="#fff" data-c="#9ed36a"/>
+  <!-- Pfütze -->
+  <ellipse cx="610" cy="738" rx="170" ry="50" fill="#fff" data-c="#64b5f6"/>
+  <!-- Körper -->
+  <ellipse cx="340" cy="570" rx="190" ry="160" fill="#fff" data-c="#9fb3c8"/>
+  <!-- Füße -->
+  <ellipse cx="240" cy="708" rx="78" ry="58" fill="#fff" data-c="#8aa0b8"/>
+  <ellipse cx="440" cy="708" rx="78" ry="58" fill="#fff" data-c="#8aa0b8"/>
+  <path d="M206 740 q12 -16 24 0 M250 740 q12 -16 24 0" stroke-width="6"/>
+  <path d="M406 740 q12 -16 24 0 M450 740 q12 -16 24 0" stroke-width="6"/>
+  <!-- Ohren -->
+  <ellipse cx="170" cy="340" rx="124" ry="142" fill="#fff" data-c="#f4b6c8"/>
+  <ellipse cx="510" cy="340" rx="124" ry="142" fill="#fff" data-c="#f4b6c8"/>
+  <!-- Kopf -->
+  <ellipse cx="340" cy="330" rx="170" ry="150" fill="#fff" data-c="#9fb3c8"/>
+  <!-- Rüssel -->
+  <path d="M300 360 Q296 500 410 500 Q530 496 572 336 L578 252 Q541 236 504 248 L500 326 Q480 428 410 428 Q380 428 380 360 Q340 328 300 360 Z" fill="#fff" data-c="#9fb3c8"/>
+  <ellipse cx="541" cy="250" rx="34" ry="12" stroke-width="7"/>
+  <path d="M440 466 l6 -30 M486 446 l14 -24 M520 400 l24 -12" stroke-width="6"/>
+  <!-- Wasserspritzer -->
+  <path d="M514 246 Q480 180 436 122 Q436 80 478 84 Q498 46 540 64 Q572 30 612 56 Q654 32 688 66 Q732 60 738 104 Q700 172 574 248 Z" fill="#fff" data-c="#64b5f6"/>
+  <path d="M534 226 Q514 170 494 112 M552 224 Q576 150 604 96 M564 232 Q630 170 684 110" stroke-width="6"/>
+  <!-- Tropfen -->
+  <path d="M716 276 Q762 332 762 356 A46 46 0 0 1 670 356 Q670 332 716 276 Z" fill="#fff" data-c="#42a5f5"/>
+  <path d="M700 410 Q746 466 746 490 A46 46 0 0 1 654 490 Q654 466 700 410 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Augen -->
+  <circle cx="278" cy="296" r="42" fill="#fff"/>
+  <circle cx="402" cy="296" r="42" fill="#fff"/>
+  <circle cx="286" cy="304" r="25" fill="#2b2b2b"/>
+  <circle cx="394" cy="304" r="25" fill="#2b2b2b"/>
+  <circle cx="294" cy="294" r="8" fill="#fff" stroke="none"/>
+  <circle cx="402" cy="294" r="8" fill="#fff" stroke="none"/>
+  <!-- Mund und Bäckchen -->
+  <path d="M244 392 Q266 424 294 414" stroke-width="7"/>
+  <path d="M208 352 q20 12 40 0" stroke-width="7"/>
+  <path d="M436 352 q20 12 40 0" stroke-width="7"/>
+</g>
+</svg>

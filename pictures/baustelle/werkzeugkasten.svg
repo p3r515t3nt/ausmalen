@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff3e0">
+<title>Werkzeugkasten</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Fußboden -->
+  <path d="M-20 676 L820 676 L820 820 L-20 820 Z" fill="#fff" data-c="#bcaaa4"/>
+  <!-- Innenseite des offenen Kastens -->
+  <path d="M124 362 L676 362 L702 440 L98 440 Z" fill="#fff" data-c="#b71c1c"/>
+  <!-- Hammer -->
+  <g transform="translate(230 170) rotate(-18)">
+    <rect x="-30" y="10" width="60" height="430" rx="26" fill="#fff" data-c="#a1887f"/>
+    <rect x="-96" y="-46" width="192" height="90" rx="18" fill="#fff" data-c="#78909c"/>
+  </g>
+  <!-- Schraubenschlüssel -->
+  <g transform="translate(570 170) rotate(18)">
+    <rect x="-30" y="30" width="60" height="420" rx="26" fill="#fff" data-c="#42a5f5"/>
+    <path d="M-28 -75 L-28 -18 L28 -18 L28 -75 A80 80 0 1 1 -28 -75 Z" fill="#fff" data-c="#42a5f5"/>
+  </g>
+  <!-- Kasten vorne -->
+  <rect x="92" y="420" width="616" height="292" rx="28" fill="#fff" data-c="#e53935"/>
+  <path d="M92 470 L708 470" stroke-width="7"/>
+  <!-- Verschluss -->
+  <rect x="344" y="440" width="112" height="72" rx="14" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Gesicht -->
+  <circle cx="318" cy="590" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="482" cy="590" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="322" cy="594" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="486" cy="594" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="328" cy="586" r="6" fill="#fff" stroke="none"/>
+  <circle cx="492" cy="586" r="6" fill="#fff" stroke="none"/>
+  <path d="M368 624 Q400 652 432 624"/>
+</g>
+</svg>

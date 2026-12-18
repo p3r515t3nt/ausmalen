@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff8e1">
+<title>Postbote</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Gehweg -->
+  <ellipse cx="400" cy="772" rx="440" ry="66" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Hose (Beine) -->
+  <rect x="214" y="566" width="172" height="144" rx="30" fill="#fff" data-c="#1e3a8a"/>
+  <path d="M300 620 L300 708" stroke-width="7"/>
+  <!-- Schuhe -->
+  <rect x="190" y="672" width="112" height="76" rx="32" fill="#fff" data-c="#424242"/>
+  <rect x="298" y="672" width="112" height="76" rx="32" fill="#fff" data-c="#424242"/>
+  <!-- Jacke -->
+  <rect x="194" y="390" width="212" height="222" rx="64" fill="#fff" data-c="#ffca28"/>
+  <path d="M262 402 L300 444 L338 402" stroke-width="7"/>
+  <path d="M300 444 L300 600" stroke-width="7"/>
+  <!-- Taschengurt -->
+  <path d="M350 392 L396 422 L196 572 L156 540 Z" fill="#fff" data-c="#5d4037"/>
+  <!-- Posttasche -->
+  <rect x="84" y="500" width="196" height="160" rx="30" fill="#fff" data-c="#d7a86e"/>
+  <path d="M84 580 Q182 614 280 580" stroke-width="7"/>
+  <rect x="164" y="590" width="36" height="24" rx="6" stroke-width="6"/>
+  <!-- Arm auf der Tasche -->
+  <ellipse cx="196" cy="476" rx="44" ry="80" transform="rotate(20 196 476)" fill="#fff" data-c="#ffca28"/>
+  <circle cx="172" cy="556" r="48" fill="#fff" data-c="#f5c9a0"/>
+  <!-- erhobener Arm -->
+  <ellipse cx="468" cy="374" rx="100" ry="44" transform="rotate(-40 468 374)" fill="#fff" data-c="#ffca28"/>
+  <!-- großer Brief -->
+  <g transform="rotate(-6 636 216)">
+    <rect x="500" y="120" width="272" height="192" rx="16" fill="#fff" data-c="#f4f7fb"/>
+    <path d="M508 128 L636 226 L764 128" stroke-width="7"/>
+    <path d="M508 304 L600 236" stroke-width="7"/>
+    <path d="M764 304 L672 236" stroke-width="7"/>
+    <!-- Herz-Siegel -->
+    <path d="M636 268 C590 238 584 196 612 192 C626 190 634 200 636 210 C638 200 646 190 660 192 C688 196 682 238 636 268 Z" fill="#fff" data-c="#ef5350"/>
+  </g>
+  <!-- Hand am Brief -->
+  <circle cx="534" cy="300" r="48" fill="#fff" data-c="#f5c9a0"/>
+  <!-- Paket -->
+  <path d="M484 590 L518 548 L686 548 L720 590 Z" fill="#fff" data-c="#e0b67c"/>
+  <rect x="476" y="584" width="252" height="160" rx="12" fill="#fff" data-c="#c68b4e"/>
+  <path d="M602 552 L602 586" stroke-width="7"/>
+  <path d="M602 590 L602 740" stroke-width="7"/>
+  <path d="M478 640 L726 640" stroke-width="7"/>
+  <!-- Kopf -->
+  <circle cx="300" cy="268" r="148" fill="#fff" data-c="#f5c9a0"/>
+  <!-- Mütze -->
+  <path d="M150 216 Q140 82 300 76 Q460 82 450 216 Q300 240 150 216 Z" fill="#fff" data-c="#1565c0"/>
+  <path d="M300 82 L300 176" stroke-width="7"/>
+  <path d="M158 176 Q300 150 442 176" stroke-width="7"/>
+  <path d="M146 214 Q300 318 454 214 Q300 240 146 214 Z" fill="#fff" data-c="#0d47a1"/>
+  <!-- Augen (fest) -->
+  <circle cx="244" cy="318" r="35" fill="#fff"/>
+  <circle cx="356" cy="318" r="35" fill="#fff"/>
+  <circle cx="250" cy="322" r="19" fill="#2b2b2b"/>
+  <circle cx="350" cy="322" r="19" fill="#2b2b2b"/>
+  <circle cx="257" cy="315" r="7" fill="#fff" stroke="none"/>
+  <circle cx="357" cy="315" r="7" fill="#fff" stroke="none"/>
+  <!-- Sommersprossen, Mund und Wangen -->
+  <path d="M264 366 Q300 404 336 366 Z" fill="#2b2b2b" stroke-width="7"/>
+  <path d="M184 362 q16 10 32 0" stroke-width="6"/>
+  <path d="M384 362 q16 10 32 0" stroke-width="6"/>
+</g>
+</svg>

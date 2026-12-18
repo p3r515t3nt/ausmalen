@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d9dcff">
+<title>Dino schläft</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Mond (schläft auch) -->
+  <path d="M643 50 A90 90 0 1 0 734 172 A76 76 0 0 1 643 50 Z" fill="#fff" data-c="#ffe082"/>
+  <path d="M590 150 q14 12 28 0" stroke-width="7"/>
+  <!-- Sterne -->
+  <polygon points="118,38 142,86 194,93 156,130 165,183 118,158 71,183 80,130 42,93 94,86" fill="#fff" data-c="#ffd54f"/>
+  <polygon points="330,32 351,72 395,79 363,111 370,155 330,135 290,155 297,111 265,79 309,72" fill="#fff" data-c="#ffd54f"/>
+  <polygon points="494,138 512,172 549,178 523,205 528,243 494,226 460,243 465,205 439,178 476,172" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wiese -->
+  <ellipse cx="400" cy="830" rx="520" ry="176" fill="#fff" data-c="#81c784"/>
+  <!-- Rückenzacken (eine Fläche) -->
+  <path d="M210 484 L194 383 L287 420 L318 328 L387 396 L445 315 L495 398 L570 337 L588 430 L676 391 L650 484 Z" fill="#fff" data-c="#ffb74d"/>
+  <!-- Körper (zusammengerollt) -->
+  <ellipse cx="430" cy="540" rx="250" ry="150" fill="#fff" data-c="#7986cb"/>
+  <!-- Schwanz (um den Körper gelegt) -->
+  <path d="M600 540 C716 496 756 650 640 698 C540 732 360 736 250 722 Q196 716 194 694 Q198 670 244 670 C360 678 520 674 600 642 C640 620 630 584 580 566 Z" fill="#fff" data-c="#5c6bc0"/>
+  <!-- Hinterbein -->
+  <ellipse cx="560" cy="584" rx="104" ry="84" fill="#fff" data-c="#7986cb"/>
+  <path d="M520 664 v-18" stroke-width="7"/>
+  <path d="M556 668 v-18" stroke-width="7"/>
+  <!-- Pfote -->
+  <ellipse cx="372" cy="662" rx="72" ry="38" fill="#fff" data-c="#7986cb"/>
+  <path d="M410 690 v-18" stroke-width="7"/>
+  <path d="M380 696 v-18" stroke-width="7"/>
+  <!-- Kopf (liegt auf der Pfote) -->
+  <path d="M112 604 C112 560 146 538 198 530 C236 524 252 494 266 476 C290 448 344 444 380 462 C420 482 428 536 420 584 C412 630 368 658 304 658 L164 658 C132 658 112 634 112 604 Z" fill="#fff" data-c="#7986cb"/>
+  <!-- geschlossenes Auge -->
+  <path d="M296 530 Q328 562 360 530"/>
+  <path d="M310 550 l-8 14" stroke-width="7"/>
+  <path d="M328 556 v16" stroke-width="7"/>
+  <path d="M346 550 l8 14" stroke-width="7"/>
+  <!-- Nase, Mund, Wange -->
+  <circle cx="142" cy="584" r="7" fill="#2b2b2b"/>
+  <path d="M140 624 Q200 640 254 620"/>
+  <path d="M340 600 q20 12 40 0" stroke-width="7"/>
+  <!-- Traumblasen -->
+  <circle cx="150" cy="470" r="12" stroke-width="7"/>
+  <circle cx="118" cy="424" r="17" stroke-width="7"/>
+  <circle cx="82" cy="366" r="23" stroke-width="7"/>
+</g>
+</svg>

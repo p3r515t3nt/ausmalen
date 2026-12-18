@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dcdcfa">
+<title>Monster im Bett</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Mond und Stern -->
+  <path d="M660 52 A100 100 0 1 0 760 192 A78 78 0 1 1 660 52 Z" fill="#fff" data-c="#ffe066"/>
+  <polygon points="500,52 518,98 567,100 529,131 541,179 500,152 459,179 471,131 433,100 482,98" fill="#fff" data-c="#ffd54f"/>
+  <path d="M374 170 v40 M354 190 h40" stroke-width="7"/>
+  <!-- Kopfteil -->
+  <path d="M44 720 L44 300 Q44 200 144 200 Q244 200 244 300 L244 720 Z" fill="#fff" data-c="#a1887f"/>
+  <circle cx="144" cy="290" r="34" stroke-width="7"/>
+  <!-- Bettgestell mit Beinchen -->
+  <path d="M60 586 Q60 560 86 560 L740 560 Q766 560 766 586 L766 684 L734 684 L734 748 L674 748 L674 684 L176 684 L176 748 L116 748 L116 684 L60 684 Z" fill="#fff" data-c="#ffb74d"/>
+  <!-- Kissen -->
+  <path d="M168 500 Q150 430 210 420 Q300 404 400 420 Q456 430 440 500 Q450 560 400 566 Q300 578 210 566 Q156 560 168 500 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Hörnchen (schaut durch die Mütze) -->
+  <path d="M372 316 Q370 242 432 212 Q456 280 426 336 Z" fill="#fff" data-c="#ffe082"/>
+  <!-- Kopf -->
+  <circle cx="320" cy="424" r="120" fill="#fff" data-c="#9fa8ff"/>
+  <!-- Zipfelmütze mit Bommel -->
+  <path d="M208 372 Q178 300 138 254 Q262 222 344 274 Q402 306 438 352 Q320 330 208 372 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M198 378 Q320 326 442 354 Q452 372 446 390 Q320 362 204 410 Q192 396 198 378 Z" fill="#fff" data-c="#f4f7fb"/>
+  <circle cx="128" cy="250" r="44" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M200 296 Q262 280 320 306" stroke-width="7"/>
+  <!-- Füße schauen raus -->
+  <path d="M690 560 L690 446 A15 15 0 0 1 720 446 A15 15 0 0 1 750 446 A15 15 0 0 1 780 446 L780 560 Z" fill="#fff" data-c="#9fa8ff"/>
+  <path d="M636 560 L636 428 A15 15 0 0 1 666 428 A15 15 0 0 1 696 428 A15 15 0 0 1 726 428 L726 560 Z" fill="#fff" data-c="#9fa8ff"/>
+  <!-- Bettdecke mit Punkten -->
+  <path d="M226 580 Q270 538 340 536 Q410 534 436 496 Q472 430 550 428 Q630 430 654 480 Q666 530 660 600 L660 646 Q540 668 420 644 Q320 628 226 648 Z" fill="#fff" data-c="#4fc3f7"/>
+  <path d="M230 582 Q300 570 362 580" stroke-width="7"/>
+  <circle cx="320" cy="600" r="20" stroke-width="7"/>
+  <circle cx="420" cy="580" r="20" stroke-width="7"/>
+  <circle cx="524" cy="486" r="20" stroke-width="7"/>
+  <circle cx="604" cy="486" r="18" stroke-width="7"/>
+  <circle cx="500" cy="590" r="20" stroke-width="7"/>
+  <circle cx="596" cy="566" r="20" stroke-width="7"/>
+  <!-- Schlafgesicht -->
+  <path d="M256 438 Q280 460 304 438" stroke-width="8"/>
+  <path d="M338 438 Q362 460 386 438" stroke-width="8"/>
+  <path d="M292 486 Q320 506 348 486"/>
+  <path d="M222 476 q16 10 32 0" stroke-width="7"/>
+  <path d="M386 476 q16 10 32 0" stroke-width="7"/>
+</g>
+</svg>

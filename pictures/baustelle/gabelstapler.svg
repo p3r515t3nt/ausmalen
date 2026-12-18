@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e6f2ff">
+<title>Gabelstapler</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <path d="M-20 712 L820 712 L820 820 L-20 820 Z" fill="#fff" data-c="#b0bec5"/>
+  <!-- Dach und Kabine -->
+  <rect x="352" y="148" width="306" height="48" rx="22" fill="#fff" data-c="#e53935"/>
+  <rect x="380" y="188" width="250" height="276" rx="16" fill="#fff" data-c="#ff9800"/>
+  <rect x="408" y="218" width="194" height="166" rx="22" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Körper -->
+  <rect x="300" y="444" width="400" height="184" rx="30" fill="#fff" data-c="#fdd835"/>
+  <!-- Gegengewicht -->
+  <rect x="616" y="404" width="156" height="236" rx="52" fill="#fff" data-c="#607d8b"/>
+  <!-- Räder -->
+  <circle cx="420" cy="632" r="88" fill="#fff" data-c="#37474f"/>
+  <circle cx="660" cy="636" r="82" fill="#fff" data-c="#37474f"/>
+  <circle cx="420" cy="632" r="52" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="660" cy="636" r="50" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Hubmast -->
+  <rect x="250" y="100" width="74" height="612" rx="14" fill="#fff" data-c="#78909c"/>
+  <line x1="287" y1="130" x2="287" y2="684" stroke-width="7"/>
+  <!-- Gabel -->
+  <path d="M196 140 L256 140 L256 426 L30 426 Q16 426 16 412 L16 382 Q16 368 30 368 L196 368 Z" fill="#fff" data-c="#546e7a"/>
+  <!-- Kiste -->
+  <rect x="24" y="160" width="172" height="208" rx="10" fill="#fff" data-c="#d7a86e"/>
+  <path d="M24 220 L196 220 M110 160 L110 220" stroke-width="7"/>
+  <!-- Gesicht im Fenster -->
+  <circle cx="466" cy="284" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="548" cy="284" r="30" fill="#fff" stroke-width="7"/>
+  <circle cx="461" cy="288" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="543" cy="288" r="16" fill="#2b2b2b" stroke="none"/>
+  <circle cx="467" cy="280" r="6" fill="#fff" stroke="none"/>
+  <circle cx="549" cy="280" r="6" fill="#fff" stroke="none"/>
+  <path d="M480 332 Q507 356 534 332"/>
+</g>
+</svg>

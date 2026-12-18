@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fde4ef">
+<title>Monster-Mama</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="820" rx="480" ry="110" fill="#fff" data-c="#9ad96b"/>
+  <!-- Hörnchen -->
+  <path d="M232 320 Q156 272 146 180 Q236 190 292 250 Z" fill="#fff" data-c="#ffe08a"/>
+  <path d="M568 320 Q644 272 654 180 Q564 190 508 250 Z" fill="#fff" data-c="#ffe08a"/>
+  <!-- Schuhe -->
+  <ellipse cx="316" cy="730" rx="90" ry="48" fill="#fff" data-c="#e53950"/>
+  <ellipse cx="484" cy="730" rx="90" ry="48" fill="#fff" data-c="#e53950"/>
+  <!-- Winke-Arm (hinter dem Körper) -->
+  <ellipse cx="176" cy="380" rx="48" ry="92" transform="rotate(-36 176 380)" fill="#fff" data-c="#d57ee8"/>
+  <!-- Taschen-Arm -->
+  <ellipse cx="640" cy="500" rx="48" ry="92" transform="rotate(-30 640 500)" fill="#fff" data-c="#d57ee8"/>
+  <!-- Körper -->
+  <path d="M400 170 C564 170 626 336 626 480 C626 644 532 718 400 718 C268 718 174 644 174 480 C174 336 236 170 400 170 Z" fill="#fff" data-c="#e9a0f5"/>
+  <!-- Kleid -->
+  <path d="M184 540 Q400 590 616 540 C606 660 526 718 400 718 C274 718 194 660 184 540 Z" fill="#fff" data-c="#4fc3f7"/>
+  <circle cx="300" cy="630" r="14" stroke-width="7"/>
+  <circle cx="400" cy="668" r="14" stroke-width="7"/>
+  <circle cx="500" cy="630" r="14" stroke-width="7"/>
+  <circle cx="400" cy="600" r="10" stroke-width="6"/>
+  <!-- Handtasche -->
+  <path d="M630 604 Q668 500 720 604" stroke-width="10"/>
+  <path d="M576 600 L772 600 Q790 724 756 734 L592 734 Q558 724 576 600 Z" fill="#fff" data-c="#ffb74d"/>
+  <path d="M578 646 H770" stroke-width="7"/>
+  <circle cx="674" cy="646" r="12" fill="#2b2b2b"/>
+  <!-- Schleife -->
+  <path d="M394 180 Q320 92 268 118 Q240 180 280 232 Q340 244 394 198 Z" fill="#fff" data-c="#ff4f8b"/>
+  <path d="M406 180 Q480 92 532 118 Q560 180 520 232 Q460 244 406 198 Z" fill="#fff" data-c="#ff4f8b"/>
+  <path d="M300 150 Q330 170 352 186 M500 150 Q470 170 448 186" stroke-width="7"/>
+  <circle cx="400" cy="186" r="50" fill="#fff" data-c="#ff8fb8"/>
+  <!-- Augen mit Wimpern -->
+  <circle cx="336" cy="346" r="54" fill="#fff"/>
+  <circle cx="341" cy="352" r="28.1" fill="#2b2b2b"/>
+  <circle cx="351.1" cy="341.9" r="9.5" fill="#fff" stroke="none"/>
+  <circle cx="464" cy="346" r="54" fill="#fff"/>
+  <circle cx="459" cy="352" r="28.1" fill="#2b2b2b"/>
+  <circle cx="469.1" cy="341.9" r="9.5" fill="#fff" stroke="none"/>
+  <path d="M290 312 L268 296 M300 298 L284 276 M510 312 L532 296 M500 298 L516 276" stroke-width="7"/>
+  <!-- Lächeln mit Zähnchen -->
+  <path d="M334 440 Q400 500 466 440"/>
+  <path d="M420 456 L430 478 L442 452" fill="#fff" stroke-width="6"/>
+  <!-- Bäckchen -->
+  <path d="M240 424 q22 14 44 0" stroke-width="7"/>
+  <path d="M516 424 q22 14 44 0" stroke-width="7"/>
+</g>
+</svg>

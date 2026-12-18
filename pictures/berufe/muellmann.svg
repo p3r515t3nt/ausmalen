@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f2fd">
+<title>Müllmann</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Straße -->
+  <ellipse cx="400" cy="772" rx="440" ry="66" fill="#fff" data-c="#b0bec5"/>
+  <!-- Mülltonne -->
+  <path d="M462 330 L722 330 L700 716 L484 716 Z" fill="#fff" data-c="#43a047"/>
+  <path d="M540 384 L536 668" stroke-width="7"/>
+  <path d="M592 384 L592 668" stroke-width="7"/>
+  <path d="M644 384 L648 668" stroke-width="7"/>
+  <circle cx="704" cy="712" r="48" fill="#fff" data-c="#424242"/>
+  <circle cx="704" cy="712" r="14" stroke-width="7"/>
+  <!-- Griff und Deckel -->
+  <rect x="530" y="236" width="124" height="34" rx="14" stroke-width="8"/>
+  <path d="M448 300 Q448 266 482 266 L704 266 Q738 266 738 300 L738 340 L448 340 Z" fill="#fff" data-c="#2e7d32"/>
+  <!-- Hose (Beine) -->
+  <rect x="174" y="566" width="172" height="144" rx="30" fill="#fff" data-c="#1565c0"/>
+  <path d="M260 620 L260 708" stroke-width="7"/>
+  <!-- Stiefel -->
+  <rect x="150" y="672" width="112" height="76" rx="32" fill="#fff" data-c="#5d4037"/>
+  <rect x="258" y="672" width="112" height="76" rx="32" fill="#fff" data-c="#5d4037"/>
+  <!-- Warnweste -->
+  <rect x="154" y="390" width="212" height="222" rx="64" fill="#fff" data-c="#ff9800"/>
+  <path d="M222 400 L260 446 L298 400" stroke-width="7"/>
+  <rect x="152" y="476" width="216" height="38" rx="10" fill="#fff" data-c="#fff176"/>
+  <rect x="152" y="538" width="216" height="38" rx="10" fill="#fff" data-c="#fff176"/>
+  <!-- hängender Arm mit Handschuh -->
+  <ellipse cx="148" cy="486" rx="44" ry="88" transform="rotate(14 148 486)" fill="#fff" data-c="#1565c0"/>
+  <circle cx="126" cy="578" r="50" fill="#fff" data-c="#ffeb3b"/>
+  <!-- Arm zum Deckel mit Handschuh -->
+  <ellipse cx="402" cy="392" rx="86" ry="42" transform="rotate(-36 402 392)" fill="#fff" data-c="#1565c0"/>
+  <circle cx="466" cy="330" r="48" fill="#fff" data-c="#ffeb3b"/>
+  <!-- Kopf -->
+  <circle cx="260" cy="262" r="146" fill="#fff" data-c="#f3c6a5"/>
+  <!-- Strickmütze mit Bommel -->
+  <circle cx="260" cy="82" r="46" fill="#fff" data-c="#e53935"/>
+  <path d="M122 214 Q112 104 260 100 Q408 104 398 214 Z" fill="#fff" data-c="#ff9800"/>
+  <rect x="112" y="186" width="296" height="60" rx="26" fill="#fff" data-c="#e53935"/>
+  <path d="M170 196 L170 236 M220 192 L220 240 M260 192 L260 240 M300 192 L300 240 M350 196 L350 236" stroke-width="6"/>
+  <!-- Augen (fest) -->
+  <circle cx="206" cy="300" r="35" fill="#fff"/>
+  <circle cx="314" cy="300" r="35" fill="#fff"/>
+  <circle cx="212" cy="304" r="19" fill="#2b2b2b"/>
+  <circle cx="308" cy="304" r="19" fill="#2b2b2b"/>
+  <circle cx="219" cy="297" r="7" fill="#fff" stroke="none"/>
+  <circle cx="315" cy="297" r="7" fill="#fff" stroke="none"/>
+  <!-- Mund und Wangen -->
+  <path d="M224 352 Q260 392 296 352 Z" fill="#2b2b2b" stroke-width="7"/>
+  <path d="M144 346 q16 10 32 0" stroke-width="6"/>
+  <path d="M344 346 q16 10 32 0" stroke-width="6"/>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff4ff">
+<title>Diplodocus</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolke -->
+  <path d="M70 190 Q30 190 30 154 Q30 118 74 118 Q86 70 138 70 Q184 70 198 108 Q250 104 254 150 Q256 190 216 190 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Boden -->
+  <ellipse cx="400" cy="805" rx="490" ry="100" fill="#fff" data-c="#aed581"/>
+  <!-- Baumstamm -->
+  <path d="M664 300 L676 780 L752 780 L746 300 Z" fill="#fff" data-c="#8d6e63"/>
+  <!-- Baumkrone -->
+  <path d="M612 300 Q556 246 606 192 Q586 112 658 92 Q690 22 770 40 Q832 52 822 120 L822 362 Q772 396 722 364 Q672 396 632 360 Q588 344 612 300 Z" fill="#fff" data-c="#66bb6a"/>
+  <!-- hintere Beine (fern) -->
+  <path d="M286 572 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#3f8fd6"/>
+  <path d="M484 572 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#3f8fd6"/>
+  <!-- Schwanz -->
+  <path d="M196 440 C120 446 58 490 22 548 Q8 578 42 580 C104 584 160 596 230 614 Z" fill="#fff" data-c="#64b5f6"/>
+  <!-- Hals -->
+  <path d="M316 462 C400 410 452 318 480 196 L592 220 C572 344 540 470 470 574 Z" fill="#fff" data-c="#64b5f6"/>
+  <!-- Körper -->
+  <ellipse cx="300" cy="515" rx="188" ry="120" fill="#fff" data-c="#64b5f6"/>
+  <!-- Streifen auf dem Rücken -->
+  <path d="M206 414 q-14 32 -8 62" stroke-width="7"/>
+  <path d="M270 398 q-10 36 -2 68" stroke-width="7"/>
+  <path d="M336 398 q-6 36 6 66" stroke-width="7"/>
+  <!-- vordere Beine (nah) -->
+  <path d="M232 586 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#64b5f6"/>
+  <path d="M430 586 c0 -70 -104 -70 -104 0 c0 50 10 80 8 118 q-6 52 26 52 l68 0 q30 0 30 -28 q0 -24 -30 -28 c-4 -40 2 -70 2 -114 Z" fill="#fff" data-c="#64b5f6"/>
+  <!-- Blatt im Maul -->
+  <path d="M640 236 C672 180 744 172 790 204 C764 262 690 278 640 236 Z" fill="#fff" data-c="#9ccc65"/>
+  <path d="M652 232 Q716 212 776 208" stroke-width="7"/>
+  <!-- Kopf -->
+  <ellipse cx="560" cy="196" rx="108" ry="70" transform="rotate(-10 560 196)" fill="#fff" data-c="#64b5f6"/>
+  <!-- Auge -->
+  <circle cx="546" cy="170" r="35" fill="#fff"/>
+  <circle cx="556" cy="175" r="19" fill="#2b2b2b"/>
+  <circle cx="564" cy="167" r="7" fill="#fff" stroke="none"/>
+  <!-- Gesicht -->
+  <path d="M574 238 Q620 240 652 214"/>
+  <circle cx="636" cy="166" r="6" fill="#2b2b2b"/>
+  <path d="M482 214 q18 10 36 -2" stroke-width="7"/>
+  <!-- Zehen -->
+  <path d="M162 754 v-20" stroke-width="7"/>
+  <path d="M192 754 v-20" stroke-width="7"/>
+  <path d="M360 754 v-20" stroke-width="7"/>
+  <path d="M390 754 v-20" stroke-width="7"/>
+</g>
+</svg>

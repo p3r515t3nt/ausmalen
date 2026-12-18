@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff3ff">
+<title>Müllauto</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="104" cy="110" r="56" fill="#fff" data-c="#ffd54f"/>
+  <line x1="104" y1="34" x2="104" y2="12" transform="rotate(45 104 110)"/>
+  <line x1="104" y1="34" x2="104" y2="12" transform="rotate(90 104 110)"/>
+  <line x1="104" y1="34" x2="104" y2="12" transform="rotate(135 104 110)"/>
+  <line x1="104" y1="34" x2="104" y2="12" transform="rotate(-45 104 110)"/>
+  <line x1="104" y1="34" x2="104" y2="12" transform="rotate(-90 104 110)"/>
+  <!-- Boden -->
+  <path d="M-20 708 Q400 686 820 708 L820 820 L-20 820 Z" fill="#fff" data-c="#c5e1a5"/>
+  <!-- Rahmen -->
+  <rect x="200" y="580" width="570" height="62" rx="16" fill="#fff" data-c="#78909c"/>
+  <!-- Müllbehälter -->
+  <rect x="262" y="226" width="306" height="376" rx="40" fill="#fff" data-c="#43a047"/>
+  <rect x="290" y="414" width="278" height="62" fill="#fff" data-c="#fdd835"/>
+  <path d="M370 262 L370 384 M460 262 L460 384" stroke-width="7"/>
+  <!-- Heckteil (Schüttung) -->
+  <path d="M300 250 L300 606 L178 606 L190 344 Q196 262 268 250 Z" fill="#fff" data-c="#2e7d32"/>
+  <path d="M212 520 L274 520" stroke-width="7"/>
+  <!-- Fahrerhaus -->
+  <path d="M556 306 L668 306 Q698 306 710 334 L760 452 Q768 472 768 496 L768 616 L556 616 Z" fill="#fff" data-c="#ff9800"/>
+  <path d="M590 338 L662 338 Q680 338 686 356 L722 444 L590 444 Z" fill="#fff" data-c="#b3e5fc"/>
+  <ellipse cx="754" cy="560" rx="10" ry="16" fill="#fff"/>
+  <!-- Räder -->
+  <circle cx="340" cy="640" r="82" fill="#fff" data-c="#455a64"/>
+  <circle cx="648" cy="640" r="82" fill="#fff" data-c="#455a64"/>
+  <circle cx="340" cy="640" r="48" fill="#fff" data-c="#cfd8dc"/>
+  <circle cx="648" cy="640" r="48" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Mülltonne -->
+  <path d="M30 440 L160 440 L148 694 L42 694 Z" fill="#fff" data-c="#1e88e5"/>
+  <rect x="16" y="398" width="158" height="50" rx="18" fill="#fff" data-c="#0d47a1"/>
+  <path d="M76 484 L80 650 M116 484 L112 650" stroke-width="7"/>
+  <circle cx="54" cy="700" r="18" fill="#2b2b2b"/>
+  <!-- Gesicht -->
+  <circle cx="612" cy="492" r="27" fill="#fff" stroke-width="7"/>
+  <circle cx="698" cy="492" r="27" fill="#fff" stroke-width="7"/>
+  <circle cx="616" cy="495" r="14" fill="#2b2b2b" stroke="none"/>
+  <circle cx="702" cy="495" r="14" fill="#2b2b2b" stroke="none"/>
+  <circle cx="622" cy="488" r="5.5" fill="#fff" stroke="none"/>
+  <circle cx="708" cy="488" r="5.5" fill="#fff" stroke="none"/>
+  <path d="M634 528 Q655 546 676 528"/>
+</g>
+</svg>

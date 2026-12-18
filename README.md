@@ -6,8 +6,9 @@ Nach dem ersten Öffnen funktioniert sie auch ohne Internet.
 
 ## Was die App kann
 
-- **180 eigene Ausmalbilder in 15 Kategorien:** Dinos, Wilde Tiere, Bauernhof, Im Wald, Im Meer, Blumen & Garten,
-  Fahrzeuge, Obst & Leckeres, Weltraum & Himmel, Märchen, Rettungshunde, Schweinchen, Superhelden,
+- **252 eigene Ausmalbilder in 21 Kategorien:** Dinos, Noch mehr Dinos, Wilde Tiere, Bauernhof, Tierbabys, Im Wald, Im Meer, Blumen & Garten,
+  Fahrzeuge, Baustelle, Obst & Leckeres, Weltraum & Himmel, Märchen, Rettungshunde, Schweinchen, Superhelden,
+  Kleine Monster, Berufe, Spielplatz & Sport,
   Spielzeug & Feste, Zuhause & Draußen
 - **Antippen zum Ausmalen:** keine Fehler, nichts malt über den Rand
 - **Zauberstab:** malt eine Fläche in ihrer „richtigen“ Farbe aus (grüner Frosch, gelbes Küken)

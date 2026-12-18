@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d4f1ff">
+<title>Trampolin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <path d="M100 18 V4 M100 182 V196 M18 100 H4 M182 100 H196 M42 42 L32 32 M158 158 L168 168 M158 42 L168 32 M42 158 L32 168" stroke-width="8"/>
+  <circle cx="100" cy="100" r="58" fill="#fff" data-c="#ffd23f"/>
+  <!-- Wolke -->
+  <path d="M612 170 Q578 128 626 112 Q640 64 696 76 Q740 44 776 84 Q820 96 808 140 Q826 174 780 180 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Wiese -->
+  <path d="M-20 690 Q400 656 820 690 V820 H-20 Z" fill="#fff" data-c="#7ed957"/>
+  <!-- Beine -->
+  <rect x="92" y="600" width="66" height="190" rx="33" fill="#fff" data-c="#9e9e9e"/>
+  <rect x="642" y="600" width="66" height="190" rx="33" fill="#fff" data-c="#9e9e9e"/>
+  <!-- Polsterrand -->
+  <path d="M60 580 A340 112 0 0 1 740 580 V626 A340 112 0 0 1 60 626 Z" fill="#fff" data-c="#29b6f6"/>
+  <path d="M60 580 A340 112 0 0 0 740 580" stroke-width="7"/>
+  <!-- Sprungtuch -->
+  <ellipse cx="400" cy="574" rx="272" ry="68" fill="#fff" data-c="#455a64"/>
+  <ellipse cx="400" cy="590" rx="80" ry="18" stroke-width="6" stroke-dasharray="14 14"/>
+  <!-- Schwung-Striche (fest) -->
+  <path d="M236 470 Q214 438 236 406 M196 488 Q168 448 196 408" stroke-width="7"/>
+  <path d="M564 470 Q586 438 564 406 M604 488 Q632 448 604 408" stroke-width="7"/>
+  <!-- Kind: Arme -->
+  <rect x="183" y="164" width="232" height="62" rx="31" transform="rotate(-123.5 299 195)" fill="#fff" data-c="#ffcc9a"/>
+  <rect x="385" y="164" width="232" height="62" rx="31" transform="rotate(-56.5 501 195)" fill="#fff" data-c="#ffcc9a"/>
+  <!-- Kind: Hose -->
+  <path d="M314 340 Q400 360 486 340 L502 468 L424 474 L404 394 Q400 386 396 394 L376 474 L298 468 Z" fill="#fff" data-c="#1e88e5"/>
+  <!-- Kind: Schuhe -->
+  <ellipse cx="334" cy="480" rx="60" ry="34" fill="#fff" data-c="#e53935"/>
+  <ellipse cx="466" cy="480" rx="60" ry="34" fill="#fff" data-c="#e53935"/>
+  <!-- Kind: T-Shirt -->
+  <path d="M322 252 Q400 222 478 252 L490 356 Q400 378 310 356 Z" fill="#fff" data-c="#ffd23f"/>
+  <!-- Kind: Kopf -->
+  <circle cx="400" cy="152" r="92" fill="#fff" data-c="#ffcc9a"/>
+  <!-- Kind: Haare -->
+  <path d="M310 140 Q308 56 400 56 Q494 56 490 140 Q470 104 432 108 Q416 92 396 108 Q350 98 310 140 Z" fill="#fff" data-c="#8d5a2b"/>
+  <!-- Gesicht -->
+  <circle cx="366" cy="158" r="13" fill="#2b2b2b"/>
+  <circle cx="434" cy="158" r="13" fill="#2b2b2b"/>
+  <circle cx="370" cy="153" r="5" fill="#fff" stroke="none"/>
+  <circle cx="438" cy="153" r="5" fill="#fff" stroke="none"/>
+  <path d="M370 192 Q400 226 430 192 Z" fill="#2b2b2b" stroke-width="7"/>
+  <path d="M326 184 q12 6 24 0 M450 184 q12 6 24 0" stroke-width="6"/>
+</g>
+</svg>

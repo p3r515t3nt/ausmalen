@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fdf0d5">
+<title>Blubb</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Glibber-Pfütze -->
+  <path d="M96 712 Q86 660 182 662 Q262 640 400 650 Q538 640 618 662 Q714 660 704 712 Q692 774 400 776 Q108 774 96 712 Z" fill="#fff" data-c="#7fe0c4"/>
+  <!-- Blubberblasen -->
+  <circle cx="164" cy="220" r="64" fill="#fff" data-c="#bfe9ff"/>
+  <circle cx="636" cy="170" r="52" fill="#fff" data-c="#ffd1ec"/>
+  <circle cx="694" cy="380" r="54" fill="#fff" data-c="#fff3a6"/>
+  <path d="M134 196 q10 -20 32 -24" stroke-width="7"/>
+  <path d="M612 150 q8 -16 26 -20" stroke-width="7"/>
+  <!-- Ärmchen -->
+  <ellipse cx="160" cy="466" rx="56" ry="96" transform="rotate(-40 160 466)" fill="#fff" data-c="#3dc9a6"/>
+  <ellipse cx="650" cy="548" rx="56" ry="92" transform="rotate(40 650 548)" fill="#fff" data-c="#3dc9a6"/>
+  <!-- Tropfen-Körper -->
+  <path d="M500 98 Q462 118 472 160 C506 256 640 340 640 510 C640 610 604 658 566 676 Q556 728 516 698 Q470 710 400 710 Q330 710 284 698 Q244 728 234 676 C196 658 160 610 160 510 C160 330 372 236 418 136 Q446 84 500 98 Z" fill="#fff" data-c="#56d6b4"/>
+  <!-- Glanz und kleine Bläschen -->
+  <path d="M250 336 Q264 288 312 250 Q326 262 314 274 Q282 302 272 340 Q260 352 250 336 Z" transform="translate(44 30)" fill="#fff" stroke="none"/>
+  <circle cx="540" cy="620" r="16" stroke-width="7"/>
+  <circle cx="262" cy="612" r="12" stroke-width="6"/>
+  <circle cx="506" cy="300" r="12" stroke-width="6"/>
+  <!-- Augen -->
+  <circle cx="334" cy="428" r="58" fill="#fff"/>
+  <circle cx="340" cy="434" r="30.2" fill="#2b2b2b"/>
+  <circle cx="350.9" cy="423.1" r="10.3" fill="#fff" stroke="none"/>
+  <circle cx="474" cy="428" r="58" fill="#fff"/>
+  <circle cx="468" cy="434" r="30.2" fill="#2b2b2b"/>
+  <circle cx="478.9" cy="423.1" r="10.3" fill="#fff" stroke="none"/>
+  <!-- Mund mit Zunge -->
+  <path d="M320 520 Q404 548 488 520 Q472 600 404 600 Q336 600 320 520 Z" fill="#fff" data-c="#e9465f"/>
+  <path d="M356 578 Q346 690 418 690 Q488 690 476 572 Q444 600 404 600 Q376 600 356 578 Z" fill="#fff" data-c="#ff8fab"/>
+  <path d="M416 614 V654" stroke-width="6"/>
+  <!-- Bäckchen -->
+  <path d="M236 508 q22 14 44 0" stroke-width="7"/>
+  <path d="M530 508 q22 14 44 0" stroke-width="7"/>
+</g>
+</svg>

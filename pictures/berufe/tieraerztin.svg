@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e0f7fa">
+<title>Tierärztin</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="772" rx="440" ry="66" fill="#fff" data-c="#d7ccc8"/>
+  <!-- Hose (Beine) -->
+  <rect x="166" y="560" width="168" height="148" rx="30" fill="#fff" data-c="#00897b"/>
+  <path d="M250 616 L250 706" stroke-width="7"/>
+  <!-- Schuhe -->
+  <path d="M176 672 L218 672 Q250 672 250 704 L250 716 Q250 748 218 748 L176 748 Q144 748 144 716 L144 704 Q144 672 176 672 Z M282 672 L324 672 Q356 672 356 704 L356 716 Q356 748 324 748 L282 748 Q250 748 250 716 L250 704 Q250 672 282 672 Z" fill="#fff" data-c="#90caf9"/>
+  <!-- Kittel -->
+  <rect x="150" y="378" width="200" height="222" rx="62" fill="#fff" data-c="#4db6ac"/>
+  <path d="M214 388 L250 436 L286 388" stroke-width="7"/>
+  <rect x="186" y="500" width="52" height="46" rx="10" stroke-width="7"/>
+  <!-- Stethoskop (fest) -->
+  <path d="M206 386 Q206 470 250 474 Q294 470 294 386" stroke-width="7"/>
+  <path d="M250 474 Q262 560 340 540 Q400 524 440 540" stroke-width="7"/>
+  <!-- hängender Arm mit Hand -->
+  <ellipse cx="146" cy="478" rx="44" ry="86" transform="rotate(14 146 478)" fill="#fff" data-c="#4db6ac"/>
+  <circle cx="124" cy="568" r="48" fill="#fff" data-c="#ffe0c4"/>
+  <!-- Hündchen: Schwanz, Körper, Bauch, Pfoten -->
+  <ellipse cx="732" cy="610" rx="38" ry="80" transform="rotate(38 732 610)" fill="#fff" data-c="#ffb74d"/>
+  <ellipse cx="604" cy="612" rx="122" ry="130" fill="#fff" data-c="#ffb74d"/>
+  <ellipse cx="596" cy="630" rx="68" ry="84" fill="#fff" data-c="#fff3e0"/>
+  <path d="M500 724 Q500 690 548 690 Q596 690 596 724 Q596 758 548 758 Q500 758 500 724 Z M612 724 Q612 690 660 690 Q708 690 708 724 Q708 758 660 758 Q612 758 612 724 Z" fill="#fff" data-c="#ffe0b2"/>
+  <path d="M536 724 L536 742 M560 724 L560 742 M648 724 L648 742 M672 724 L672 742" stroke-width="6"/>
+  <!-- Hündchen: Kopf -->
+  <circle cx="604" cy="410" r="114" fill="#fff" data-c="#ffb74d"/>
+  <ellipse cx="604" cy="458" rx="60" ry="44" fill="#fff" data-c="#fff3e0"/>
+  <!-- Schlappohren -->
+  <path d="M520 330 Q470 318 462 380 Q456 452 492 470 Q522 478 530 440 Q540 380 520 330 Z" fill="#fff" data-c="#8d6e63"/>
+  <path d="M688 330 Q738 318 746 380 Q752 452 716 470 Q686 478 678 440 Q668 380 688 330 Z" fill="#fff" data-c="#8d6e63"/>
+  <!-- Pflaster (fest) -->
+  <rect x="610" y="318" width="70" height="26" rx="10" fill="#fff" transform="rotate(30 645 331)"/>
+  <rect x="610" y="318" width="70" height="26" rx="10" fill="#fff" transform="rotate(-30 645 331)"/>
+  <!-- Hündchen: Gesicht -->
+  <circle cx="566" cy="396" r="24" fill="#fff"/>
+  <circle cx="642" cy="396" r="24" fill="#fff"/>
+  <circle cx="570" cy="400" r="13" fill="#2b2b2b"/>
+  <circle cx="638" cy="400" r="13" fill="#2b2b2b"/>
+  <circle cx="574" cy="395" r="5" fill="#fff" stroke="none"/>
+  <circle cx="642" cy="395" r="5" fill="#fff" stroke="none"/>
+  <ellipse cx="604" cy="440" rx="20" ry="14" fill="#2b2b2b"/>
+  <path d="M604 454 L604 470 M578 470 Q590 482 604 470 Q618 482 630 470" stroke-width="7"/>
+  <!-- Arm zum Hündchen -->
+  <ellipse cx="392" cy="486" rx="86" ry="42" transform="rotate(30 392 486)" fill="#fff" data-c="#4db6ac"/>
+  <circle cx="470" cy="536" r="46" fill="#fff" data-c="#ffe0c4"/>
+  <!-- Bruststück (fest) -->
+  <circle cx="530" cy="566" r="30" fill="#fff"/>
+  <circle cx="530" cy="566" r="12" stroke-width="6"/>
+  <!-- Kopf der Tierärztin -->
+  <circle cx="250" cy="254" r="140" fill="#fff" data-c="#ffe0c4"/>
+  <!-- Haare mit Pferdeschwanz -->
+  <path d="M388 258 Q398 112 250 104 Q160 104 124 164 Q50 196 52 296 Q56 372 102 362 Q124 330 116 262 Q190 214 262 190 Q350 196 388 258 Z" fill="#fff" data-c="#795548"/>
+  <circle cx="122" cy="176" r="16" stroke-width="7"/>
+  <!-- Augen (fest) -->
+  <circle cx="198" cy="292" r="34" fill="#fff"/>
+  <circle cx="302" cy="292" r="34" fill="#fff"/>
+  <circle cx="206" cy="296" r="18" fill="#2b2b2b"/>
+  <circle cx="310" cy="296" r="18" fill="#2b2b2b"/>
+  <circle cx="213" cy="289" r="7" fill="#fff" stroke="none"/>
+  <circle cx="317" cy="289" r="7" fill="#fff" stroke="none"/>
+  <path d="M168 268 L154 258" stroke-width="7"/>
+  <path d="M332 268 L346 258" stroke-width="7"/>
+  <!-- Mund und Wangen -->
+  <path d="M220 342 Q254 376 288 342" stroke-width="8"/>
+  <path d="M144 336 q16 10 32 0" stroke-width="6"/>
+  <path d="M326 336 q16 10 32 0" stroke-width="6"/>
+</g>
+</svg>

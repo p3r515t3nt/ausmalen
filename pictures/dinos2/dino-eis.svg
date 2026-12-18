@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f6ff">
+<title>Dino mit Eis</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sonne -->
+  <circle cx="86" cy="86" r="58" fill="#fff" data-c="#ffd54f"/>
+  <!-- Wiese -->
+  <ellipse cx="400" cy="832" rx="540" ry="170" fill="#fff" data-c="#aed581"/>
+  <!-- Schwanz -->
+  <path d="M176 516 C110 556 70 620 44 690 Q38 724 76 712 C140 686 200 650 244 610 Z" fill="#fff" data-c="#7e57c2"/>
+  <!-- Rückenplatten (eine Fläche) -->
+  <path d="M262 392 Q214 296 166 376 Q86 366 112 450 Q36 478 108 548 L226 520 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- hinteres Bein -->
+  <path d="M164 600 L160 712 Q160 744 190 744 L262 744 Q288 744 282 718 Q276 702 252 700 L252 600 Z" fill="#fff" data-c="#7e57c2"/>
+  <!-- Körper -->
+  <ellipse cx="290" cy="540" rx="142" ry="162" fill="#fff" data-c="#9575cd"/>
+  <!-- Bauch -->
+  <ellipse cx="336" cy="548" rx="72" ry="116" transform="rotate(10 336 548)" fill="#fff" data-c="#fff59d"/>
+  <!-- vorderes Bein -->
+  <path d="M250 624 C250 562 382 562 386 632 C388 672 374 694 368 704 Q410 708 416 730 Q420 752 394 752 L278 752 Q252 752 254 726 L256 690 C250 670 250 650 250 624 Z" fill="#fff" data-c="#9575cd"/>
+  <path d="M300 752 v-22" stroke-width="7"/>
+  <path d="M336 752 v-22" stroke-width="7"/>
+  <!-- Waffel -->
+  <polygon points="476,430 664,430 570,704" fill="#fff" data-c="#e0a96d"/>
+  <path d="M540 436 L617 560 M497 481 L596 628 M600 436 L523 560 M643 481 L544 628" stroke-width="6"/>
+  <!-- untere Kugel (Erdbeere) -->
+  <path d="M462 440 Q444 400 476 380 Q482 322 540 320 Q572 292 612 318 Q672 320 672 378 Q698 406 678 440 Q652 470 626 446 Q598 474 570 448 Q542 474 516 448 Q488 470 462 440 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- obere Kugel (Schoko) -->
+  <path d="M488 332 Q468 272 520 252 Q532 198 582 196 Q632 194 646 242 Q692 262 672 322 Q652 346 622 332 Q598 352 572 334 Q546 352 520 334 Q500 348 488 332 Z" fill="#fff" data-c="#8d6e63"/>
+  <!-- Kirsche -->
+  <path d="M594 140 Q600 100 636 82" stroke-width="7"/>
+  <circle cx="588" cy="178" r="46" fill="#fff" data-c="#e53935"/>
+  <circle cx="572" cy="162" r="9" fill="#fff" stroke="none"/>
+  <!-- Arm hält die Waffel -->
+  <path d="M362 470 C368 440 414 436 426 460 L498 494 Q528 508 518 536 Q506 560 478 548 L398 512 Q362 500 362 470 Z" fill="#fff" data-c="#7e57c2"/>
+  <!-- Kopf -->
+  <path d="M150 262 C150 188 214 152 296 154 C384 156 466 184 472 256 C476 322 430 370 346 374 L240 376 C182 376 150 336 150 262 Z" fill="#fff" data-c="#9575cd"/>
+  <!-- Zunge schleckt am Eis -->
+  <path d="M418 298 Q466 268 514 284 Q550 302 530 338 Q506 364 460 344 Q428 330 418 298 Z" fill="#fff" data-c="#f06292"/>
+  <path d="M450 298 Q478 306 504 322" stroke-width="6"/>
+  <!-- Auge -->
+  <circle cx="330" cy="236" r="46" fill="#fff"/>
+  <circle cx="342" cy="242" r="24" fill="#2b2b2b"/>
+  <circle cx="351" cy="232" r="8" fill="#fff" stroke="none"/>
+  <!-- Mund, Nase, Wange -->
+  <path d="M360 310 Q396 326 430 302"/>
+  <circle cx="450" cy="214" r="7" fill="#2b2b2b"/>
+  <path d="M226 300 q20 12 40 0" stroke-width="7"/>
+</g>
+</svg>

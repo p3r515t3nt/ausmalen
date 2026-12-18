@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e1f3fb">
+<title>Kälbchen</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="830" rx="580" ry="150" fill="#fff" data-c="#9ed36a"/>
+  <!-- Schwanz -->
+  <path d="M150 420 Q96 446 98 540"/>
+  <path d="M98 520 Q58 560 62 610 Q78 644 98 618 Q118 644 134 610 Q138 560 98 520 Z" fill="#fff" data-c="#8d5a3b"/>
+  <!-- hintere Beine -->
+  <rect x="176" y="500" width="64" height="200" rx="30" fill="#fff" data-c="#e3d7c8"/>
+  <rect x="436" y="500" width="64" height="200" rx="30" fill="#fff" data-c="#e3d7c8"/>
+  <path d="M180 672 L236 672" stroke-width="7"/>
+  <path d="M440 672 L496 672" stroke-width="7"/>
+  <!-- vordere Beine -->
+  <rect x="236" y="510" width="70" height="210" rx="33" fill="#fff" data-c="#f4f1ec"/>
+  <rect x="504" y="510" width="70" height="210" rx="33" fill="#fff" data-c="#f4f1ec"/>
+  <path d="M240 690 L302 690" stroke-width="7"/>
+  <path d="M508 690 L570 690" stroke-width="7"/>
+  <!-- Körper -->
+  <ellipse cx="360" cy="460" rx="232" ry="120" fill="#fff" data-c="#f4f1ec"/>
+  <!-- Flecken -->
+  <path d="M196 404 Q204 352 268 358 Q334 366 326 420 Q330 474 266 478 Q200 474 196 404 Z" fill="#fff" data-c="#8d5a3b"/>
+  <path d="M322 504 Q328 456 380 462 Q430 470 424 512 Q420 556 372 556 Q318 552 322 504 Z" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Halsband -->
+  <path d="M418 418 Q540 492 662 418 L666 462 Q540 544 414 462 Z" fill="#fff" data-c="#e53935"/>
+  <!-- Ohren -->
+  <ellipse cx="392" cy="262" rx="80" ry="42" transform="rotate(-18 392 262)" fill="#fff" data-c="#f4f1ec"/>
+  <ellipse cx="688" cy="262" rx="80" ry="42" transform="rotate(18 688 262)" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Kopf -->
+  <ellipse cx="540" cy="318" rx="152" ry="132" fill="#fff" data-c="#f4f1ec"/>
+  <!-- Fleck am Kopf -->
+  <path d="M560 226 Q604 192 652 220 Q692 262 668 312 Q640 346 596 330 Q552 308 560 226 Z" fill="#fff" data-c="#8d5a3b"/>
+  <path d="M518 192 Q530 162 546 190 Q558 162 572 192" stroke-width="7"/>
+  <!-- Augen -->
+  <circle cx="488" cy="294" r="40" fill="#fff"/>
+  <circle cx="598" cy="294" r="40" fill="#fff"/>
+  <circle cx="494" cy="300" r="25" fill="#2b2b2b"/>
+  <circle cx="592" cy="300" r="25" fill="#2b2b2b"/>
+  <circle cx="502" cy="290" r="8" fill="#fff" stroke="none"/>
+  <circle cx="600" cy="290" r="8" fill="#fff" stroke="none"/>
+  <!-- Schnauze -->
+  <ellipse cx="540" cy="394" rx="110" ry="62" fill="#fff" data-c="#f8bbd0"/>
+  <ellipse cx="504" cy="384" rx="11" ry="15" fill="#2b2b2b"/>
+  <ellipse cx="576" cy="384" rx="11" ry="15" fill="#2b2b2b"/>
+  <path d="M512 422 Q540 440 568 422" stroke-width="7"/>
+  <!-- Glöckchen -->
+  <path d="M484 568 Q488 482 540 478 Q592 482 596 568 Z" fill="#fff" data-c="#ffca28"/>
+  <path d="M478 568 L602 568" stroke-width="9"/>
+  <circle cx="540" cy="580" r="13" fill="#2b2b2b"/>
+</g>
+</svg>

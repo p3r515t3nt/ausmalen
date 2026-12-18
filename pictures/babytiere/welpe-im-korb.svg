@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e3f1fd">
+<title>Welpe im Korb</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Boden -->
+  <ellipse cx="400" cy="810" rx="580" ry="120" fill="#fff" data-c="#d7b88f"/>
+  <!-- Kissen -->
+  <path d="M140 520 Q118 420 226 436 Q300 396 400 416 Q500 396 574 436 Q682 420 660 520 Z" fill="#fff" data-c="#f48fb1"/>
+  <!-- Kopf -->
+  <ellipse cx="400" cy="318" rx="188" ry="166" fill="#fff" data-c="#f3c98b"/>
+  <!-- Fleck ums Auge -->
+  <ellipse cx="466" cy="276" rx="94" ry="86" fill="#fff" data-c="#a86b3c"/>
+  <!-- Schlappohren -->
+  <ellipse cx="198" cy="306" rx="66" ry="130" transform="rotate(16 198 306)" fill="#fff" data-c="#a86b3c"/>
+  <ellipse cx="602" cy="306" rx="66" ry="130" transform="rotate(-16 602 306)" fill="#fff" data-c="#a86b3c"/>
+  <!-- Augen -->
+  <circle cx="330" cy="296" r="46" fill="#fff"/>
+  <circle cx="474" cy="296" r="46" fill="#fff"/>
+  <circle cx="337" cy="304" r="29" fill="#2b2b2b"/>
+  <circle cx="467" cy="304" r="29" fill="#2b2b2b"/>
+  <circle cx="346" cy="293" r="9" fill="#fff" stroke="none"/>
+  <circle cx="476" cy="293" r="9" fill="#fff" stroke="none"/>
+  <!-- Schnauze -->
+  <ellipse cx="400" cy="398" rx="84" ry="56" fill="#fff" data-c="#fff3e0"/>
+  <ellipse cx="400" cy="374" rx="30" ry="20" fill="#2b2b2b"/>
+  <path d="M400 392 L400 406" stroke-width="7"/>
+  <path d="M368 410 Q384 430 400 406 Q416 430 432 410" stroke-width="7"/>
+  <!-- Korb vorne -->
+  <path d="M120 510 L680 510 Q684 610 640 722 Q400 772 160 722 Q116 610 120 510 Z" fill="#fff" data-c="#d9a35b"/>
+  <path d="M136 596 Q400 630 664 596" stroke-width="7"/>
+  <path d="M150 668 Q400 704 650 668" stroke-width="7"/>
+  <!-- Herz am Korb -->
+  <path d="M400 700 C330 650 318 606 350 590 C374 578 394 592 400 608 C406 592 426 578 450 590 C482 606 470 650 400 700 Z" fill="#fff" data-c="#e53950"/>
+  <!-- Korbrand -->
+  <rect x="98" y="478" width="604" height="62" rx="31" fill="#fff" data-c="#b07a3c"/>
+  <!-- Pfoten über dem Rand -->
+  <ellipse cx="282" cy="490" rx="62" ry="42" fill="#fff" data-c="#f3c98b"/>
+  <ellipse cx="518" cy="490" rx="62" ry="42" fill="#fff" data-c="#f3c98b"/>
+  <path d="M262 504 L262 526 M302 504 L302 526" stroke-width="6"/>
+  <path d="M498 504 L498 526 M538 504 L538 526" stroke-width="6"/>
+</g>
+</svg>

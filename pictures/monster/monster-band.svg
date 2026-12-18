@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff0e0">
+<title>Monster-Musik</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wiese -->
+  <ellipse cx="400" cy="840" rx="520" ry="136" fill="#fff" data-c="#9ad96b"/>
+  <!-- Noten (feste Linien) -->
+  <ellipse cx="290" cy="150" rx="24" ry="18" transform="rotate(-20 290 150)" fill="#2b2b2b"/>
+  <path d="M310 144 V70 Q336 82 346 102" stroke-width="8"/>
+  <ellipse cx="370" cy="236" rx="22" ry="17" transform="rotate(-20 370 236)" fill="#2b2b2b"/>
+  <ellipse cx="432" cy="216" rx="22" ry="17" transform="rotate(-20 432 216)" fill="#2b2b2b"/>
+  <path d="M390 230 V160 L452 142 V210" stroke-width="8"/>
+
+  <!-- ===== Trompeten-Monster (rechts) ===== -->
+  <!-- Zackenkrone -->
+  <polygon points="468,270 478,138 526,212 562,104 598,212 646,138 656,270" fill="#fff" data-c="#ff7043"/>
+  <!-- Füße -->
+  <ellipse cx="500" cy="730" rx="68" ry="42" fill="#fff" data-c="#7e57c2"/>
+  <ellipse cx="634" cy="730" rx="68" ry="42" fill="#fff" data-c="#7e57c2"/>
+  <!-- Körper -->
+  <path d="M562 210 C676 210 704 330 704 460 C704 630 664 722 562 722 C460 722 422 630 422 460 C422 330 448 210 562 210 Z" fill="#fff" data-c="#ffd54f"/>
+  <!-- Bauch -->
+  <ellipse cx="562" cy="610" rx="96" ry="86" fill="#fff" data-c="#fff3c4"/>
+  <!-- Augen -->
+  <circle cx="518" cy="324" r="42" fill="#fff"/>
+  <circle cx="522" cy="330" r="21" fill="#2b2b2b"/>
+  <circle cx="530" cy="322" r="7" fill="#fff" stroke="none"/>
+  <circle cx="610" cy="324" r="42" fill="#fff"/>
+  <circle cx="606" cy="330" r="21" fill="#2b2b2b"/>
+  <circle cx="614" cy="322" r="7" fill="#fff" stroke="none"/>
+  <!-- Pustebacken -->
+  <path d="M462 380 q16 10 32 0" stroke-width="7"/>
+  <!-- Trompete -->
+  <path d="M560 406 L690 406 L774 344 Q796 420 774 496 L690 438 L560 438 Z" transform="rotate(-18 560 422)" fill="#fff" data-c="#ffb300"/>
+  <path d="M620 406 v26 M654 406 v26" transform="rotate(-18 560 422)" stroke-width="7"/>
+  <ellipse cx="552" cy="424" rx="16" ry="22" fill="#fff" stroke-width="8"/>
+  <!-- Arm hält die Trompete -->
+  <ellipse cx="660" cy="452" rx="38" ry="72" transform="rotate(20 660 452)" fill="#fff" data-c="#ffca28"/>
+
+  <!-- ===== Trommel-Monster (links) ===== -->
+  <!-- Bogen-Hörner -->
+  <path d="M146 340 Q88 306 98 216 Q140 258 206 300 Z" fill="#fff" data-c="#ba68c8"/>
+  <path d="M294 340 Q352 306 342 216 Q300 258 234 300 Z" fill="#fff" data-c="#ba68c8"/>
+  <!-- Körper -->
+  <ellipse cx="220" cy="470" rx="150" ry="176" fill="#fff" data-c="#f06292"/>
+  <!-- Augen -->
+  <circle cx="174" cy="414" r="42" fill="#fff"/>
+  <circle cx="178" cy="420" r="21" fill="#2b2b2b"/>
+  <circle cx="186" cy="412" r="7" fill="#fff" stroke="none"/>
+  <circle cx="266" cy="414" r="42" fill="#fff"/>
+  <circle cx="262" cy="420" r="21" fill="#2b2b2b"/>
+  <circle cx="270" cy="412" r="7" fill="#fff" stroke="none"/>
+  <!-- Lachen mit Zähnchen -->
+  <path d="M168 480 Q220 520 272 480"/>
+  <path d="M196 494 L198 512 L214 514 L214 500" fill="#fff" stroke-width="6"/>
+  <path d="M226 500 L226 514 L242 512 L244 494" fill="#fff" stroke-width="6"/>
+  <!-- Trommel -->
+  <path d="M86 586 L86 700 A134 40 0 0 0 354 700 L354 586 Z" fill="#fff" data-c="#e53935"/>
+  <path d="M86 616 L130 700 L176 620 L220 708 L264 620 L310 700 L354 616" stroke-width="7"/>
+  <ellipse cx="220" cy="586" rx="134" ry="40" fill="#fff" data-c="#fff3e0"/>
+  <!-- Arme mit Trommelstöcken -->
+  <path d="M120 548 L176 606" stroke-width="10"/>
+  <circle cx="180" cy="610" r="13" fill="#2b2b2b"/>
+  <path d="M322 548 L266 606" stroke-width="10"/>
+  <circle cx="262" cy="610" r="13" fill="#2b2b2b"/>
+  <ellipse cx="98" cy="520" rx="36" ry="66" transform="rotate(-36 98 520)" fill="#fff" data-c="#ec407a"/>
+  <ellipse cx="342" cy="520" rx="36" ry="66" transform="rotate(36 342 520)" fill="#fff" data-c="#ec407a"/>
+</g>
+</svg>

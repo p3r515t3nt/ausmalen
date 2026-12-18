@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#dff1fb">
+<title>Robbenbaby</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wasser -->
+  <path d="M-20 650 Q60 620 140 650 Q220 680 300 650 Q380 620 460 650 Q540 680 620 650 Q700 620 780 650 Q800 658 820 650 L820 830 L-20 830 Z" fill="#fff" data-c="#42a5f5"/>
+  <!-- Eisscholle -->
+  <path d="M40 610 Q52 530 180 528 L630 520 Q762 528 768 610 Q756 704 400 708 Q44 704 40 610 Z" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Schwanzflossen -->
+  <path d="M610 498 Q690 430 742 462 Q726 504 694 520 Q738 548 722 596 Q664 590 612 548 Z" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Körper -->
+  <path d="M170 480 Q180 380 300 372 Q450 370 560 448 Q616 486 650 520 Q600 578 470 586 Q360 594 260 586 Q172 576 170 480 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Vorderflosse -->
+  <ellipse cx="380" cy="572" rx="82" ry="36" transform="rotate(14 380 572)" fill="#fff" data-c="#cfd8dc"/>
+  <!-- Kopf -->
+  <circle cx="262" cy="336" r="140" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Augen -->
+  <circle cx="212" cy="314" r="42" fill="#fff"/>
+  <circle cx="320" cy="314" r="42" fill="#fff"/>
+  <circle cx="218" cy="322" r="26" fill="#2b2b2b"/>
+  <circle cx="314" cy="322" r="26" fill="#2b2b2b"/>
+  <circle cx="226" cy="312" r="9" fill="#fff" stroke="none"/>
+  <circle cx="322" cy="312" r="9" fill="#fff" stroke="none"/>
+  <!-- Schnäuzchen -->
+  <ellipse cx="266" cy="400" rx="62" ry="40" stroke-width="7"/>
+  <ellipse cx="266" cy="382" rx="22" ry="15" fill="#2b2b2b"/>
+  <path d="M266 396 L266 408 M240 412 Q253 426 266 408 Q279 426 292 412" stroke-width="7"/>
+  <path d="M196 398 L150 390 M198 414 L154 420 M336 398 L382 390 M334 414 L378 420" stroke-width="6"/>
+  <!-- Ball -->
+  <circle cx="586" cy="300" r="112" fill="#fff" data-c="#fff176"/>
+  <path d="M586 188 Q498 300 586 412 A112 112 0 0 1 586 188 Z" fill="#fff" data-c="#ef5350"/>
+  <path d="M586 188 Q674 300 586 412 A112 112 0 0 0 586 188 Z" fill="#fff" data-c="#42a5f5"/>
+</g>
+</svg>

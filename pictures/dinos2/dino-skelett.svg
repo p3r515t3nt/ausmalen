@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#fff4e0">
+<title>Dino-Skelett</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Sandboden -->
+  <ellipse cx="400" cy="812" rx="480" ry="112" fill="#fff" data-c="#e6c88f"/>
+  <!-- hinteres Bein (fern) -->
+  <rect x="-32" y="-32" width="64" height="225" rx="32" transform="translate(180 396) rotate(-5.7)" fill="#fff" data-c="#e8d3a8"/>
+  <rect x="-27" y="-27" width="54" height="190" rx="27" transform="translate(196 556) rotate(11.0)" fill="#fff" data-c="#e8d3a8"/>
+  <path d="M142 712 C142 682 180 670 220 676 L288 684 Q314 688 314 712 Q314 740 288 740 L166 740 Q142 740 142 712 Z" fill="#fff" data-c="#d7bf8f"/>
+  <!-- Ärmchen (hinter der Rippe) -->
+  <rect x="-25" y="-25" width="50" height="134" rx="25" transform="translate(520 410) rotate(-56.7)" fill="#fff" data-c="#ffe0a3"/>
+  <!-- Rippen -->
+  <path d="M297 326 Q331 426 287 526 Q313 550 339 526 Q387 426 353 326 Z" fill="#fff" data-c="#fff8e1"/>
+  <path d="M387 304 Q421 406 377 509 Q403 533 429 509 Q477 406 443 304 Z" fill="#fff" data-c="#ffecb3"/>
+  <path d="M472 290 Q506 375 462 460 Q488 484 514 460 Q562 375 528 290 Z" fill="#fff" data-c="#fff8e1"/>
+  <!-- Wirbelsäule mit Schwanz -->
+  <path d="M500 236 C420 236 330 262 250 300 C170 340 90 420 30 530 Q24 552 50 546 C110 470 190 404 270 372 C350 340 430 320 500 316 Z" fill="#fff" data-c="#f5deb3"/>
+  <path d="M440 254 L442 310" stroke-width="7"/>
+  <path d="M380 264 L386 320" stroke-width="7"/>
+  <path d="M314 286 L326 338" stroke-width="7"/>
+  <path d="M174 364 L194 400" stroke-width="7"/>
+  <path d="M104 436 L116 462" stroke-width="7"/>
+  <!-- vorderes Bein: Oberschenkel -->
+  <rect x="-32" y="-32" width="64" height="225" rx="32" transform="translate(246 404) rotate(-13.7)" fill="#fff" data-c="#fff8e1"/>
+  <!-- Becken -->
+  <ellipse cx="214" cy="392" rx="88" ry="56" transform="rotate(-18 214 392)" fill="#fff" data-c="#ffe0a3"/>
+  <!-- vorderes Bein: Unterschenkel und Fuß -->
+  <rect x="-27" y="-27" width="54" height="186" rx="27" transform="translate(284 560) rotate(9.6)" fill="#fff" data-c="#ffecb3"/>
+  <path d="M232 712 C232 682 270 670 310 676 L378 684 Q404 688 404 712 Q404 740 378 740 L256 740 Q232 740 232 712 Z" fill="#fff" data-c="#fff8e1"/>
+  <path d="M340 740 v-20" stroke-width="7"/>
+  <path d="M372 740 v-20" stroke-width="7"/>
+  <!-- Knochen im Sand -->
+  <path d="M34 -28 L116 -28 A34 34 0 1 1 172 0 A34 34 0 1 1 116 28 L34 28 A34 34 0 1 1 -22 0 A34 34 0 1 1 34 -28 Z" transform="translate(560 732) rotate(-4)" fill="#fff" data-c="#fff8e1"/>
+  <!-- Unterkiefer -->
+  <path d="M486 260 L742 256 C752 300 720 346 650 350 L548 352 C506 352 484 320 486 260 Z" fill="#fff" data-c="#f5deb3"/>
+  <!-- Schädel -->
+  <path d="M450 214 C450 130 524 82 610 84 C700 86 770 130 772 200 C774 252 742 282 690 286 L520 290 C476 290 450 258 450 214 Z" fill="#fff" data-c="#fff8e1"/>
+  <!-- Zähne -->
+  <path d="M566 288 L578 312 L590 288 Z" fill="#fff" stroke-width="6"/>
+  <path d="M622 288 L634 312 L646 288 Z" fill="#fff" stroke-width="6"/>
+  <path d="M678 286 L690 310 L702 286 Z" fill="#fff" stroke-width="6"/>
+  <!-- Auge -->
+  <circle cx="584" cy="184" r="50" fill="#fff"/>
+  <circle cx="596" cy="190" r="26" fill="#2b2b2b"/>
+  <circle cx="606" cy="180" r="9" fill="#fff" stroke="none"/>
+  <!-- Nasenloch und Lächeln -->
+  <ellipse cx="736" cy="168" rx="13" ry="10" fill="#2b2b2b"/>
+  <path d="M690 250 Q720 252 744 232" stroke-width="7"/>
+</g>
+</svg>

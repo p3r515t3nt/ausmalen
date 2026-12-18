@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#e7e4f9">
+<title>Eulenbaby</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Mond -->
+  <circle cx="676" cy="118" r="70" fill="#fff" data-c="#fff59d"/>
+  <!-- Ast -->
+  <path d="M-20 630 Q400 600 820 640 L820 724 Q400 690 -20 714 Z" fill="#fff" data-c="#8d5a3b"/>
+  <!-- Blätter -->
+  <path d="M100 644 Q14 560 54 474 Q160 520 140 638 Z" fill="#fff" data-c="#66bb6a"/>
+  <path d="M680 652 Q714 548 774 506 Q800 616 728 666 Z" fill="#fff" data-c="#66bb6a"/>
+  <!-- Körper mit Federohren -->
+  <path d="M216 390 Q206 206 270 156 L284 82 Q340 120 362 150 Q400 142 438 150 Q460 120 516 82 L530 156 Q594 206 584 390 Q584 572 400 590 Q216 572 216 390 Z" fill="#fff" data-c="#a1887f"/>
+  <!-- Bauch -->
+  <ellipse cx="400" cy="514" rx="130" ry="100" fill="#fff" data-c="#f3e2c7"/>
+  <path d="M342 456 l14 14 l14 -14 M430 456 l14 14 l14 -14 M386 470 l14 14 l14 -14" stroke-width="6"/>
+  <!-- Flügel -->
+  <ellipse cx="228" cy="452" rx="56" ry="104" transform="rotate(14 228 452)" fill="#fff" data-c="#8d6e63"/>
+  <ellipse cx="572" cy="452" rx="56" ry="104" transform="rotate(-14 572 452)" fill="#fff" data-c="#8d6e63"/>
+  <!-- Augenscheiben -->
+  <circle cx="318" cy="292" r="80" fill="#fff" data-c="#ffe0b2"/>
+  <circle cx="482" cy="292" r="80" fill="#fff" data-c="#ffe0b2"/>
+  <!-- Augen -->
+  <circle cx="322" cy="292" r="50" fill="#fff"/>
+  <circle cx="478" cy="292" r="50" fill="#fff"/>
+  <circle cx="330" cy="300" r="30" fill="#2b2b2b"/>
+  <circle cx="470" cy="300" r="30" fill="#2b2b2b"/>
+  <circle cx="340" cy="288" r="10" fill="#fff" stroke="none"/>
+  <circle cx="480" cy="288" r="10" fill="#fff" stroke="none"/>
+  <!-- Schnabel -->
+  <path d="M374 362 Q400 350 426 362 L400 404 Z" stroke-width="8"/>
+  <!-- Nest -->
+  <path d="M140 528 Q150 474 214 500 Q400 548 586 500 Q650 474 660 528 Q668 676 400 688 Q132 676 140 528 Z" fill="#fff" data-c="#c8a165"/>
+  <path d="M190 566 Q300 600 400 594 M420 620 Q520 618 610 580 M220 640 Q300 652 360 650" stroke-width="7"/>
+</g>
+</svg>

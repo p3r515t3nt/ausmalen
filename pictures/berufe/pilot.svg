@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" data-bg="#d6f0ff">
+<title>Pilot</title>
+<g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Wolken -->
+  <path d="M560 196 Q520 194 528 160 Q534 128 572 132 Q588 90 638 98 Q676 72 712 106 Q758 102 760 146 Q792 162 774 194 Z" fill="#fff" data-c="#f4f7fb"/>
+  <path d="M60 760 Q20 756 30 718 Q42 688 82 694 Q104 652 152 664 Q192 640 226 676 Q270 672 280 712 Q306 730 288 760 Z" fill="#fff" data-c="#f4f7fb"/>
+  <!-- Fahrtwind (fest) -->
+  <path d="M14 520 L48 520" stroke-width="8"/>
+  <path d="M24 580 L52 580" stroke-width="8"/>
+  <g transform="translate(0 36)">
+  <!-- Leitwerk -->
+  <path d="M124 480 L66 296 Q70 264 104 274 L258 452 Z" fill="#fff" data-c="#ef5350"/>
+  <!-- winkender Arm mit Hand -->
+  <ellipse cx="232" cy="350" rx="42" ry="92" transform="rotate(-24 232 350)" fill="#fff" data-c="#283593"/>
+  <circle cx="196" cy="256" r="50" fill="#fff" data-c="#e0a96d"/>
+  <!-- Kopf -->
+  <circle cx="372" cy="318" r="128" fill="#fff" data-c="#e0a96d"/>
+  <!-- Pilotenmütze -->
+  <path d="M234 240 C216 110 528 110 510 240 Z" fill="#fff" data-c="#283593"/>
+  <rect x="238" y="206" width="268" height="44" rx="18" fill="#fff" data-c="#ffd54f"/>
+  <path d="M342 160 Q372 140 402 160 Q372 178 342 160 Z" stroke-width="6"/>
+  <path d="M244 238 Q372 344 500 238 Q372 256 244 238 Z" fill="#fff" data-c="#37474f"/>
+  <!-- Augen (fest) -->
+  <circle cx="324" cy="340" r="32" fill="#fff"/>
+  <circle cx="420" cy="340" r="32" fill="#fff"/>
+  <circle cx="330" cy="344" r="17" fill="#2b2b2b"/>
+  <circle cx="414" cy="344" r="17" fill="#2b2b2b"/>
+  <circle cx="336" cy="337" r="6" fill="#fff" stroke="none"/>
+  <circle cx="420" cy="337" r="6" fill="#fff" stroke="none"/>
+  <!-- Mund und Wangen -->
+  <path d="M342 382 Q372 410 402 382 Z" fill="#2b2b2b" stroke-width="7"/>
+  <path d="M272 382 q14 9 28 0" stroke-width="6"/>
+  <path d="M444 382 q14 9 28 0" stroke-width="6"/>
+  <!-- Windschutzscheibe -->
+  <path d="M470 434 L492 346 Q528 326 562 344 L580 428 Z" fill="#fff" data-c="#b3e5fc"/>
+  <!-- Flugzeugrumpf -->
+  <path d="M60 510 Q56 436 150 432 L600 422 Q704 422 716 508 Q704 594 600 596 L160 584 Q64 576 60 510 Z" fill="#fff" data-c="#42a5f5"/>
+  <path d="M96 470 Q300 462 640 456" stroke-width="7"/>
+  <circle cx="618" cy="512" r="26" stroke-width="7"/>
+  <!-- Flügel -->
+  <ellipse cx="380" cy="566" rx="236" ry="54" transform="rotate(-2 380 566)" fill="#fff" data-c="#ffca28"/>
+  <!-- Nase und Propeller -->
+  <ellipse cx="712" cy="508" rx="46" ry="62" fill="#fff" data-c="#b0bec5"/>
+  <ellipse cx="756" cy="508" rx="30" ry="150" fill="#fff" data-c="#8d6e63"/>
+  <circle cx="756" cy="508" r="13" fill="#2b2b2b"/>
+  </g>
+</g>
+</svg>
