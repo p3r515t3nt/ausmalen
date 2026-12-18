@@ -87,8 +87,8 @@ const manifest = {
   lang: 'de',
   start_url: './index.html',
   scope: './',
-  display: 'fullscreen',
-  display_override: ['fullscreen', 'standalone'],
+  // 'standalone' statt 'fullscreen': Vollbild verschiebt auf Android-Handys mit Kamera-Aussparung die Tipp-Punkte
+  display: 'standalone',
   orientation: 'any',
   background_color: '#d9f4ff',
   theme_color: '#ffb703',
@@ -117,7 +117,8 @@ const sw = `/* automatisch erzeugt von tools/build.mjs */
 const CACHE = 'ausmalen-${hash}';
 const ASSETS = ${JSON.stringify(assets)};
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  // cache: 'reload' – immer frisch vom Server holen, nie eine alte Datei aus dem Browser-Zwischenspeicher übernehmen
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil(

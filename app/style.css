@@ -44,7 +44,8 @@ button {
 
 #defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 
-#app { position: fixed; inset: 0; }
+/* kein position:fixed für die ganze App: auf iPhones verrutschen bei festen Elementen sonst die Tipp-Punkte */
+#app { position: relative; width: 100%; height: 100%; height: 100dvh; overflow: hidden; }
 
 .screen {
   position: absolute;
@@ -277,8 +278,11 @@ button {
   position: relative;
 }
 #sheet .stack { border-radius: 0; }
+/* Sicherung: Knöpfe liegen immer über dem Bild – ein Tipp auf einen Knopf trifft nie das Bild darunter */
+#topbar, #tools, #palette { position: relative; z-index: 2; }
+#stage { position: relative; z-index: 1; overflow: hidden; }
 
-#tools { grid-area: tools; display: flex; justify-content: center; gap: 12px; padding: 6px 10px 4px; }
+#tools { grid-area: tools; display: flex; justify-content: center; gap: 12px; padding: 6px 10px 10px; }
 .tool {
   width: calc(var(--btn) * 1.14);
   height: calc(var(--btn) * 1.14);

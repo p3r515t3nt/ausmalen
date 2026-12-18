@@ -1,8 +1,9 @@
 /* automatisch erzeugt von tools/build.mjs */
-const CACHE = 'ausmalen-d5ce180d';
+const CACHE = 'ausmalen-a2fc1f54';
 const ASSETS = ["./","index.html","style.css","app.js","pictures.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","icons/apple-touch-icon.png"];
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  // cache: 'reload' – immer frisch vom Server holen, nie eine alte Datei aus dem Browser-Zwischenspeicher übernehmen
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil(

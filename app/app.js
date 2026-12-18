@@ -689,8 +689,15 @@
   // --- Layout: Bild so groß wie möglich, Farben fingerfreundlich
   function layout() {
     const paint = $('#paint');
-    const W = innerWidth;
-    const H = innerHeight;
+    if (paint.hidden) return;
+    // tatsächlich verfügbare Fläche: sichtbarer Bereich minus Ränder für Kamera-Aussparung/Gestenleiste
+    const cs = getComputedStyle(paint);
+    const px = (v) => parseFloat(v) || 0;
+    const vv = window.visualViewport;
+    const vw = Math.min(innerWidth, paint.clientWidth || innerWidth, vv ? vv.width : innerWidth);
+    const vh = Math.min(innerHeight, paint.clientHeight || innerHeight, vv ? vv.height : innerHeight);
+    const W = Math.floor(vw - px(cs.paddingLeft) - px(cs.paddingRight));
+    const H = Math.floor(vh - px(cs.paddingTop) - px(cs.paddingBottom)) - 6;
     const land = W > H * 1.15;
     const gap = 8;
     const pad = 10;
@@ -698,14 +705,17 @@
     const btn = big ? 68 : Math.min(W, H) < 340 ? 46 : 54;
     const tool = btn * 1.14;
     const cap = big ? 92 : 68;
-    // Jede Aufteilung bewerten: großes Bild (60 %) und große Farbknöpfe (40 %)
+    // Jede Aufteilung bewerten: großes Bild (60 %) und große Farbknöpfe (40 %).
+    // Farbknöpfe unter 30 px sind für Kinderfinger zu klein und kommen nur in Frage, wenn nichts anderes passt.
     let best = null;
     const consider = (cols, sw, size, full) => {
-      const score = Math.min(1, Math.max(0, size) / full) * 0.6 + Math.min(1, sw / 52) * 0.4;
+      let score = Math.min(1, Math.max(0, size) / full) * 0.6 + Math.min(1, sw / 52) * 0.4;
+      if (sw < 30) score -= 1;
+      if (size < full * 0.5) score -= 0.5;
       if (!best || score > best.score + 0.001) best = { cols, sw, size, score };
     };
     if (!land) {
-      const fixed = btn + 14 + tool + 10; // Leiste oben + Werkzeuge
+      const fixed = btn + 14 + tool + 16; // Leiste oben + Werkzeuge
       for (const cols of [6, 8, 12]) {
         const rows = 24 / cols;
         const sw = Math.min(cap, Math.floor((W - 2 * pad - (cols - 1) * gap) / cols));
@@ -725,13 +735,42 @@
     const rs = document.documentElement.style;
     rs.setProperty('--btn', btn + 'px');
     rs.setProperty('--cols', best.cols);
-    rs.setProperty('--sw', Math.max(26, best.sw) + 'px');
-    const size = Math.max(160, Math.floor(best.size));
+    rs.setProperty('--sw', Math.max(20, best.sw) + 'px');
+    let size = Math.max(120, Math.floor(best.size));
     sheet.style.width = size + 'px';
     sheet.style.height = size + 'px';
+    // Nachprüfen: ragt noch etwas über den sichtbaren Bereich hinaus, wird das Bild entsprechend kleiner.
+    const box = paint.getBoundingClientRect();
+    const limitB = Math.min(box.bottom, vh) - px(cs.paddingBottom);
+    const limitR = Math.min(box.right, vw) - px(cs.paddingRight);
+    let over = 0;
+    for (const el of [$('#palette'), $('#tools'), $('#stage')]) {
+      const r = el.getBoundingClientRect();
+      over = Math.max(over, r.bottom - limitB, r.right - limitR);
+    }
+    const st = $('#stage').getBoundingClientRect();
+    over = Math.max(over, size - (st.height - 8), size - (st.width - 8)); // Bild muss ganz in seinen Platz passen
+    if (over > 0.5) {
+      size = Math.max(120, Math.floor(size - over - 2));
+      sheet.style.width = size + 'px';
+      sheet.style.height = size + 'px';
+    }
   }
   addEventListener('resize', layout);
   addEventListener('orientationchange', () => setTimeout(layout, 200));
+  if (window.visualViewport) visualViewport.addEventListener('resize', layout);
+  // Die Seite selbst darf nie verrutschen: sonst passen auf manchen Handys
+  // (v. a. iPhone im Startbildschirm-Modus) Tipp-Punkt und Anzeige nicht mehr zusammen.
+  const pinPage = () => {
+    if (window.scrollX || window.scrollY) window.scrollTo(0, 0);
+    if (document.scrollingElement && document.scrollingElement.scrollTop) document.scrollingElement.scrollTop = 0;
+  };
+  addEventListener('scroll', pinPage, { passive: true });
+  if (window.visualViewport) visualViewport.addEventListener('scroll', pinPage);
+  document.addEventListener('touchmove', (e) => {
+    if (e.touches.length > 1) { e.preventDefault(); return; } // kein Zoomen mit zwei Fingern
+    if (!e.target.closest('.cat-grid, .pic-grid, .modal-card')) e.preventDefault(); // kein Gummiband-Scrollen der Seite
+  }, { passive: false });
 
   // --- Bild als PNG speichern / teilen (für Eltern, gedrückt halten)
   function svgToImage(svgEl, withDefs) {
